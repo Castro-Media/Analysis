@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "A magnitude 5 earthquake rattles Southern California",
+      "link": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
+      "published": "Sat, 28 Nov 2026 17:45:56 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Vehicle crashes into gas pump, sparks fire in West Hollywood",
       "link": "https://www.latimes.com/california/story/2026-11-28/vehicle-crashes-into-gas-pump-sparks-fire-in-west-hollywood",
       "published": "Sat, 28 Nov 2026 16:08:31 GMT",
@@ -19,6 +25,18 @@
       "sentiment": 0.10714285714285714
     },
     {
+      "title": "Early endorsements leave labor in unusual position at start of Becerra era",
+      "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.16527777777777777
+    },
+    {
+      "title": "Inside the race for control of NASA's Jet Propulsion Laboratory",
+      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.15
+    },
+    {
       "title": "Inside the L.A. library parking lot that has become a haven for homeless women",
       "link": "https://www.latimes.com/california/story/2026-11-28/inside-la-library-parking-lot-that-has-become-haven-for-homeless-women",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -29,18 +47,6 @@
       "link": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": -0.09351851851851851
-    },
-    {
-      "title": "Inside the race for control of NASA's Jet Propulsion Laboratory",
-      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Early endorsements leave labor in unusual position at start of Becerra era",
-      "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.16527777777777777
     },
     {
       "title": "California's ocean temperatures are shattering records and fueling dangerous flooding",
@@ -73,12 +79,6 @@
       "sentiment": 0.05833333333333335
     },
     {
-      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
-      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.10444444444444445
-    },
-    {
       "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
       "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
@@ -95,6 +95,12 @@
       "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": 0.015000000000000003
+    },
+    {
+      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
+      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.10444444444444445
     },
     {
       "title": "Officials ID woman whose body washed ashore in Newport Beach",
@@ -253,12 +259,6 @@
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
-      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
-      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.3333333333333333
-    },
-    {
       "title": "Parts of Pacifica pier crumble into the ocean in epic day of high tides, powerful waves",
       "link": "https://www.latimes.com/california/story/2026-11-25/la-me-king-tides-explainer",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
@@ -287,6 +287,12 @@
       "link": "https://www.latimes.com/california/story/2026-11-25/lapd-police-shootings-report",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
       "sentiment": 0.061996452621452584
+    },
+    {
+      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
+      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.3333333333333333
     },
     {
       "title": "Malibu again delays rollout of speed cameras for deadly section of PCH",
@@ -361,12 +367,6 @@
       "sentiment": 0.21666666666666665
     },
     {
-      "title": "Terror shadowed the 1984 L.A. Olympics. It offers lessons for 2028",
-      "link": "https://www.latimes.com/california/story/2026-11-24/terror-shadowed-1984-la-summer-olympics-lessons-for-2028",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.05
-    },
-    {
       "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
       "link": "https://www.latimes.com/business/story/2026-11-24/jensen-huang-is-back-at-nvidia-but-his-startling-return-causes-more-scrutiny",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
@@ -389,6 +389,12 @@
       "link": "https://www.latimes.com/environment/story/2026-11-24/after-landfill-explosion-families-urge-extension-temporary-housing",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
       "sentiment": -0.15000000000000002
+    },
+    {
+      "title": "Terror shadowed the 1984 L.A. Olympics. It offers lessons for 2028",
+      "link": "https://www.latimes.com/california/story/2026-11-24/terror-shadowed-1984-la-summer-olympics-lessons-for-2028",
+      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.05
     },
     {
       "title": "Afghan journalist freed from California detention after 22 months",
