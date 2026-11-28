@@ -1,10 +1,64 @@
 {
   "entries": [
     {
-      "title": "Family demands justice after dad gunned down on Thanksgiving while giving Uber rides",
+      "title": "Boy, 15, found dead in violence-plagued NYC juvenile lockup just 10 days after brutal stabbing",
+      "link": "https://nypost.com/2026/11/28/us-news/boy-15-found-dead-at-brooklyns-crossroads-juvenile-center/",
+      "published": "Sat, 28 Nov 2026 15:53:51 -0500",
+      "sentiment": -0.35769230769230764
+    },
+    {
+      "title": "Bondi Beach shooting survivor will return to site of terror attack to celebrate Hanukkah",
+      "link": "https://nypost.com/2026/11/28/us-news/bondi-beach-shooting-survivor-will-celebrate-hanukkah-at-site-of-terror-attack/",
+      "published": "Sat, 28 Nov 2026 15:23:17 -0500",
+      "sentiment": -0.2
+    },
+    {
+      "title": "Blue Hippo balloon returns to Macy’s Thanksgiving Day Parade 95 years after being lost",
+      "link": "https://nypost.com/2026/11/28/us-news/blue-hippo-returns-to-macys-parade-95-years-after-original-went-missing-in-wild-contest/",
+      "published": "Sat, 28 Nov 2026 15:14:08 -0500",
+      "sentiment": -0.15625
+    },
+    {
+      "title": "Trump calls flooded DC golf course an ‘act of God’ while pressuring judge for makeover",
+      "link": "https://nypost.com/2026/11/28/us-news/trump-invokes-act-of-god-to-pressure-judge-over-east-potomac-golf-course-rehab/",
+      "published": "Sat, 28 Nov 2026 15:13:47 -0500",
+      "sentiment": 0.22999999999999998
+    },
+    {
+      "title": "‘Deadbeat’ wellness guru Deepak Chopra faces $1.8M tax bill",
+      "link": "https://nypost.com/2026/11/28/us-news/wellness-guru-deepak-chopra-wife-owe-nearly-1-8m-in-federal-and-nyc-taxes/",
+      "published": "Sat, 28 Nov 2026 15:05:07 -0500",
+      "sentiment": 0.11818181818181818
+    },
+    {
+      "title": "NYC nursing home residents serve up blunt romance advice for Gen Z: ‘No money, no honey’",
+      "link": "https://nypost.com/2026/11/28/us-news/nyc-nursing-home-residents-serve-up-no-nonsense-romance-advice-for-gen-z-staffers/",
+      "published": "Sat, 28 Nov 2026 14:59:14 -0500",
+      "sentiment": 0.5
+    },
+    {
+      "title": "California’s ‘ski-flation’ hits hellish new high as dozens of resorts open early — but there’s still some hidden bargains",
+      "link": "https://nypost.com/2026/11/28/us-news/california-ski-prices-surge-up-to-9-but-these-resorts-still-offer-cheap-lift-tickets/",
+      "published": "Sat, 28 Nov 2026 14:57:57 -0500",
+      "sentiment": 0.07161616161616162
+    },
+    {
+      "title": "Macy’s Thanksgiving Day Parade was all gravy after first-ever weather postponement",
+      "link": "https://nypost.com/2026/11/28/us-news/macys-thanksgiving-day-parade-was-all-gravy-after-first-ever-weather-postponement/",
+      "published": "Sat, 28 Nov 2026 14:51:42 -0500",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Another large earthquake smashes Los Angeles — hours after magnitude 5.0 shook the city and sent multiple aftershocks",
+      "link": "https://nypost.com/2026/11/28/us-news/another-earthquake-shakes-los-angeles-hours-after-magnitude-5-0-quake/",
+      "published": "Sat, 28 Nov 2026 14:49:33 -0500",
+      "sentiment": 0.10714285714285714
+    },
+    {
+      "title": "Family demands justice after dad gunned down by teen on Thanksgiving while driving Uber",
       "link": "https://nypost.com/2026/11/28/us-news/florida-uber-driver-gunned-down-in-thanksgiving-carjacking/",
       "published": "Sat, 28 Nov 2026 14:44:46 -0500",
-      "sentiment": -0.11851851851851852
+      "sentiment": -0.10158730158730159
     },
     {
       "title": "Official report reveals exactly what sent 30 runners to hospital with ‘unusual symptoms’ at California half marathon",
@@ -65,60 +119,6 @@
       "link": "https://nypost.com/2026/11/28/us-news/pacific-power-wants-to-hike-rates-by-60-for-four-northern-california-counties/",
       "published": "Sat, 28 Nov 2026 12:21:03 -0500",
       "sentiment": -0.1
-    },
-    {
-      "title": "AOC leads DSA voting for party’s 2028 endorsement — as closest ‘Squad’ rival trails far behind",
-      "link": "https://nypost.com/2026/11/28/us-news/aoc-leads-dsa-voting-for-partys-2028-endorsement-as-closest-squad-rival-trails-far-behind/",
-      "published": "Sat, 28 Nov 2026 12:13:23 -0500",
-      "sentiment": 0.09166666666666666
-    },
-    {
-      "title": "NYC flights account for a quarter of excessive tarmac delays in US, federal report reveals",
-      "link": "https://nypost.com/2026/11/28/us-news/nyc-flights-account-for-a-quarter-of-nations-excessive-tarmac-delays-federal-report-reveals/",
-      "published": "Sat, 28 Nov 2026 11:56:01 -0500",
-      "sentiment": -0.125
-    },
-    {
-      "title": "Boy, 12, charged with attempted murder in brutal NYC subway beatdown over noise",
-      "link": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
-      "published": "Sat, 28 Nov 2026 11:18:16 -0500",
-      "sentiment": -0.4261111111111111
-    },
-    {
-      "title": "Army’s Iowa lead explosion did not contribute to rise in contamination: EPA",
-      "link": "https://nypost.com/2026/11/28/us-news/armys-iowa-lead-explosion-did-not-contribute-rise-in-contamination-epa/",
-      "published": "Sat, 28 Nov 2026 11:12:47 -0500",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Two earthquakes jolt California overnight Saturday as rumblings increase in size",
-      "link": "https://nypost.com/2026/11/28/us-news/two-earthquakes-hit-california-overnight-saturday/",
-      "published": "Sat, 28 Nov 2026 10:44:11 -0500",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles",
-      "link": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/",
-      "published": "Sat, 28 Nov 2026 10:30:28 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "5 adults, 2 teens rushed to hospital after gunfire erupts at birthday party: cops",
-      "link": "https://nypost.com/2026/11/28/us-news/5-adults-2-teens-rushed-to-hospital-after-gunfire-erupts-at-birthday-party/",
-      "published": "Sat, 28 Nov 2026 10:11:32 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Bandits ransack AI shipments in California — as $20M tech appears on China’s black market",
-      "link": "https://nypost.com/2026/11/28/us-news/thieves-target-california-ai-shipments-to-resell-in-china-amid-tech-bans/",
-      "published": "Sat, 28 Nov 2026 10:00:00 -0500",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "Incoming Rep. Anthony Constantino clarifies his comment on turning ‘every gay American’ into a Republican",
-      "link": "https://nypost.com/2026/11/28/us-news/anthony-constantino-says-hes-not-gay-after-bid-to-get-gays-to-gop/",
-      "published": "Sat, 28 Nov 2026 09:44:06 -0500",
-      "sentiment": 0.06666666666666667
     }
   ]
 }
