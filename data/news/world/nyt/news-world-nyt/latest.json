@@ -2,8 +2,8 @@
   "entries": [
     {
       "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/freed-from-a-notorious-syrian-prison-but-still-trapped-by-its-terror.html",
-      "published": "Sat, 28 Nov 2026 10:00:23 +0000",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+      "published": "Sat, 28 Nov 2026 16:22:55 +0000",
       "sentiment": -0.1416666666666667
     },
     {
@@ -13,16 +13,34 @@
       "sentiment": 0.0
     },
     {
+      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+      "published": "Sat, 28 Nov 2026 15:39:19 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
       "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
       "published": "Sat, 28 Nov 2026 10:00:44 +0000",
       "sentiment": 0.2125
     },
     {
-      "title": "Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home?",
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
       "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
       "published": "Sat, 28 Nov 2026 05:01:10 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+      "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+      "published": "Sat, 28 Nov 2026 15:45:00 +0000",
+      "sentiment": 0.05
+    },
+    {
+      "title": "Violent Protests in Albania: What to Know",
+      "link": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+      "published": "Sat, 28 Nov 2026 16:10:23 +0000",
+      "sentiment": -0.8
     },
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
@@ -41,12 +59,6 @@
       "link": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
       "published": "Sat, 28 Nov 2026 15:29:38 +0000",
       "sentiment": -0.3
-    },
-    {
-      "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
-      "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
-      "published": "Fri, 27 Nov 2026 13:33:49 +0000",
-      "sentiment": 0.075
     },
     {
       "title": "Plaque by Plaque, Russia Erases the Memory of the Gulag’s Horrors",
@@ -73,24 +85,6 @@
       "sentiment": 0.10000000000000002
     },
     {
-      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-      "published": "Fri, 27 Nov 2026 21:41:12 +0000",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-      "link": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-      "published": "Fri, 27 Nov 2026 21:17:12 +0000",
-      "sentiment": 0.13999999999999999
-    },
-    {
-      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
-      "link": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
-      "published": "Sat, 28 Nov 2026 15:39:19 +0000",
-      "sentiment": 0.0
-    },
-    {
       "title": "Retail Therapy",
       "link": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
       "published": "Sat, 28 Nov 2026 11:19:47 +0000",
@@ -115,16 +109,34 @@
       "sentiment": 0.15
     },
     {
+      "title": "Russia’s Big Ambitions for A.I. Are Undercut by Constraints of War",
+      "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
+      "published": "Fri, 27 Nov 2026 21:41:12 +0000",
+      "sentiment": -0.15
+    },
+    {
       "title": "Spanish Police Find a Vast Marijuana Bunker Beneath a Backyard Playground",
       "link": "https://www.nytimes.com/2026/11/27/world/europe/marijuana-farm-spain-playground.html",
       "published": "Fri, 27 Nov 2026 17:45:33 +0000",
       "sentiment": -0.07714285714285714
     },
     {
+      "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+      "link": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+      "published": "Fri, 27 Nov 2026 21:17:12 +0000",
+      "sentiment": 0.13999999999999999
+    },
+    {
       "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
       "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
       "published": "Fri, 27 Nov 2026 15:18:58 +0000",
       "sentiment": 0.18333333333333335
+    },
+    {
+      "title": "Puma Shen, Critic of China, Could be the Next Mayor of Taipei",
+      "link": "https://www.nytimes.com/2026/11/27/world/asia/puma-shen-taiwan-election-china.html",
+      "published": "Fri, 27 Nov 2026 13:33:49 +0000",
+      "sentiment": 0.075
     },
     {
       "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
@@ -135,7 +147,7 @@
     {
       "title": "Why Russia Is Erasing Stalin’s Crimes",
       "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-      "published": "Fri, 27 Nov 2026 16:29:46 +0000",
+      "published": "Sat, 28 Nov 2026 16:28:07 +0000",
       "sentiment": 0.3333333333333333
     },
     {
@@ -341,18 +353,6 @@
       "link": "https://www.nytimes.com/2026/11/25/world/asia/indonesia-miners-trapped.html",
       "published": "Thu, 26 Nov 2026 14:52:43 +0000",
       "sentiment": -0.19999999999999998
-    },
-    {
-      "title": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
-      "link": "https://www.nytimes.com/2026/11/25/world/americas/mexico-prosecutor-cia-us.html",
-      "published": "Wed, 25 Nov 2026 22:30:27 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "How an Iranian Ally Gained the Upper Hand in Yemen’s War",
-      "link": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
-      "published": "Wed, 25 Nov 2026 13:59:32 +0000",
-      "sentiment": 0.25
     }
   ]
 }
