@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "title": "Two earthquakes jolt California overnight Saturday as rumblings increase in size",
+      "link": "https://nypost.com/2026/11/28/us-news/two-earthquakes-hit-california-overnight-saturday/",
+      "published": "Sat, 28 Nov 2026 10:44:11 -0500",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Congress demands Pentagon stop stonewalling on release of UFO files — including mysterious flying triangles",
+      "link": "https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/",
+      "published": "Sat, 28 Nov 2026 10:30:28 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "5 adults, 2 teens rushed to hospital after gunfire erupts at birthday party: cops",
+      "link": "https://nypost.com/2026/11/28/us-news/5-adults-2-teens-rushed-to-hospital-after-gunfire-erupts-at-birthday-party/",
+      "published": "Sat, 28 Nov 2026 10:11:32 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Bandits ransack AI shipments in California — as $20M tech appears on China’s black market",
+      "link": "https://nypost.com/2026/11/28/us-news/thieves-target-california-ai-shipments-to-resell-in-china-amid-tech-bans/",
+      "published": "Sat, 28 Nov 2026 10:00:00 -0500",
+      "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "Incoming Rep. Anthony Constantino clarifies his comment on turning ‘every gay American’ into a Republican",
+      "link": "https://nypost.com/2026/11/28/us-news/anthony-constantino-says-hes-not-gay-after-bid-to-get-gays-to-gop/",
+      "published": "Sat, 28 Nov 2026 09:44:06 -0500",
+      "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "Upstate NY’s SUNY college plagued by gun violence: ‘I don’t want to be here anymore’",
+      "link": "https://nypost.com/2026/11/28/us-news/tiny-suny-college-in-the-catskills-plagued-by-gun-violence/",
+      "published": "Sat, 28 Nov 2026 09:12:08 -0500",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang faces Capitol Hill grilling over affairs, China chip sales after reinstatement",
+      "link": "https://nypost.com/2026/11/28/us-news/nvidia-ceo-jensen-huang-faces-capitol-hill-grilling-over-affairs-china-chip-sales/",
+      "published": "Sat, 28 Nov 2026 08:56:55 -0500",
+      "sentiment": 0.0
+    },
+    {
       "title": "US overdose deaths drop to 6-year low, but one state’s OD tragedies doubled: study",
       "link": "https://nypost.com/2026/11/28/us-news/us-overdose-deaths-drop-to-6-year-low-but-one-states-od-tragedies-doubled-study/",
       "published": "Sat, 28 Nov 2026 08:46:39 -0500",
@@ -71,48 +113,6 @@
       "link": "https://nypost.com/2026/11/28/us-news/nyc-mayor-mamdani-has-surgery-after-tearing-achilles-tendon-playing-soccer/",
       "published": "Sat, 28 Nov 2026 00:51:13 -0500",
       "sentiment": 0.10551948051948051
-    },
-    {
-      "title": "Bloody brawl erupts in chairlift line at popular Vermont ski resort",
-      "link": "https://nypost.com/2026/11/28/us-news/brawl-erupts-in-chairlift-line-at-vermonts-killington-resort/",
-      "published": "Sat, 28 Nov 2026 00:26:49 -0500",
-      "sentiment": -0.10000000000000003
-    },
-    {
-      "title": "US military disables tanker ship attempting to slip through Iran blockade on Thanksgiving Day",
-      "link": "https://nypost.com/2026/11/27/us-news/us-military-disables-tanker-ship-attempting-to-slip-through-iran-blockade-on-thanksgiving-day/",
-      "published": "Fri, 27 Nov 2026 23:53:22 -0500",
-      "sentiment": -0.15000000000000002
-    },
-    {
-      "title": "Colorado driver blocking and egging dozens of Waymos in bizarre spree",
-      "link": "https://nypost.com/2026/11/27/us-news/colorado-driver-blocking-egging-waymos-in-bizarre-spree/",
-      "published": "Fri, 27 Nov 2026 23:47:10 -0500",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Florida woman sporting ‘Retired Drug Dealer’ T-shirt busted with crack cocaine: sheriff",
-      "link": "https://nypost.com/2026/11/27/us-news/florida-woman-wearing-retired-drug-dealer-t-shirt-arrested-on-narcotics-charges-sheriff/",
-      "published": "Fri, 27 Nov 2026 22:07:29 -0500",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Bald eagle with lead poisoning euthanized ‘to end suffering’ after bozos callously took selfies with sick bird",
-      "link": "https://nypost.com/2026/11/27/us-news/bald-eagle-with-lead-poisoning-euthanized-after-bozos-callously-took-selfies/",
-      "published": "Fri, 27 Nov 2026 21:44:03 -0500",
-      "sentiment": -0.32857142857142857
-    },
-    {
-      "title": "Frail 92-year-old Texas mom charged with killing her 5-year-old son — 57 years after his death",
-      "link": "https://nypost.com/2026/11/27/us-news/texas-mom-92-charged-with-killing-her-5-year-old-son-57-years-later/",
-      "published": "Fri, 27 Nov 2026 20:21:55 -0500",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Moment entire California lifeguard tower is washed into the ocean by massive swells",
-      "link": "https://nypost.com/2026/11/27/us-news/moment-entire-laguna-beach-lifeguard-tower-is-washed-into-the-ocean-by-massive-swells/",
-      "published": "Fri, 27 Nov 2026 19:20:48 -0500",
-      "sentiment": -0.039999999999999994
     }
   ]
 }
