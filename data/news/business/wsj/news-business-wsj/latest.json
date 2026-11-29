@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "How Flight-School Mechanics Exposed an Aviation Safety Flaw",
+      "link": "https://www.wsj.com/articles/how-flight-school-mechanics-exposed-an-aviation-safety-flaw-ff170f36?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 29 Nov 2026 12:02:00 GMT",
+      "sentiment": 0.05000000000000001
+    },
+    {
+      "title": "How Energy Drinks Found a $4 Billion Untapped Market in Women",
+      "link": "https://www.wsj.com/business/retail/energy-drinks-women-f940e6a7?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 29 Nov 2026 12:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
       "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 02:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6?mod=pls_whats_news_us_business_f",
       "published": "Sat, 28 Nov 2026 18:00:00 GMT",
       "sentiment": 0.35
-    },
-    {
-      "title": "Americans Have More Riding on the Stock Market Than Ever",
-      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 28 Nov 2026 12:02:00 GMT",
-      "sentiment": 0.13333333333333333
-    },
-    {
-      "title": "The Newsletter Bonanza Is Slowing Down",
-      "link": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 28 Nov 2026 12:00:00 GMT",
-      "sentiment": 0.17222222222222222
     },
     {
       "title": "Lumibird Shares Surge After Thales Targets Majority Stake in $483 Million Laser Deal",
@@ -313,6 +313,12 @@
       "sentiment": 0.29166666666666663
     },
     {
+      "title": "The Newsletter Bonanza Is Slowing Down",
+      "link": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 28 Nov 2026 12:00:00 GMT",
+      "sentiment": 0.17222222222222222
+    },
+    {
       "title": "News Quiz for Nov. 28, 2026",
       "link": "https://www.wsj.com/articles/news-quiz-for-nov-28-2026-62cce1b4?mod=pls_whats_news_us_business_f",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/business/media/these-charts-show-how-fed-up-americans-are-with-the-cost-of-streaming-133a63ca?mod=pls_whats_news_us_business_f",
       "published": "Wed, 25 Nov 2026 03:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Friendship Breakup That Led to Bob Iger’s Biggest Boardroom Fight",
-      "link": "https://www.wsj.com/business/media/disney-iger-perlmutter-house-of-mouse-robbie-whelan-book-59f658f9?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 25 Nov 2026 01:00:00 GMT",
-      "sentiment": 0.018181818181818174
     },
     {
       "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
@@ -433,6 +433,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "Americans Have More Riding on the Stock Market Than Ever",
+      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 28 Nov 2026 12:02:00 GMT",
+      "sentiment": 0.13333333333333333
+    },
+    {
       "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
       "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=pls_whats_news_us_business_f",
       "published": "Fri, 27 Nov 2026 17:12:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": 0.11458333333333333
     },
     {
-      "title": "Jensen Huang, Trump and the 11 Days That Rocked Nvidia",
-      "link": "https://www.wsj.com/finance/stocks/jensen-huang-trump-and-the-11-days-that-rocked-nvidia-604fff0b?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 25 Nov 2026 22:27:00 GMT",
-      "sentiment": -0.07777777777777778
-    },
-    {
       "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
       "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 02:00:00 GMT",
@@ -481,16 +481,16 @@
       "sentiment": 0.17222222222222222
     },
     {
-      "title": "A Young Professional’s Guide to Getting on the Credit-Card Points Ladder",
-      "link": "https://www.wsj.com/business/a-young-professionals-guide-to-getting-on-the-credit-card-points-ladder-95161d57?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 28 Nov 2026 19:00:00 GMT",
-      "sentiment": 0.14927272727272728
-    },
-    {
       "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
       "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 01:00:00 GMT",
       "sentiment": 0.43333333333333335
+    },
+    {
+      "title": "A Young Professional’s Guide to Getting on the Credit-Card Points Ladder",
+      "link": "https://www.wsj.com/business/a-young-professionals-guide-to-getting-on-the-credit-card-points-ladder-95161d57?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 28 Nov 2026 19:00:00 GMT",
+      "sentiment": 0.14927272727272728
     },
     {
       "title": "Best Small-Business Loans in November 2026",
