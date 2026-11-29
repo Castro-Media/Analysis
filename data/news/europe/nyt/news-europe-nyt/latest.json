@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Who is Santiago Abascal, the leader of Spain’s surging far right?",
+      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+      "published": "Sun, 29 Nov 2026 22:52:31 +0000",
+      "sentiment": 0.19285714285714284
+    },
+    {
+      "title": "Turnout reaches levels rarely seen in 50 years.",
+      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+      "published": "Sun, 29 Nov 2026 22:29:19 +0000",
+      "sentiment": 0.3
+    },
+    {
       "title": "Theodore Zeldin, Historian Who Dazzled the French, Dies at 93",
       "link": "https://www.nytimes.com/2026/11/29/books/theodore-zeldin-dead.html",
       "published": "Sun, 29 Nov 2026 19:36:51 +0000",
@@ -9,7 +21,7 @@
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
-      "published": "Sun, 29 Nov 2026 20:30:13 +0000",
+      "published": "Sun, 29 Nov 2026 22:10:25 +0000",
       "sentiment": 0.5
     },
     {
@@ -107,18 +119,6 @@
       "link": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
       "published": "Fri, 27 Nov 2026 10:00:10 +0000",
       "sentiment": -0.875
-    },
-    {
-      "title": "Why Russia Is Erasing Stalin’s Crimes",
-      "link": "https://www.nytimes.com/video/world/europe/100000010915175/why-russia-is-erasing-stalins-crimes.html",
-      "published": "Sat, 28 Nov 2026 16:28:07 +0000",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "U.K. Releases Files on Peter Mandelson, Ambassador Tied to Jeffrey Epstein",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/peter-mandelson-epstein-uk.html",
-      "published": "Thu, 26 Nov 2026 21:40:10 +0000",
-      "sentiment": 0.1787878787878788
     }
   ]
 }
