@@ -19,6 +19,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "published": "Sun, 29 Nov 2026 08:49:35 +0000",
+      "sentiment": 0.325
+    },
+    {
       "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
       "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
       "published": "Sat, 28 Nov 2026 23:27:14 +0000",
@@ -47,12 +53,6 @@
       "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
       "published": "Sat, 28 Nov 2026 10:00:44 +0000",
       "sentiment": 0.2125
-    },
-    {
-      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-      "published": "Sat, 28 Nov 2026 05:01:10 +0000",
-      "sentiment": 0.0
     },
     {
       "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
@@ -85,12 +85,6 @@
       "sentiment": -0.3
     },
     {
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "published": "Sun, 29 Nov 2026 08:49:35 +0000",
-      "sentiment": 0.325
-    },
-    {
       "title": "Retail Therapy",
       "link": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
       "published": "Sat, 28 Nov 2026 11:19:47 +0000",
@@ -101,6 +95,12 @@
       "link": "https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html",
       "published": "Sat, 28 Nov 2026 11:00:08 +0000",
       "sentiment": 0.033333333333333326
+    },
+    {
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+      "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "published": "Sat, 28 Nov 2026 05:01:10 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
@@ -229,16 +229,16 @@
       "sentiment": 0.05238095238095238
     },
     {
-      "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
-      "link": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
-      "published": "Thu, 26 Nov 2026 10:04:18 +0000",
-      "sentiment": -0.1
-    },
-    {
       "title": "El Salvador’s Nayib Bukele Elates Haiti With Fight Against Gangs",
       "link": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
       "published": "Thu, 26 Nov 2026 10:04:18 +0000",
       "sentiment": -0.2
+    },
+    {
+      "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
+      "link": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
+      "published": "Thu, 26 Nov 2026 10:04:18 +0000",
+      "sentiment": -0.1
     },
     {
       "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
