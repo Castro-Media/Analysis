@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree",
+      "link": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
+      "published": "Mon, 30 Nov 2026 21:09:09 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
       "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
       "published": "Mon, 30 Nov 2026 20:04:36 +0000",
@@ -31,10 +37,10 @@
       "sentiment": 0.26212121212121214
     },
     {
-      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
       "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-      "published": "Mon, 30 Nov 2026 20:19:38 +0000",
-      "sentiment": -0.3333333333333333
+      "published": "Mon, 30 Nov 2026 21:05:29 +0000",
+      "sentiment": -0.22000000000000003
     },
     {
       "title": "In Hotels and on Cruise Ships, Bunk Beds May Be the Cheaper Option",
@@ -281,12 +287,6 @@
       "link": "https://www.nytimes.com/2026/11/25/business/trump-tariffs-trade.html",
       "published": "Wed, 25 Nov 2026 15:58:36 +0000",
       "sentiment": 0.1318181818181818
-    },
-    {
-      "title": "Why the Nvidia Rally Fizzled",
-      "link": "https://www.nytimes.com/2026/11/25/business/dealbook/nvidia-huang-ai-rally.html",
-      "published": "Wed, 25 Nov 2026 12:53:55 +0000",
-      "sentiment": -0.6
     }
   ]
 }
