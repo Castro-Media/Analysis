@@ -13,9 +13,9 @@
       "sentiment": 0.45
     },
     {
-      "title": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "published": "Mon, 30 Nov 2026 13:10:10 +0000",
+      "published": "Mon, 30 Nov 2026 14:29:09 +0000",
       "sentiment": 0.1625
     },
     {
@@ -23,6 +23,12 @@
       "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
       "published": "Mon, 30 Nov 2026 10:04:01 +0000",
       "sentiment": 0.15
+    },
+    {
+      "title": "French Former President Loses Appeal in Graft Case",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+      "published": "Mon, 30 Nov 2026 14:04:31 +0000",
+      "sentiment": -0.2
     },
     {
       "title": "French Politician Convicted of Glorifying Terrorism in Social Media Post",
@@ -33,14 +39,14 @@
     {
       "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-      "published": "Mon, 30 Nov 2026 12:37:33 +0000",
+      "published": "Mon, 30 Nov 2026 14:17:37 +0000",
       "sentiment": 0.0
     },
     {
-      "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
+      "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-      "published": "Mon, 30 Nov 2026 08:49:44 +0000",
-      "sentiment": 0.1380952380952381
+      "published": "Mon, 30 Nov 2026 13:55:29 +0000",
+      "sentiment": 0.1578231292517007
     },
     {
       "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
@@ -79,12 +85,6 @@
       "sentiment": -0.06666666666666665
     },
     {
-      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-      "published": "Sun, 29 Nov 2026 13:00:55 +0000",
-      "sentiment": 0.04545454545454545
-    },
-    {
       "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
       "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
       "published": "Sun, 29 Nov 2026 22:57:23 +0000",
@@ -115,6 +115,12 @@
       "sentiment": 0.05555555555555555
     },
     {
+      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+      "published": "Sun, 29 Nov 2026 13:00:55 +0000",
+      "sentiment": 0.04545454545454545
+    },
+    {
       "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
       "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
       "published": "Sun, 29 Nov 2026 12:02:04 +0000",
@@ -129,7 +135,7 @@
     {
       "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
       "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "published": "Mon, 30 Nov 2026 01:53:33 +0000",
+      "published": "Mon, 30 Nov 2026 14:37:58 +0000",
       "sentiment": 0.21212121212121213
     },
     {
@@ -329,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
       "published": "Thu, 26 Nov 2026 19:33:06 +0000",
       "sentiment": -0.10000000000000002
-    },
-    {
-      "title": "Gérard Depardieu Is Ordered to Stand Trial Over Rape Accusation",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/france-depardieu-rape-trial.html",
-      "published": "Thu, 26 Nov 2026 14:17:40 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Net Migration to U.K. Falls to Lowest Level Since 1997, Excluding Pandemic",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/uk-net-migration-data.html",
-      "published": "Thu, 26 Nov 2026 18:52:50 +0000",
-      "sentiment": 0.05238095238095238
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Tech Stocks Set to Keep Regaining Ground",
+      "title": "Stock Market Today: Tech Stocks Keep Regaining Ground",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 10:01:18 GMT",
       "sentiment": 0.0
@@ -103,6 +103,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Treasury Yields Rise Ahead of Labor Data",
+      "link": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
+      "published": "Mon, 30 Nov 2026 14:17:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 12:48:00 GMT",
@@ -127,16 +133,10 @@
       "sentiment": 0.2
     },
     {
-      "title": "What Happens to U.S. Economy if AI Boom Goes Bust?",
-      "link": "https://www.wsj.com/finance/investing/what-happens-to-u-s-economy-if-ai-boom-goes-bust-bbf29973?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 11:28:00 GMT",
-      "sentiment": 0.75
-    },
-    {
-      "title": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
+      "title": "U.S. Stocks Rise as Tech Stocks Keep Regaining Ground",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 13:27:00 GMT",
-      "sentiment": -0.0002840909090909144
+      "published": "Mon, 30 Nov 2026 14:53:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Spain’s Banks, Property, Data-Center Stocks to Gain From Election Results",
@@ -199,6 +199,18 @@
       "sentiment": 0.3666666666666667
     },
     {
+      "title": "Oil Futures Rise As OPEC+ Puts Off 2027 Output Decisions",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
+      "published": "Mon, 30 Nov 2026 14:41:00 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
+      "published": "Mon, 30 Nov 2026 14:18:00 GMT",
+      "sentiment": 0.17777777777777778
+    },
+    {
       "title": "Gold Headed for Monthly Decline on Dollar, Rate Bets",
       "link": "https://www.wsj.com/finance/commodities-futures/golds-rebound-likely-to-remain-uneven-7e11b5f6?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 09:26:00 GMT",
@@ -211,22 +223,10 @@
       "sentiment": 0.15
     },
     {
-      "title": "Oil Prices Mixed; May Be Buoyed by Supply Concerns",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 01:21:00 GMT",
-      "sentiment": 0.025
-    },
-    {
       "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-markets-track-mideast-developments-u-s-inventories-6daf3fb1?mod=rss_markets_main",
       "published": "Fri, 27 Nov 2026 20:47:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-as-front-month-shifts-to-january-3b1ef621?mod=rss_markets_main",
-      "published": "Fri, 27 Nov 2026 20:44:00 GMT",
-      "sentiment": 0.15
     },
     {
       "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
