@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "title": "Beyond Resilience: How Life Goes On in Lebanon",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+      "published": "Mon, 30 Nov 2026 10:00:58 +0000",
+      "sentiment": 0.033333333333333326
+    },
+    {
+      "title": "Are We Closer Than We Think to World War III?",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+      "published": "Mon, 30 Nov 2026 10:00:32 +0000",
+      "sentiment": 0.45
+    },
+    {
+      "title": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "published": "Mon, 30 Nov 2026 09:07:34 +0000",
+      "sentiment": 0.1143939393939394
+    },
+    {
+      "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
+      "published": "Mon, 30 Nov 2026 10:04:01 +0000",
+      "sentiment": 0.15
+    },
+    {
+      "title": "With Gaza Cease-Fire Stalled, Trump Convenes Board of Peace",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+      "published": "Mon, 30 Nov 2026 10:39:45 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Vox Party Gains as Spain Swings Right, Testing European Politics",
       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
       "published": "Mon, 30 Nov 2026 08:49:44 +0000",
@@ -31,10 +61,10 @@
       "sentiment": -0.016666666666666663
     },
     {
-      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+      "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
       "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-      "published": "Mon, 30 Nov 2026 09:47:35 +0000",
-      "sentiment": -0.09166666666666667
+      "published": "Mon, 30 Nov 2026 10:43:08 +0000",
+      "sentiment": -0.00416666666666667
     },
     {
       "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
@@ -53,42 +83,6 @@
       "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
       "published": "Sun, 29 Nov 2026 18:03:32 +0000",
       "sentiment": 0.05555555555555555
-    },
-    {
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "published": "Mon, 30 Nov 2026 01:53:33 +0000",
-      "sentiment": 0.21212121212121213
-    },
-    {
-      "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-      "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-      "published": "Sun, 29 Nov 2026 12:02:04 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
-      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-      "published": "Sun, 29 Nov 2026 17:40:33 +0000",
-      "sentiment": -0.03571428571428571
-    },
-    {
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
-      "published": "Sun, 29 Nov 2026 06:06:17 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-      "published": "Sat, 28 Nov 2026 22:56:52 +0000",
-      "sentiment": -0.1416666666666667
-    },
-    {
-      "title": "Spain’s Far Right Expected to Offer Clues About Joining New Government",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "published": "Mon, 30 Nov 2026 09:07:34 +0000",
-      "sentiment": 0.1143939393939394
     },
     {
       "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
@@ -115,10 +109,34 @@
       "sentiment": 0.5
     },
     {
+      "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+      "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+      "published": "Sun, 29 Nov 2026 12:02:04 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "How Demand for Gold Is Fueling Tuberculosis",
       "link": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
       "published": "Sun, 29 Nov 2026 15:05:41 +0000",
       "sentiment": -0.5
+    },
+    {
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+      "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "published": "Mon, 30 Nov 2026 01:53:33 +0000",
+      "sentiment": 0.21212121212121213
+    },
+    {
+      "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+      "link": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "published": "Sun, 29 Nov 2026 17:40:33 +0000",
+      "sentiment": -0.03571428571428571
+    },
+    {
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+      "published": "Sun, 29 Nov 2026 06:06:17 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Spain’s Far Right Makes an Electoral Breakthrough: What to Know",
@@ -167,6 +185,12 @@
       "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
       "published": "Sat, 28 Nov 2026 10:00:44 +0000",
       "sentiment": 0.2125
+    },
+    {
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+      "published": "Sat, 28 Nov 2026 22:56:52 +0000",
+      "sentiment": -0.1416666666666667
     },
     {
       "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
@@ -317,30 +341,6 @@
       "link": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
       "published": "Thu, 26 Nov 2026 10:04:18 +0000",
       "sentiment": -0.2
-    },
-    {
-      "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
-      "link": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
-      "published": "Thu, 26 Nov 2026 10:04:18 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
-      "link": "https://www.nytimes.com/2026/11/26/climate/seabirds-tracking-hidden-fishing-boats.html",
-      "published": "Thu, 26 Nov 2026 10:04:05 +0000",
-      "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
-      "published": "Thu, 26 Nov 2026 18:23:08 +0000",
-      "sentiment": 0.3666666666666667
-    },
-    {
-      "title": "Lured by High Salaries, Some Brazilians Were Duped Into Fighting for Russia",
-      "link": "https://www.nytimes.com/2026/11/26/world/americas/brazil-recruiting-russia-army.html",
-      "published": "Sat, 28 Nov 2026 21:06:13 +0000",
-      "sentiment": 0.04416666666666667
     }
   ]
 }
