@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Video shows federal agent violently dragging worker out of California grocery store",
+      "link": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+      "published": "Mon, 30 Nov 2026 00:06:33 GMT",
+      "sentiment": -0.4
+    },
+    {
       "title": "Rumors of foul play swirled after 30 Santa Barbara marathon runners fell ill. Officials found a culprit",
       "link": "https://www.latimes.com/california/story/2026-11-29/report-warm-weather-not-poisoning-made-30-santa-barbara-runners-ill",
       "published": "Sun, 29 Nov 2026 19:57:23 GMT",
@@ -25,10 +31,10 @@
       "sentiment": 0.12083333333333335
     },
     {
-      "title": "California elected 48 House Democrats. How the new members want to make their mark",
-      "link": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
+      "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
+      "link": "https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.012121212121212116
+      "sentiment": -0.02121212121212122
     },
     {
       "title": "Ballot measure spending tops $1 billion in California November election",
@@ -37,16 +43,16 @@
       "sentiment": 0.1
     },
     {
-      "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
-      "link": "https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.02121212121212122
-    },
-    {
       "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
       "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "sentiment": -0.06606060606060607
+    },
+    {
+      "title": "California elected 48 House Democrats. How the new members want to make their mark",
+      "link": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.012121212121212116
     },
     {
       "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85",
@@ -109,12 +115,6 @@
       "sentiment": -0.08333333333333333
     },
     {
-      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
-      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
       "title": "Supreme Court at a crossroads over gun rights and assault weapons",
       "link": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -125,6 +125,12 @@
       "link": "https://www.latimes.com/science/story/2026-11-28/whats-next-for-southern-californias-native-born-sea-turtles",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": 0.10714285714285714
+    },
+    {
+      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
+      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "California's ocean temperatures are shattering records and fueling dangerous flooding",
@@ -157,10 +163,10 @@
       "sentiment": 0.05833333333333335
     },
     {
-      "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
-      "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
+      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
+      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.27999999999999997
+      "sentiment": -0.10444444444444445
     },
     {
       "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
@@ -169,16 +175,16 @@
       "sentiment": -0.15
     },
     {
+      "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
+      "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.27999999999999997
+    },
+    {
       "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
       "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": 0.015000000000000003
-    },
-    {
-      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
-      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.10444444444444445
     },
     {
       "title": "Officials ID woman whose body washed ashore in Newport Beach",
@@ -223,22 +229,10 @@
       "sentiment": -1.3877787807814457e-17
     },
     {
-      "title": "After vandalism at UCLA, USC band won't perform at pregame and halftime",
-      "link": "https://www.latimes.com/california/story/2026-11-26/after-alleged-vandalism-at-ucla-usc-band-wont-perform-at-pregame-halftime",
+      "title": "Californians pay taxes for the rest of the country. You're welcome",
+      "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.011111111111111118
-    },
-    {
-      "title": "Caregiving out loud: How humor, candor and pop culture are breaking the silence on an isolating role",
-      "link": "https://www.latimes.com/science/story/2026-11-26/why-family-caregiving-becoming-cultural-conversation",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.02857142857142858
-    },
-    {
-      "title": "Looking for a good deal on a Christmas tree? Try a national forest",
-      "link": "https://www.latimes.com/environment/story/2026-11-26/looking-for-good-deal-on-christmas-tree-try-national-forest",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.11597222222222223
+      "sentiment": 0.29583333333333334
     },
     {
       "title": "A landlord says he's fixing Skid Row's worst buildings. Tenants say they were pushed out",
@@ -253,10 +247,22 @@
       "sentiment": 0.13658008658008658
     },
     {
-      "title": "Californians pay taxes for the rest of the country. You're welcome",
-      "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
+      "title": "Caregiving out loud: How humor, candor and pop culture are breaking the silence on an isolating role",
+      "link": "https://www.latimes.com/science/story/2026-11-26/why-family-caregiving-becoming-cultural-conversation",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.29583333333333334
+      "sentiment": -0.02857142857142858
+    },
+    {
+      "title": "After vandalism at UCLA, USC band won't perform at pregame and halftime",
+      "link": "https://www.latimes.com/california/story/2026-11-26/after-alleged-vandalism-at-ucla-usc-band-wont-perform-at-pregame-halftime",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.011111111111111118
+    },
+    {
+      "title": "Looking for a good deal on a Christmas tree? Try a national forest",
+      "link": "https://www.latimes.com/environment/story/2026-11-26/looking-for-good-deal-on-christmas-tree-try-national-forest",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.11597222222222223
     },
     {
       "title": "Walmart delivery drones are set to touch down in Los Angeles",
@@ -337,10 +343,16 @@
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "Nithya Raman says L.A. child care is 'in crisis.' Here's her plan to change it",
-      "link": "https://www.latimes.com/california/story/2026-11-25/nithya-raman-l-a-child-care-crisis",
+      "title": "Parts of Pacifica pier crumble into the ocean in epic day of high tides, powerful waves",
+      "link": "https://www.latimes.com/california/story/2026-11-25/la-me-king-tides-explainer",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.2
+      "sentiment": 0.14
+    },
+    {
+      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
+      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.3333333333333333
     },
     {
       "title": "'The miracle' in 3-D: Tour brings statue of the Virgin of Guadalupe to L.A. faithful",
@@ -355,22 +367,16 @@
       "sentiment": -0.625
     },
     {
-      "title": "Parts of Pacifica pier crumble into the ocean in epic day of high tides, powerful waves",
-      "link": "https://www.latimes.com/california/story/2026-11-25/la-me-king-tides-explainer",
+      "title": "Nithya Raman says L.A. child care is 'in crisis.' Here's her plan to change it",
+      "link": "https://www.latimes.com/california/story/2026-11-25/nithya-raman-l-a-child-care-crisis",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.14
+      "sentiment": 0.2
     },
     {
       "title": "LAPD shot at more people last year than any other major U.S. police agency, new reports say",
       "link": "https://www.latimes.com/california/story/2026-11-25/lapd-police-shootings-report",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
       "sentiment": 0.061996452621452584
-    },
-    {
-      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
-      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
-      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.3333333333333333
     },
     {
       "title": "Malibu again delays rollout of speed cameras for deadly section of PCH",
@@ -451,6 +457,12 @@
       "sentiment": -0.15000000000000002
     },
     {
+      "title": "Arellano: JD Vance's memoir on becoming Catholic confirms why he can never be president",
+      "link": "https://www.latimes.com/california/story/2026-11-24/jd-vances-memoir-catholic-conversion",
+      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "How California's king tides will play out: Timing, locations, danger zones",
       "link": "https://www.latimes.com/california/story/2026-11-24/california-king-tides-timing-locations-danger-zones",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
@@ -459,12 +471,6 @@
     {
       "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
       "link": "https://www.latimes.com/business/story/2026-11-24/jensen-huang-is-back-at-nvidia-but-his-startling-return-causes-more-scrutiny",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Arellano: JD Vance's memoir on becoming Catholic confirms why he can never be president",
-      "link": "https://www.latimes.com/california/story/2026-11-24/jd-vances-memoir-catholic-conversion",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
       "sentiment": 0.25
     },
@@ -587,12 +593,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-21/lausd-special-education-assistant-molested-juvenile-authorities-say",
       "published": "Sun, 22 Nov 2026 01:53:09 GMT",
       "sentiment": 0.15476190476190477
-    },
-    {
-      "title": "ICE officer seen on video smashing window to detain man at Santa Clarita sheriff's station",
-      "link": "https://www.latimes.com/california/story/2026-11-21/ice-officer-seen-on-video-smashing-window-to-detain-man-at-santa-clarita-sheriffs-station",
-      "published": "Sat, 21 Nov 2026 22:49:38 GMT",
-      "sentiment": 0.0
     }
   ]
 }
