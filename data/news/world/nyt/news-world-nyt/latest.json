@@ -31,10 +31,10 @@
       "sentiment": 0.05555555555555555
     },
     {
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
       "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "published": "Sun, 29 Nov 2026 08:49:36 +0000",
-      "sentiment": 0.325
+      "published": "Mon, 30 Nov 2026 01:53:33 +0000",
+      "sentiment": 0.21212121212121213
     },
     {
       "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
@@ -82,6 +82,12 @@
       "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
       "link": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
       "published": "Sat, 28 Nov 2026 15:45:00 +0000",
+      "sentiment": 0.05
+    },
+    {
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+      "published": "Mon, 30 Nov 2026 02:27:26 +0000",
       "sentiment": 0.05
     },
     {
@@ -289,16 +295,16 @@
       "sentiment": 0.05238095238095238
     },
     {
-      "title": "El Salvador’s Nayib Bukele Elates Haiti With Fight Against Gangs",
-      "link": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
-      "published": "Thu, 26 Nov 2026 10:04:18 +0000",
-      "sentiment": -0.2
-    },
-    {
       "title": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
       "link": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
       "published": "Thu, 26 Nov 2026 10:04:18 +0000",
       "sentiment": -0.1
+    },
+    {
+      "title": "El Salvador’s Nayib Bukele Elates Haiti With Fight Against Gangs",
+      "link": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
+      "published": "Thu, 26 Nov 2026 10:04:18 +0000",
+      "sentiment": -0.2
     },
     {
       "title": "How Birds With GPS and Audio Sensors Track Hidden Fishing Boats",
@@ -341,12 +347,6 @@
       "link": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
       "published": "Thu, 26 Nov 2026 05:01:11 +0000",
       "sentiment": 0.125
-    },
-    {
-      "title": "An Italian Couple Bought a House Built by Pier Paolo Pasolini. Local Villagers Want to Evict Them.",
-      "link": "https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html",
-      "published": "Thu, 26 Nov 2026 05:01:11 +0000",
-      "sentiment": 0.2
     }
   ]
 }
