@@ -1,9 +1,33 @@
 {
   "entries": [
     {
-      "title": "Condé Nast Owner Nears $2.7 Billion Deal for Cruise Operator Lindblad",
+      "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 12:45:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "Condé Nast Owner Strikes $2.7 Billion Deal for Cruise Operator Lindblad",
       "link": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 11:00:00 GMT",
+      "published": "Mon, 30 Nov 2026 12:33:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "The Billionaire Oilman Who Is Winning Big Under Trump",
+      "link": "https://www.wsj.com/business/energy-oil/the-billionaire-oilman-who-is-winning-big-under-trump-6037a385?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
+      "link": "https://www.wsj.com/business/c-suite/cloud-data-strategy-ai-agents-and-the-modern-cfo-9829ae50?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 11:59:00 GMT",
+      "sentiment": 0.2
+    },
+    {
+      "title": "New Tariffs Test U.S.-China Trade Truce",
+      "link": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 11:56:00 GMT",
       "sentiment": 0.13636363636363635
     },
     {
@@ -11,30 +35,6 @@
       "link": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 10:55:00 GMT",
       "sentiment": -0.0125
-    },
-    {
-      "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
-      "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 10:54:00 GMT",
-      "sentiment": 0.4
-    },
-    {
-      "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
-      "link": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 10:30:00 GMT",
-      "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "The Week That Will Show Washington’s AI Party Is Over",
-      "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 01:35:00 GMT",
-      "sentiment": -0.2
-    },
-    {
-      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
-      "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 29 Nov 2026 21:38:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Clariant Agrees to $4.7 Billion Acquisition of New-York Listed Ashland",
@@ -49,6 +49,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+      "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 29 Nov 2026 21:38:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Lumibird Shares Surge After Thales Targets Majority Stake in $483 Million Laser Deal",
       "link": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693?mod=pls_whats_news_us_business_f",
       "published": "Fri, 27 Nov 2026 08:52:00 GMT",
@@ -59,12 +65,6 @@
       "link": "https://www.wsj.com/business/deals/altria-considering-possible-offer-for-imperial-brands-7cef494b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 26 Nov 2026 17:58:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-      "link": "https://www.wsj.com/business/unicredit-clears-final-hurdle-in-commerzbank-takeover-83ae477f?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 26 Nov 2026 08:42:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance",
@@ -127,6 +127,12 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "The Board Ties Complicating a Potential SpaceX-Tesla Merger",
+      "link": "https://www.wsj.com/tech/the-board-ties-complicating-a-potential-spacex-tesla-merger-9bf425c7?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 10:30:00 GMT",
+      "sentiment": 0.08333333333333333
+    },
+    {
       "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
       "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 01:00:00 GMT",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/amazon-autos-plans-to-launch-services-in-u-k-in-early-2027-a637c131?mod=pls_whats_news_us_business_f",
       "published": "Wed, 25 Nov 2026 07:32:00 GMT",
       "sentiment": 0.175
-    },
-    {
-      "title": "The Deadly Problem the Car Industry Can’t Solve: Holdouts Who Won’t Buckle Up",
-      "link": "https://www.wsj.com/business/autos/seat-belt-use-car-crash-fatalities-141a7f9a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 25 Nov 2026 02:00:00 GMT",
-      "sentiment": -0.03181818181818183
     },
     {
       "title": "Opinion | Solar Mandates Are the Real Energy Burden",
@@ -193,6 +193,12 @@
       "sentiment": 0.03125
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2095c935?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 12:48:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
       "link": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 11:37:00 GMT",
@@ -214,12 +220,6 @@
       "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
       "link": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 17:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 27 Nov 2026 20:31:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -433,6 +433,18 @@
       "sentiment": -0.1
     },
     {
+      "title": "Xi Jinping’s Tightening Grip Immobilizes China’s Government",
+      "link": "https://www.wsj.com/articles/xi-jinpings-tightening-grip-immobilizes-chinas-government-207d68fa?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 10:54:00 GMT",
+      "sentiment": 0.4
+    },
+    {
+      "title": "The Week That Will Show Washington’s AI Party Is Over",
+      "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 01:35:00 GMT",
+      "sentiment": -0.2
+    },
+    {
       "title": "Trump’s Immigration Crackdown Is Choking Off a White-Collar Talent Pipeline",
       "link": "https://www.wsj.com/articles/trumps-immigration-crackdown-is-choking-off-a-white-collar-talent-pipeline-dbcd5729?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 16:57:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": 0.14927272727272728
     },
     {
-      "title": "Americans Have More Riding on the Stock Market Than Ever",
-      "link": "https://www.wsj.com/world/americans-have-more-riding-on-the-stock-market-than-ever-69846861?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 28 Nov 2026 12:02:00 GMT",
-      "sentiment": 0.13333333333333333
-    },
-    {
-      "title": "Inside China’s $4 Billion Secondhand Luxury Boom",
-      "link": "https://www.wsj.com/world/china/inside-chinas-4-billion-secondhand-luxury-boom-cfa3dc5c?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 27 Nov 2026 17:12:00 GMT",
-      "sentiment": -0.25
-    },
-    {
       "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
       "link": "https://www.wsj.com/business/airlines/blue-goo-flight-school-plane-crash-c458f272?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 02:00:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": 0.19027777777777777
     },
     {
-      "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
-      "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 29 Nov 2026 01:00:00 GMT",
-      "sentiment": 0.43333333333333335
-    },
-    {
       "title": "The Americans Who Are Unloading Old Clothes and Shoes to Pay for the Holidays",
       "link": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6?mod=pls_whats_news_us_business_f",
       "published": "Sat, 28 Nov 2026 18:00:00 GMT",
       "sentiment": 0.35
+    },
+    {
+      "title": "Automakers Poured Billions Into EVs. Now They’re Racing to Build Hybrids.",
+      "link": "https://www.wsj.com/business/autos/automakers-poured-billions-into-evs-now-theyre-racing-to-build-hybrids-d423eb71?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 29 Nov 2026 01:00:00 GMT",
+      "sentiment": 0.43333333333333335
     },
     {
       "title": "The Newsletter Bonanza Is Slowing Down",
