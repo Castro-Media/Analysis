@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "title": "US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike",
+      "link": "https://nypost.com/2026/12/01/us-news/us-forces-hit-suspected-drug-running-speedboat-in-caribbean-killing-six-in-latest-strike/",
+      "published": "Tue, 01 Dec 2026 07:59:49 -0500",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Millions threatened as mandatory evacuations ordered in LA ahead of rare Level 4 flash flood risk",
+      "link": "https://nypost.com/2026/12/01/us-news/millions-threatened-as-mandatory-evacuations-ordered-in-la-ahead-of-rare-level-4-flash-flood-risk/",
+      "published": "Tue, 01 Dec 2026 07:45:03 -0500",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Terrifying moment tractor-trailer jackknifes into SUV on snowy highway",
+      "link": "https://nypost.com/2026/12/01/us-news/terrifying-moment-tractor-trailer-jackknifes-into-suv-on-snowy-highway/",
+      "published": "Tue, 01 Dec 2026 07:40:19 -0500",
+      "sentiment": -1.0
+    },
+    {
+      "title": "Router ‘incompatibility’ caused rare nationwide ground stop, FAA contractor says",
+      "link": "https://nypost.com/2026/12/01/us-news/router-incompatibility-caused-rare-nationwide-ground-stop-faa-contractor-says/",
+      "published": "Tue, 01 Dec 2026 06:59:21 -0500",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Philadelphia marathon runner Anthony Ellis’ haunting conversation about condition that killed NYC Marathon contestant before suffering same fate",
+      "link": "https://nypost.com/2026/12/01/us-news/philadelphia-marathon-runner-anthony-ellis-haunting-conversation-about-condition-that-killed-nyc-marathon-contestant-before-suffering-same-fate/",
+      "published": "Tue, 01 Dec 2026 06:17:43 -0500",
+      "sentiment": 0.07272727272727272
+    },
+    {
+      "title": "NYC’s pied-à-terre tax faces next huge court battle against billionaires: ‘Day of reckoning’",
+      "link": "https://nypost.com/2026/12/01/us-news/nycs-pied-a-terre-tax-faces-next-huge-court-battle-against-billionaires/",
+      "published": "Tue, 01 Dec 2026 06:00:00 -0500",
+      "sentiment": 0.12999999999999998
+    },
+    {
+      "title": "The Post’s 225 icons: Knicks captured most meaningful title in NYC’s history",
+      "link": "https://nypost.com/2026/12/01/us-news/the-posts-225-icons-knicks-captured-most-meaningful-title-in-nycs-history/",
+      "published": "Tue, 01 Dec 2026 06:00:00 -0500",
+      "sentiment": 0.25
+    },
+    {
       "title": "Alabama city’s program to help black men enter workforce faces scrutiny over discrimination concerns",
       "link": "https://nypost.com/2026/12/01/us-news/alabama-citys-program-to-help-black-men-enter-workforce-faces-scrutiny-over-discrimination-concerns/",
       "published": "Tue, 01 Dec 2026 04:45:47 -0500",
@@ -77,48 +119,6 @@
       "link": "https://nypost.com/2026/11/30/us-news/gavin-newsom-appoints-allies-to-state-roles-costing-taxpayers-958k/",
       "published": "Mon, 30 Nov 2026 21:08:17 -0500",
       "sentiment": 0.14791666666666667
-    },
-    {
-      "title": "California conservatives who moved to Texas are plotting another escape after GOP losses",
-      "link": "https://nypost.com/2026/11/30/us-news/california-conservatives-in-texas-eye-new-move-after-gop-loss/",
-      "published": "Mon, 30 Nov 2026 20:46:33 -0500",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "North Carolina woman dragged out of home by cops claims incident stemmed from flashing headlights to warn fellow drivers",
-      "link": "https://nypost.com/2026/11/30/us-news/north-carolina-woman-dragged-out-of-home-by-cops-claims-incident-stemmed-from-flashing-headlights-to-warn-fellow-drivers/",
-      "published": "Mon, 30 Nov 2026 20:37:25 -0500",
-      "sentiment": 0.15833333333333333
-    },
-    {
-      "title": "Vance meets with incoming Sen. Abdul El-Sayed for ‘polite conversation’ following nasty campaign season",
-      "link": "https://nypost.com/2026/11/30/us-news/vance-meets-with-incoming-sen-abdul-el-sayed-for-polite-conversation-following-nasty-campaign-season/",
-      "published": "Mon, 30 Nov 2026 20:33:06 -0500",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Six family members killed in Mississippi plane crash were related to mayor of famous Utah ski town",
-      "link": "https://nypost.com/2026/11/30/us-news/6-family-members-killed-in-mississippi-plane-crash-were-related-to-utah-mayor/",
-      "published": "Mon, 30 Nov 2026 20:32:18 -0500",
-      "sentiment": 0.09999999999999999
-    },
-    {
-      "title": "Wacky Maryland woman dubbed ‘Barefoot Becky’ and ‘Powerline Patty’ for berating workers restoring power",
-      "link": "https://nypost.com/2026/11/30/us-news/maryland-woman-dubbed-barefoot-becky-and-powerline-patty-for-berating-workers-restoring-power/",
-      "published": "Mon, 30 Nov 2026 20:07:38 -0500",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Anthropic finally reveals bombshell AI cybersecurity news — here’s what it means",
-      "link": "https://nypost.com/2026/11/30/us-news/anthropic-finally-reveals-bombshell-ai-cybersecurity-news-heres-what-it-means/",
-      "published": "Mon, 30 Nov 2026 20:05:44 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Influencer’s Finnish wife nabbed by ICE at California airport was in US illegally for more than a year: feds",
-      "link": "https://nypost.com/2026/11/30/us-news/influencers-finnish-wife-detained-by-ice-was-in-us-illegally/",
-      "published": "Mon, 30 Nov 2026 20:01:58 -0500",
-      "sentiment": -0.1
     }
   ]
 }
