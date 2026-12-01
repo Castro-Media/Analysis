@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
+      "title": "Stock Market Today: Stock Futures Advance as Markets Continue to Stabilize",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 08:46:18 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
+      "link": "https://www.wsj.com/finance/stocks/the-fed-could-spoil-a-surprisingly-decent-year-for-stocks-5e7c9143?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 11:34:00 GMT",
+      "sentiment": 0.48333333333333334
     },
     {
       "title": "The Bond Market Is Flashing a New Warning on AI",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 11:29:00 GMT",
       "sentiment": -0.1
-    },
-    {
-      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
-      "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 10:30:00 GMT",
-      "sentiment": 0.05
     },
     {
       "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
@@ -103,6 +103,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 12:56:00 GMT",
+      "sentiment": 0.18000000000000002
+    },
+    {
+      "title": "Investors Seek Shelter in Housing Stocks",
+      "link": "https://www.wsj.com/finance/investing/investors-seek-shelter-in-housing-stocks-1766382e?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 11:25:00 GMT",
+      "sentiment": 0.75
+    },
+    {
+      "title": "Chips Now Matter More Than Oil",
+      "link": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 11:06:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
       "link": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 10:53:00 GMT",
@@ -115,22 +133,10 @@
       "sentiment": -0.012500000000000002
     },
     {
-      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
-      "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 10:25:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 10:06:00 GMT",
       "sentiment": 0.16111111111111112
-    },
-    {
-      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 09:31:00 GMT",
-      "sentiment": 0.09999999999999999
     },
     {
       "title": "European Stock Indexes Higher as Industrials, Banks Gain",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 21:53:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "U.S. Stocks Rise as Tech Stocks Keep Moving Higher",
-      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-set-to-extend-rally-with-nvidia-conference-in-focus-967eeb68?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 19:20:00 GMT",
-      "sentiment": 0.125
     },
     {
       "title": "Opinion | Iran’s Currency Hits the Skids",
@@ -199,6 +199,12 @@
       "sentiment": -6.938893903907228e-18
     },
     {
+      "title": "Oil Rises After Steep November Decline, With Focus on Supply and OPEC",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 12:24:00 GMT",
+      "sentiment": 0.55
+    },
+    {
       "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 09:02:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 07:05:00 GMT",
       "sentiment": 0.22499999999999998
-    },
-    {
-      "title": "Oil Gains Amid Supply Disruption Concerns",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 01:21:00 GMT",
-      "sentiment": 0.03333333333333333
     },
     {
       "title": "Oil Futures Settles Mixed as Market Considers OPEC+ Decision",
@@ -229,9 +229,9 @@
       "sentiment": 0.17333333333333334
     },
     {
-      "title": "Euro Could Stage Gradual Recovery Next Year",
+      "title": "Sterling Rises After Final U.K. Manufacturing PMI for November Improves",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 09:56:00 GMT",
+      "published": "Tue, 01 Dec 2026 11:46:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -289,6 +289,12 @@
       "sentiment": 0.3666666666666667
     },
     {
+      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
+      "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
+      "published": "Mon, 30 Nov 2026 10:30:00 GMT",
+      "sentiment": 0.05
+    },
+    {
       "title": "AI Stocks Look Cheap, but Skeptics Say It’s a Mirage",
       "link": "https://www.wsj.com/finance/stocks/ai-stocks-look-cheap-but-skeptics-say-its-a-mirage-c42b72a0?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 00:00:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
       "published": "Fri, 27 Nov 2026 21:16:00 GMT",
       "sentiment": 0.7166666666666667
-    },
-    {
-      "title": "Private-Equity Firms Have a Surprising New Source for Debt: the Nordic Bond Market",
-      "link": "https://www.wsj.com/finance/investing/private-equity-firms-have-a-surprising-new-source-for-debt-the-nordic-bond-market-24163a71?mod=rss_markets_main",
-      "published": "Fri, 27 Nov 2026 15:30:00 GMT",
-      "sentiment": 0.3472727272727273
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",

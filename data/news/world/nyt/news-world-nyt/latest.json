@@ -1,22 +1,28 @@
 {
   "entries": [
     {
+      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "published": "Tue, 01 Dec 2026 12:53:26 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+      "published": "Tue, 01 Dec 2026 11:57:09 +0000",
+      "sentiment": -0.15
+    },
+    {
       "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
       "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-      "published": "Tue, 01 Dec 2026 10:12:30 +0000",
+      "published": "Tue, 01 Dec 2026 10:12:31 +0000",
       "sentiment": -0.03333333333333333
     },
     {
       "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
       "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
-      "published": "Tue, 01 Dec 2026 10:00:42 +0000",
+      "published": "Tue, 01 Dec 2026 10:00:43 +0000",
       "sentiment": 0.21428571428571427
-    },
-    {
-      "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-      "published": "Tue, 01 Dec 2026 10:00:51 +0000",
-      "sentiment": -0.03392857142857143
     },
     {
       "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
@@ -25,9 +31,15 @@
       "sentiment": 0.175
     },
     {
+      "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
+      "published": "Tue, 01 Dec 2026 10:00:51 +0000",
+      "sentiment": -0.03392857142857143
+    },
+    {
       "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
       "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-      "published": "Tue, 01 Dec 2026 08:28:57 +0000",
+      "published": "Tue, 01 Dec 2026 08:28:58 +0000",
       "sentiment": 0.2089285714285714
     },
     {
@@ -39,7 +51,7 @@
     {
       "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
       "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-      "published": "Tue, 01 Dec 2026 06:07:08 +0000",
+      "published": "Tue, 01 Dec 2026 12:24:50 +0000",
       "sentiment": 0.016666666666666666
     },
     {
@@ -67,27 +79,15 @@
       "sentiment": 0.09000000000000001
     },
     {
-      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
+      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi Jinping?",
       "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "published": "Tue, 01 Dec 2026 09:49:16 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
-      "published": "Mon, 30 Nov 2026 17:29:07 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "published": "Tue, 01 Dec 2026 02:55:10 +0000",
-      "sentiment": 0.1625
+      "published": "Tue, 01 Dec 2026 11:15:04 +0000",
+      "sentiment": -0.2
     },
     {
       "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
       "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "published": "Tue, 01 Dec 2026 05:01:06 +0000",
+      "published": "Tue, 01 Dec 2026 12:09:51 +0000",
       "sentiment": 0.21233766233766233
     },
     {
@@ -95,6 +95,12 @@
       "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
       "published": "Tue, 01 Dec 2026 05:46:40 +0000",
       "sentiment": 0.2138095238095238
+    },
+    {
+      "title": "Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
+      "published": "Mon, 30 Nov 2026 17:29:07 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "Former President of France Loses Appeal in Graft Case",
@@ -119,6 +125,12 @@
       "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
       "published": "Tue, 01 Dec 2026 08:33:26 +0000",
       "sentiment": 0.15
+    },
+    {
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "published": "Tue, 01 Dec 2026 02:55:10 +0000",
+      "sentiment": 0.1625
     },
     {
       "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
@@ -305,18 +317,6 @@
       "link": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
       "published": "Fri, 27 Nov 2026 23:24:27 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
-      "link": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-      "published": "Sat, 28 Nov 2026 11:26:45 +0000",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
-      "link": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
-      "published": "Fri, 27 Nov 2026 20:51:21 +0000",
-      "sentiment": 0.5
     }
   ]
 }

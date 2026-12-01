@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Israeli Extremists Attack 2 Palestinian Churches in West Bank",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+      "published": "Tue, 01 Dec 2026 11:57:09 +0000",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "published": "Tue, 01 Dec 2026 12:53:26 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
       "published": "Mon, 30 Nov 2026 21:00:58 +0000",
@@ -125,12 +137,6 @@
       "link": "https://www.nytimes.com/2026/11/24/world/middleeast/turkey-istanbul-lion.html",
       "published": "Tue, 24 Nov 2026 18:25:38 +0000",
       "sentiment": 0.07435897435897436
-    },
-    {
-      "title": "Iranian Singer Receives 74 Lashes for Performing With No Hijab",
-      "link": "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
-      "published": "Tue, 24 Nov 2026 12:34:52 +0000",
-      "sentiment": 0.3333333333333333
     }
   ]
 }
