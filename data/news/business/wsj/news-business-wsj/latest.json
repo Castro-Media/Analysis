@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "The Great Sugar Debate Spreading Through America’s Courts",
+      "link": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 00:10:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+      "link": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 00:10:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
       "link": "https://www.wsj.com/business/retail/the-accidental-blockbuster-that-upended-watchmakings-boldest-brand-fc017fd4?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 19:04:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/deals/conde-nast-owner-near-2-7-billion-deal-for-cruise-operator-lindblad-0b1267af?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 12:33:00 GMT",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "The Billionaire Oilman Who Is Winning Big Under Trump",
-      "link": "https://www.wsj.com/business/energy-oil/the-billionaire-oilman-who-is-winning-big-under-trump-6037a385?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 12:00:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
-      "link": "https://www.wsj.com/business/c-suite/cloud-data-strategy-ai-agents-and-the-modern-cfo-9829ae50?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 11:59:00 GMT",
-      "sentiment": 0.2
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
@@ -211,16 +211,16 @@
       "sentiment": 0.03333333333333333
     },
     {
+      "title": "The Billionaire Oilman Who Is Winning Big Under Trump",
+      "link": "https://www.wsj.com/business/energy-oil/the-billionaire-oilman-who-is-winning-big-under-trump-6037a385?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 12:00:00 GMT",
+      "sentiment": 0.3333333333333333
+    },
+    {
       "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
       "link": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 11:37:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
-      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 02:42:00 GMT",
-      "sentiment": 0.08333333333333333
     },
     {
       "title": "The Blue Goo Causing Flight School Planes to Lose Power in Midair",
@@ -253,6 +253,12 @@
       "sentiment": 0.15625
     },
     {
+      "title": "Cloud Data Strategy, AI Agents and the Modern CFO",
+      "link": "https://www.wsj.com/business/c-suite/cloud-data-strategy-ai-agents-and-the-modern-cfo-9829ae50?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 11:59:00 GMT",
+      "sentiment": 0.2
+    },
+    {
       "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
       "link": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 10:55:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/nvidia-cfos-quick-stint-as-ceo-state-street-focuses-on-new-initiatives-9152857d?mod=pls_whats_news_us_business_f",
       "published": "Tue, 24 Nov 2026 12:05:00 GMT",
       "sentiment": 0.23484848484848483
-    },
-    {
-      "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?",
-      "link": "https://www.wsj.com/business/after-jensen-huangs-return-where-does-corporate-governance-go-8849b43c?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 24 Nov 2026 10:55:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "The Race to Make Dinner Delivery More Affordable",
@@ -343,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+      "link": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "New Tariffs Test U.S.-China Trade Truce",
       "link": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 11:56:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/labor-deal-fends-off-strike-threat-at-ports-of-l-a-long-beach-5d578a35?mod=pls_whats_news_us_business_f",
       "published": "Mon, 23 Nov 2026 11:55:00 GMT",
       "sentiment": -0.025
-    },
-    {
-      "title": "Tentative Deal Averts Strike Threat at Busiest U.S. Ports",
-      "link": "https://www.wsj.com/logistics-report/tentative-deal-averts-strike-threat-at-busiest-u-s-ports-6f9a60d1?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 21 Nov 2026 13:46:00 GMT",
-      "sentiment": -0.0875
     },
     {
       "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
