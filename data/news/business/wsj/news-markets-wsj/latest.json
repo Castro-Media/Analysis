@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Ticks Higher at Open as Markets Continue to Stabilize",
+      "title": "Stock Market Today: Nasdaq Climbs as Markets Continue to Stabilize",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 08:46:18 GMT",
-      "sentiment": -0.0625
+      "sentiment": -0.25
+    },
+    {
+      "title": "The Forgotten Prehistory of Private Funds",
+      "link": "https://www.wsj.com/finance/investing/the-forgotten-prehistory-of-private-funds-66b6a2b0?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 15:55:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/the-hottest-trade-is-to-ship-tons-of-copper-from-the-u-s-to-china-a22ffe4e?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 18:22:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Companies With Wide Moats Are the Holy Grail of Investing",
-      "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 11:29:00 GMT",
-      "sentiment": -0.1
     },
     {
       "title": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat.",
@@ -199,6 +199,12 @@
       "sentiment": -6.938893903907228e-18
     },
     {
+      "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 16:08:00 GMT",
+      "sentiment": -0.03749999999999999
+    },
+    {
       "title": "Oil Futures Move Higher on Middle East Shipping Risks",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 14:47:00 GMT",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-may-be-buoyed-by-supply-concerns-bc5f4300?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 20:58:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "U.S. Natural Gas Futures Decline on Mild Near-Term Weather",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-losses-on-weather-outlook-1788d1f7?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 20:44:00 GMT",
-      "sentiment": 0.17333333333333334
     },
     {
       "title": "Bets For Faster Fed Rate Hikes Keep Dollar Supported",
@@ -289,6 +289,12 @@
       "sentiment": 0.3666666666666667
     },
     {
+      "title": "Companies With Wide Moats Are the Holy Grail of Investing",
+      "link": "https://www.wsj.com/finance/stocks/companies-with-wide-moats-are-the-holy-grail-of-investing-d43ab1d3?mod=rss_markets_main",
+      "published": "Mon, 30 Nov 2026 11:29:00 GMT",
+      "sentiment": -0.1
+    },
+    {
       "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
       "link": "https://www.wsj.com/finance/investing/private-equity-ate-up-the-accounting-industry-now-its-circling-big-law-80d75361?mod=rss_markets_main",
       "published": "Mon, 30 Nov 2026 10:30:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac?mod=rss_markets_main",
       "published": "Sat, 28 Nov 2026 02:00:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Tech Stocks Jump as Investors Take a Break From AI Jitters",
-      "link": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-      "published": "Fri, 27 Nov 2026 21:16:00 GMT",
-      "sentiment": 0.7166666666666667
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
