@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
+      "link": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 14:54:00 GMT",
+      "sentiment": 0.1
+    },
+    {
+      "title": "How a $100,000 Watchmaker Handled an Accidental $3,000 Hit",
+      "link": "https://www.wsj.com/cmo-today/how-a-100-000-watchmaker-handled-an-accidental-3-000-hit-578ec9e8?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 14:32:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-expands-national-security-export-controls-compliance-programs-729faa34?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 12:29:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 00:10:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
-      "link": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 00:10:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
-      "link": "https://www.wsj.com/business/retail/the-accidental-blockbuster-that-upended-watchmakings-boldest-brand-fc017fd4?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 19:04:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
@@ -73,6 +73,12 @@
       "sentiment": 0.3
     },
     {
+      "title": "The Accidental Blockbuster That Upended Watchmaking’s Boldest Brand",
+      "link": "https://www.wsj.com/business/retail/the-accidental-blockbuster-that-upended-watchmakings-boldest-brand-fc017fd4?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 30 Nov 2026 19:04:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump",
       "link": "https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 18:05:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/business/retail/energy-drinks-women-f940e6a7?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 12:00:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "The Americans Who Are Unloading Old Clothes and Shoes to Pay for the Holidays",
-      "link": "https://www.wsj.com/business/retail/the-americans-who-are-unloading-old-clothes-and-shoes-to-pay-for-the-holidays-c10640f6?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 28 Nov 2026 18:00:00 GMT",
-      "sentiment": 0.35
     },
     {
       "title": "EV Maker NIO Narrows Loss as Sales Jump",
@@ -127,9 +127,9 @@
       "sentiment": 0.5
     },
     {
-      "title": "Ford Motor to End Vehicle Production in Germany",
+      "title": "Ford to End a Century of Vehicle Production in Germany",
       "link": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 11:35:00 GMT",
+      "published": "Tue, 01 Dec 2026 13:28:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -433,6 +433,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+      "link": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 01 Dec 2026 00:10:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "The White-Collar Worker Pipeline Is Being Choked Off in the Immigration Crackdown",
       "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 12:45:00 GMT",
@@ -454,12 +460,6 @@
       "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
       "link": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=pls_whats_news_us_business_f",
       "published": "Sun, 29 Nov 2026 21:38:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-      "link": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 29 Nov 2026 17:58:00 GMT",
       "sentiment": 0.0
     },
     {
