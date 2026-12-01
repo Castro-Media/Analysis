@@ -1,13 +1,91 @@
 {
   "entries": [
     {
+      "title": "FAA settles DEI lawsuit for $68M alleging it turned away air traffic controller applicants based on race",
+      "link": "https://nypost.com/2026/11/30/us-news/faa-settles-dei-lawsuit-for-68m-alleging-it-turned-away-air-traffic-controller-applicants-based-on-race/",
+      "published": "Mon, 30 Nov 2026 18:48:31 -0500",
+      "sentiment": 0.1875
+    },
+    {
+      "title": "Florida UPS worker accused of stealing $46K shipment of Pokémon cards — after big blunder",
+      "link": "https://nypost.com/2026/11/30/us-news/florida-ups-worker-accused-of-stealing-46k-shipment-of-pokemon-cards/",
+      "published": "Mon, 30 Nov 2026 18:44:59 -0500",
+      "sentiment": -0.25
+    },
+    {
+      "title": "NYC vagrant describes tying up dead man in shopping cart on Thanksgiving because ‘his legs kept falling out’",
+      "link": "https://nypost.com/2026/11/30/us-news/nyc-vagrant-describes-tying-up-dead-man-in-shopping-cart-on-thanksgiving-because-his-legs-kept-falling-out/",
+      "published": "Mon, 30 Nov 2026 18:42:22 -0500",
+      "sentiment": -0.2
+    },
+    {
+      "title": "NYC Dem emerges as surprise candidate to lead state Senate after Andrea Stewart-Cousins’ death",
+      "link": "https://nypost.com/2026/11/30/us-news/zellnor-myrie-in-running-to-lead-ny-senate-after-andrea-stewart-cousins-death/",
+      "published": "Mon, 30 Nov 2026 18:35:24 -0500",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Moment lost sea lion waddles into California fire station: ‘Flippered fugitive’",
+      "link": "https://nypost.com/2026/11/30/us-news/flippered-fugitive-sea-lion-waddles-into-california-fire-station/",
+      "published": "Mon, 30 Nov 2026 18:33:39 -0500",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Multiple killed as horrific multi-vehicle wreck tears through LA’s Canoga Park neighborhood",
+      "link": "https://nypost.com/2026/11/30/us-news/multiple-people-killed-canoga-park-crash/",
+      "published": "Mon, 30 Nov 2026 18:31:18 -0500",
+      "sentiment": -0.37142857142857144
+    },
+    {
+      "title": "Mamdani reprimanded for Israel stance by the DSA — in Akron, Ohio",
+      "link": "https://nypost.com/2026/11/30/us-news/mamdani-reprimanded-by-the-dsa-in-akron-ohio/",
+      "published": "Mon, 30 Nov 2026 18:25:59 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Elderly man locked up for molesting neighbor becomes 10th inmate to die in NYC DOC custody this year",
+      "link": "https://nypost.com/2026/11/30/us-news/elderly-man-locked-up-for-molesting-female-neighbor-at-senior-housing-facility-dies-in-nyc-doc-custody/",
+      "published": "Mon, 30 Nov 2026 18:25:03 -0500",
+      "sentiment": -0.025
+    },
+    {
+      "title": "Ketanji Brown Jackson shockingly grills pro-immigration plaintiffs in Supreme Court green card case",
+      "link": "https://nypost.com/2026/11/30/us-news/ketanji-brown-jackson-grills-pro-immigration-plaintiffs-in-supreme-court-green-card-case/",
+      "published": "Mon, 30 Nov 2026 18:18:39 -0500",
+      "sentiment": -0.26
+    },
+    {
+      "title": "Teachers, aides in large NY cities would have to undergo psych test under proposed ‘Katie’s Law’ after slain jogger",
+      "link": "https://nypost.com/2026/11/30/us-news/teachers-aides-in-large-ny-cities-would-have-to-undergo-psych-test-under-proposed-katies-law/",
+      "published": "Mon, 30 Nov 2026 18:14:53 -0500",
+      "sentiment": 0.11688311688311688
+    },
+    {
+      "title": "17M ‘sandwich generation’ workers are sacrificing careers — and big money — to care for both kids and parents",
+      "link": "https://nypost.com/2026/11/30/us-news/17m-sandwich-generation-workers-are-sacrificing-careers-and-big-money-to-care-for-both-kids-and-parents/",
+      "published": "Mon, 30 Nov 2026 18:08:22 -0500",
+      "sentiment": 0.07878787878787878
+    },
+    {
+      "title": "Urgent California recall sparked as chocolate deemed ‘life-threatening’",
+      "link": "https://nypost.com/2026/11/30/us-news/chocolate-recalled-in-california-over-undeclared-walnuts/",
+      "published": "Mon, 30 Nov 2026 18:07:26 -0500",
+      "sentiment": -0.125
+    },
+    {
+      "title": "California woman suffers minor hand injury during softball game — before shock twist changed her life forever",
+      "link": "https://nypost.com/2026/11/30/us-news/california-mom-loses-finger-after-freak-softball-injury/",
+      "published": "Mon, 30 Nov 2026 18:00:23 -0500",
+      "sentiment": -0.18766233766233767
+    },
+    {
       "title": "NYC data-center protesters spend two hours begging to get arrested outside Hakeem Jeffries’ office",
       "link": "https://nypost.com/2026/11/30/us-news/nyc-data-center-protesters-beg-to-get-arrested-at-hakeem-jeffries-office/",
       "published": "Mon, 30 Nov 2026 17:52:06 -0500",
       "sentiment": 0.08
     },
     {
-      "title": "Chinese state-owned bank bought over $270M in ‘computer equipment’ from licensed Nvidia chip buyer — possible evasion of export controls",
+      "title": "Chinese state-owned bank bought over $270M in ‘computer equipment’ from licensed Nvidia chip buyer",
       "link": "https://nypost.com/2026/11/30/us-news/chinese-state-owned-bank-bought-over-270m-in-computer-equipment-from-licensed-nvidia-chip-buyer-in-possible-evasion-of-export-controls/",
       "published": "Mon, 30 Nov 2026 17:50:04 -0500",
       "sentiment": 0.0
@@ -41,84 +119,6 @@
       "link": "https://nypost.com/2026/11/30/us-news/trump-accounts-sign-up-not-working-as-error-messages-block-parents-from-claiming-kids-cash/",
       "published": "Mon, 30 Nov 2026 17:32:22 -0500",
       "sentiment": 0.05
-    },
-    {
-      "title": "Fort Hood terrorist Nidal Hasan’s firing squad execution paused by federal judge",
-      "link": "https://nypost.com/2026/11/30/us-news/fort-hood-terrorist-nidal-hasans-firing-squad-execution-paused-by-federal-judge/",
-      "published": "Mon, 30 Nov 2026 17:29:22 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "ICE captures illegal migrant previously deported three times and busted for child cruelty — after California politicians ordered him released",
-      "link": "https://nypost.com/2026/11/30/us-news/california-sanctuary-laws-force-release-of-illegal-criminal-held-by-ice/",
-      "published": "Mon, 30 Nov 2026 17:21:55 -0500",
-      "sentiment": -0.2388888888888889
-    },
-    {
-      "title": "New California insurance boss unveils bold plan to overhaul wildfire insurance for homeowners",
-      "link": "https://nypost.com/2026/11/30/us-news/incoming-california-insurance-chief-shares-wildfire-fund-plan/",
-      "published": "Mon, 30 Nov 2026 17:15:10 -0500",
-      "sentiment": 0.09393939393939393
-    },
-    {
-      "title": "Wealthy LA enclave urgently evacuated as ‘life-threatening’ storm barrels in",
-      "link": "https://nypost.com/2026/11/30/us-news/la-issues-evacuation-orders-for-palisades-sunset-hurst-fire-burn-scars/",
-      "published": "Mon, 30 Nov 2026 16:50:18 -0500",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Blind and deaf Long Island woman whose guide dog was ‘cooked to death’ wins major court ruling: ‘My heart and soul’",
-      "link": "https://nypost.com/2026/11/30/us-news/long-island-woman-whose-guide-dog-was-cooked-to-death-wins-ruling/",
-      "published": "Mon, 30 Nov 2026 16:49:38 -0500",
-      "sentiment": 0.24464285714285713
-    },
-    {
-      "title": "Inside the sick NMK group where teens push American kids into self-harm and suicide",
-      "link": "https://nypost.com/2026/11/30/us-news/inside-the-sick-nmk-group-pushing-teens-to-suicide/",
-      "published": "Mon, 30 Nov 2026 16:47:24 -0500",
-      "sentiment": -0.2023809523809524
-    },
-    {
-      "title": "Families of slain first responders took in Thanksgiving Day Parade with help of 9/11 foundation",
-      "link": "https://nypost.com/2026/11/30/us-news/families-of-slain-first-responders-took-in-thanksgiving-day-parade-with-help-of-9-11-foundation/",
-      "published": "Mon, 30 Nov 2026 16:35:32 -0500",
-      "sentiment": 0.005714285714285711
-    },
-    {
-      "title": "No lead detected in air, drinking water samples collected near Iowa blast site: EPA",
-      "link": "https://nypost.com/2026/11/30/us-news/no-lead-detected-in-air-drinking-water-samples-collected-near-iowa-blast-site-epa/",
-      "published": "Mon, 30 Nov 2026 16:31:21 -0500",
-      "sentiment": -0.022222222222222216
-    },
-    {
-      "title": "Student claims she was raped at Virginia college frat house — in case that has eerie similarities to Cornell 7",
-      "link": "https://nypost.com/2026/11/30/us-news/student-claims-she-was-raped-at-virginia-college-frat-house/",
-      "published": "Mon, 30 Nov 2026 16:13:30 -0500",
-      "sentiment": 0.09999999999999998
-    },
-    {
-      "title": "NY Dem who resigned over aide’s underage sex-sting fiasco named $175K boss of Office for Women",
-      "link": "https://nypost.com/2026/11/30/us-news/ny-dem-who-resigned-over-aides-underage-sex-sting-fiasco-named-175k-boss-of-office-for-women/",
-      "published": "Mon, 30 Nov 2026 16:13:24 -0500",
-      "sentiment": 0.04680134680134679
-    },
-    {
-      "title": "Bizarre ‘trauma tourism’ wave hits California beach town after cliff collapse forces evacuations",
-      "link": "https://nypost.com/2026/11/30/us-news/california-beach-towns-cliff-collapse-spurs-surge-in-trauma-tourism/",
-      "published": "Mon, 30 Nov 2026 15:43:18 -0500",
-      "sentiment": 0.05000000000000002
-    },
-    {
-      "title": "NYC teen found dead at ACS juvie lock-up complained about stomach, head pain — but only got over-the counter medicine: sources",
-      "link": "https://nypost.com/2026/11/30/us-news/teen-found-dead-at-nyc-juvie-lock-up-complained-about-stomach-head-pain-but-only-got-over-the-counter-medicine-sources/",
-      "published": "Mon, 30 Nov 2026 15:38:07 -0500",
-      "sentiment": -0.1625
-    },
-    {
-      "title": "CIA claimed Lee Harvey Oswald was ‘unknown’ — despite tracking him ‘step by step’ years before JFK assassination: bombshell House report",
-      "link": "https://nypost.com/2026/11/30/us-news/cia-claimed-lee-harvey-oswald-was-unknown-despite-tracking-him-step-by-step-years-before-jfk-assassination-bombshell-house-report/",
-      "published": "Mon, 30 Nov 2026 15:26:25 -0500",
-      "sentiment": -0.02121212121212122
     }
   ]
 }
