@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "How Spain’s Far-Right Vox Captured Young Voters",
+      "link": "https://www.wsj.com/world/europe/how-spains-far-right-vox-captured-young-voters-ac209fbd?mod=rss_worldnews",
+      "published": "Tue, 01 Dec 2026 01:02:00 GMT",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
+      "link": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews",
+      "published": "Tue, 01 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
       "link": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
       "published": "Mon, 30 Nov 2026 23:12:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
       "published": "Mon, 30 Nov 2026 12:59:00 GMT",
       "sentiment": 0.05
-    },
-    {
-      "title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
-      "link": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
-      "published": "Mon, 30 Nov 2026 11:28:00 GMT",
-      "sentiment": 0.32499999999999996
-    },
-    {
-      "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
-      "link": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
-      "published": "Mon, 30 Nov 2026 09:39:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
@@ -157,16 +157,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "Opinion | Iran’s Currency Hits the Skids",
+      "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_worldnews",
+      "published": "Tue, 01 Dec 2026 00:25:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Opinion | Trump Makes a Strategic Play for Central Asia",
       "link": "https://www.wsj.com/opinion/trump-makes-a-strategic-play-for-central-asia-ed6b634a?mod=rss_worldnews",
       "published": "Mon, 30 Nov 2026 23:25:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Iran’s Currency Hits the Skids",
-      "link": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_worldnews",
-      "published": "Mon, 30 Nov 2026 22:59:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Opinion | U.S. Firms in China, Watch Out",
@@ -193,6 +193,12 @@
       "sentiment": -0.3666666666666667
     },
     {
+      "title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
+      "link": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
+      "published": "Mon, 30 Nov 2026 11:28:00 GMT",
+      "sentiment": 0.32499999999999996
+    },
+    {
       "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
       "link": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
       "published": "Sun, 29 Nov 2026 01:00:00 GMT",
@@ -217,9 +223,9 @@
       "sentiment": 0.04
     },
     {
-      "title": "France Slips Into Recession as Exports Sag",
-      "link": "https://www.wsj.com/world/europe/french-economy-slips-into-recession-as-exports-sag-47e934c5?mod=rss_worldnews",
-      "published": "Fri, 27 Nov 2026 13:39:00 GMT",
+      "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
+      "link": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
+      "published": "Mon, 30 Nov 2026 09:39:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/world/asia/chinas-military-ambitions-in-the-pacific-suffer-setback-ef5a2d30?mod=rss_worldnews",
       "published": "Wed, 25 Nov 2026 02:44:00 GMT",
       "sentiment": -0.085
-    },
-    {
-      "title": "China’s Huawei Convicted of Fraud in U.S. Criminal Trial",
-      "link": "https://www.wsj.com/business/telecom/chinas-huawei-convicted-of-fraud-in-u-s-criminal-trial-20e17ac3?mod=rss_worldnews",
-      "published": "Tue, 24 Nov 2026 22:41:00 GMT",
-      "sentiment": -0.17500000000000002
     },
     {
       "title": "Wife of Japanese Reporter Held in Russia Appeals for His Release",
