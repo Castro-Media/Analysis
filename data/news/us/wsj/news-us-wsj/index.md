@@ -9,7 +9,7 @@ folder: news-us-wsj
 url: https://feeds.content.dowjones.io/public/rss/RSSUSNews
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-01T07:09
+last_fetched: 2026-12-01T08:57
 description: US News from the Wall Street Journal
 link: https://www.wsj.com
 ---
