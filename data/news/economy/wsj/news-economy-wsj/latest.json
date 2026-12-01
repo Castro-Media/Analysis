@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "U.S. Factory Activity Expanded in November",
+      "link": "https://www.wsj.com/economy/u-s-factory-activity-expanded-in-november-4b615a52?mod=rss_socialeconomyfeed",
+      "published": "Tue, 01 Dec 2026 15:29:00 GMT",
+      "sentiment": 0.05
+    },
+    {
+      "title": "Canada Manufacturing PMI Ticks Up in November as Conditions Remain Soft",
+      "link": "https://www.wsj.com/economy/canada-manufacturing-pmi-ticks-up-in-november-as-conditions-remain-soft-6721cd88?mod=rss_socialeconomyfeed",
+      "published": "Tue, 01 Dec 2026 15:15:00 GMT",
+      "sentiment": -0.021875
+    },
+    {
       "title": "Chips have displaced oil as the most important driver of markets and economic power. Read more in today’s WSJ Economics newsletter:",
       "link": "https://www.wsj.com/arts-culture/books/chips-now-matter-more-than-oil-6bb27415?mod=rss_socialeconomyfeed",
       "published": "Tue, 01 Dec 2026 11:06:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/economy/australias-home-price-slump-has-a-lot-further-to-run-1191b2cb?mod=rss_socialeconomyfeed",
       "published": "Tue, 01 Dec 2026 03:59:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Many apartment landlords face debt costs that exceed their buildings’ rental income. That is troubling news for renters.",
-      "link": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_socialeconomyfeed",
-      "published": "Tue, 01 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
-      "link": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed",
-      "published": "Tue, 01 Dec 2026 01:14:00 GMT",
-      "sentiment": 0.16666666666666669
     },
     {
       "title": "Germany and France on Diverging Economic Paths, Surveys Show",
@@ -157,6 +157,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+      "link": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed",
+      "published": "Tue, 01 Dec 2026 01:14:00 GMT",
+      "sentiment": 0.16666666666666669
+    },
+    {
       "title": "Canada Focused on Finding New Buyers For Its Commodities, Energy Minister Says",
       "link": "https://www.wsj.com/economy/trade/canada-focused-on-finding-new-buyers-for-its-commodities-energy-minister-says-e4c414e9?mod=rss_socialeconomyfeed",
       "published": "Tue, 01 Dec 2026 00:11:00 GMT",
@@ -179,12 +185,6 @@
       "link": "https://www.wsj.com/economy/trade/u-s-prepares-to-raise-tariffs-on-china-and-other-countries-37981740?mod=rss_socialeconomyfeed",
       "published": "Tue, 24 Nov 2026 13:08:00 GMT",
       "sentiment": 0.008333333333333331
-    },
-    {
-      "title": "China to Suspend Some Critical-Material Export Curbs to U.S. Until January",
-      "link": "https://www.wsj.com/economy/trade/china-to-suspend-some-critical-material-export-curbs-to-u-s-until-january-35bc8dca?mod=rss_socialeconomyfeed",
-      "published": "Tue, 24 Nov 2026 11:13:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.",
