@@ -1,6 +1,54 @@
 {
   "entries": [
     {
+      "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+      "link": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+      "published": "Tue, 01 Dec 2026 10:04:14 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Lawmakers to Grill Jensen Huang Over Affair and Diversion of Chips to China",
+      "link": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "published": "Tue, 01 Dec 2026 10:03:50 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Jackie Kennedy’s Secret French Fashion Habit",
+      "link": "https://www.nytimes.com/2026/12/01/style/jackie-kennedy-french-fashion-letter.html",
+      "published": "Tue, 01 Dec 2026 10:03:36 +0000",
+      "sentiment": 0.06999999999999999
+    },
+    {
+      "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
+      "link": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
+      "published": "Tue, 01 Dec 2026 10:03:14 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Is the AR-15 Too Common to Ban? This Gun Company Says Yes.",
+      "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+      "published": "Tue, 01 Dec 2026 10:02:56 +0000",
+      "sentiment": -0.19999999999999998
+    },
+    {
+      "title": "The Case of a Cessna, a Six-Pack and a Dry Alaska Town Lands at the Supreme Court",
+      "link": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
+      "published": "Tue, 01 Dec 2026 10:02:02 +0000",
+      "sentiment": -0.12777777777777777
+    },
+    {
+      "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
+      "published": "Tue, 01 Dec 2026 10:00:51 +0000",
+      "sentiment": -0.03392857142857143
+    },
+    {
+      "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
+      "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+      "published": "Tue, 01 Dec 2026 10:00:42 +0000",
+      "sentiment": 0.21428571428571427
+    },
+    {
       "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
       "link": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
       "published": "Tue, 01 Dec 2026 02:09:02 +0000",
@@ -43,16 +91,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
-      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-      "published": "Mon, 30 Nov 2026 16:00:23 +0000",
-      "sentiment": -0.18787878787878787
-    },
-    {
       "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
       "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
       "published": "Mon, 30 Nov 2026 18:49:27 +0000",
       "sentiment": 0.175
+    },
+    {
+      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+      "published": "Mon, 30 Nov 2026 16:00:23 +0000",
+      "sentiment": -0.18787878787878787
     },
     {
       "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
@@ -71,54 +119,6 @@
       "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
       "published": "Sat, 28 Nov 2026 10:02:18 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish",
-      "link": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
-      "published": "Sat, 28 Nov 2026 10:02:01 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington",
-      "link": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
-      "published": "Sat, 28 Nov 2026 05:19:37 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
-      "published": "Sat, 28 Nov 2026 22:19:59 +0000",
-      "sentiment": -0.013333333333333336
-    },
-    {
-      "title": "Planning Board to Hold Last-Minute Meeting to Consider Trump’s D.C. Construction",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/planning-board-trump-construction-meeting.html",
-      "published": "Sat, 28 Nov 2026 02:33:52 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "In Democrats vs. Trump, the Loser May Be Federal Contractors",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/trump-congressional-investigations-contractors.html",
-      "published": "Fri, 27 Nov 2026 15:47:57 +0000",
-      "sentiment": -0.125
-    },
-    {
-      "title": "Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html",
-      "published": "Sat, 28 Nov 2026 02:46:34 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Five Big Questions for the 2028 Presidential Race",
-      "link": "https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html",
-      "published": "Fri, 27 Nov 2026 23:51:53 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Thanksgiving Is Back on the Menu for Francesca Hong, the Failed Wisconsin Governor Candidate",
-      "link": "https://www.nytimes.com/2026/11/26/us/politics/thanksgiving-wisconsin-governor-francesca-hong.html",
-      "published": "Thu, 26 Nov 2026 21:15:36 +0000",
-      "sentiment": -0.14166666666666666
     }
   ]
 }

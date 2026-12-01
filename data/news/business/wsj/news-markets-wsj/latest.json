@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stock Futures Edge Up",
+      "title": "Stock Market Today: Stock Futures Edge Up as Markets Continue to Stabilize",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 08:46:18 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "The Bond Market Is Flashing a New Warning on AI",
+      "link": "https://www.wsj.com/finance/investing/the-bond-market-is-flashing-a-new-warning-on-ai-dc4572d0?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.2181818181818182
     },
     {
       "title": "SpaceX and Tesla Get Closer to a Merger",
@@ -67,12 +73,6 @@
       "sentiment": 0.033333333333333326
     },
     {
-      "title": "Disney Bets Big on Streaming. Just Don’t Ask What It Costs.",
-      "link": "https://www.wsj.com/finance/disney-bets-big-on-streaming-just-dont-ask-what-it-costs-4b33553a?mod=rss_markets_main",
-      "published": "Mon, 23 Nov 2026 10:30:00 GMT",
-      "sentiment": 0.3
-    },
-    {
       "title": "Citigroup’s $35 Billion Bookkeeping Snafu Sparks Shake-Up in Upper Ranks",
       "link": "https://www.wsj.com/finance/banking/citigroups-35-billion-bookkeeping-snafu-sparks-shake-up-in-upper-ranks-71d8afe9?mod=rss_markets_main",
       "published": "Sat, 28 Nov 2026 01:44:00 GMT",
@@ -103,34 +103,34 @@
       "sentiment": 0.0
     },
     {
-      "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
+      "title": "How Marco Rubio Lit the Match on the Nvidia Scandal—and Avoided the Worst",
+      "link": "https://www.wsj.com/articles/how-marco-rubio-lit-the-match-on-the-nvidia-scandaland-avoided-the-worst-b86beb42?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 10:53:00 GMT",
+      "sentiment": -0.09999999999999998
+    },
+    {
+      "title": "Eurozone Bond Yields, Euro Show Subdued Reaction to Inflation Data",
       "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 08:40:00 GMT",
-      "sentiment": -0.11666666666666665
+      "published": "Tue, 01 Dec 2026 10:33:00 GMT",
+      "sentiment": -0.012500000000000002
     },
     {
-      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+      "title": "Veolia Buys Majority Stake in China’s N-Tech in $218 Million Deal",
+      "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 10:25:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 10:06:00 GMT",
+      "sentiment": 0.16111111111111112
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 07:17:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
-      "link": "https://www.wsj.com/real-estate/an-upside-down-lending-trap-is-punishing-apartment-investors-de68b9ae?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
-      "link": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 00:14:00 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Anthropic Research Suggests Quantum-Proof Encryption Standards Are Less Robust Than Hoped",
-      "link": "https://www.wsj.com/tech/ai/anthropic-research-suggests-quantum-proof-encryption-standards-are-less-robust-than-hoped-98dd3fd4?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 22:57:00 GMT",
-      "sentiment": -0.05555555555555555
+      "published": "Tue, 01 Dec 2026 09:31:00 GMT",
+      "sentiment": 0.09999999999999999
     },
     {
       "title": "European Stock Indexes Higher as Industrials, Banks Gain",
@@ -199,16 +199,16 @@
       "sentiment": -6.938893903907228e-18
     },
     {
+      "title": "Gold Futures Edge Higher Ahead of U.S. Jobs Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 09:02:00 GMT",
+      "sentiment": 0.09375
+    },
+    {
       "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 07:05:00 GMT",
       "sentiment": 0.22499999999999998
-    },
-    {
-      "title": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 01:34:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Oil Gains Amid Supply Disruption Concerns",
@@ -229,10 +229,10 @@
       "sentiment": 0.17333333333333334
     },
     {
-      "title": "Dollar Has Limited Scope to Extend Rally",
+      "title": "Euro Could Stage Gradual Recovery Next Year",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 08:38:00 GMT",
-      "sentiment": -0.11428571428571428
+      "published": "Tue, 01 Dec 2026 09:56:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
