@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+      "published": "Tue, 01 Dec 2026 08:28:57 +0000",
+      "sentiment": 0.2089285714285714
+    },
+    {
+      "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+      "published": "Tue, 01 Dec 2026 06:04:05 +0000",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+      "published": "Tue, 01 Dec 2026 06:07:08 +0000",
+      "sentiment": 0.016666666666666666
+    },
+    {
       "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
       "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
       "published": "Mon, 30 Nov 2026 20:32:26 +0000",
@@ -25,9 +43,9 @@
       "sentiment": 0.09000000000000001
     },
     {
-      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "title": "Why Is Kim Jong-un in China, and What’s in It for Xi?",
       "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
-      "published": "Tue, 01 Dec 2026 06:47:05 +0000",
+      "published": "Tue, 01 Dec 2026 08:42:04 +0000",
       "sentiment": -0.1
     },
     {
@@ -45,7 +63,7 @@
     {
       "title": "The Strange Story of How Britain’s Greatest Living Explorer Disappeared",
       "link": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
-      "published": "Mon, 30 Nov 2026 19:11:45 +0000",
+      "published": "Tue, 01 Dec 2026 08:33:26 +0000",
       "sentiment": 0.15
     },
     {
@@ -67,6 +85,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+      "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+      "published": "Tue, 01 Dec 2026 05:01:06 +0000",
+      "sentiment": 0.21233766233766233
+    },
+    {
+      "title": "Another Step Toward a Changed Europe?",
+      "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
+      "published": "Tue, 01 Dec 2026 05:46:40 +0000",
+      "sentiment": 0.2138095238095238
+    },
+    {
+      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+      "published": "Mon, 30 Nov 2026 13:08:37 +0000",
+      "sentiment": 0.22499999999999998
+    },
+    {
       "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
       "published": "Mon, 30 Nov 2026 13:55:30 +0000",
@@ -77,42 +113,6 @@
       "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
       "published": "Mon, 30 Nov 2026 22:30:14 +0000",
       "sentiment": 0.1
-    },
-    {
-      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
-      "published": "Mon, 30 Nov 2026 13:08:37 +0000",
-      "sentiment": 0.22499999999999998
-    },
-    {
-      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-      "published": "Tue, 01 Dec 2026 06:07:08 +0000",
-      "sentiment": 0.016666666666666666
-    },
-    {
-      "title": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-      "published": "Tue, 01 Dec 2026 05:01:09 +0000",
-      "sentiment": 0.2089285714285714
-    },
-    {
-      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
-      "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
-      "published": "Tue, 01 Dec 2026 05:01:06 +0000",
-      "sentiment": 0.21233766233766233
-    },
-    {
-      "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-      "published": "Tue, 01 Dec 2026 06:04:05 +0000",
-      "sentiment": -0.25
-    },
-    {
-      "title": "Another Step Toward a Changed Europe?",
-      "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html",
-      "published": "Tue, 01 Dec 2026 05:46:40 +0000",
-      "sentiment": 0.2138095238095238
     },
     {
       "title": "North Korean Leader Kim Jong Un to Visit China",

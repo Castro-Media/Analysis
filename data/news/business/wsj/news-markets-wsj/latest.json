@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-30-2026?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 10:01:18 GMT",
-      "sentiment": 0.125
+      "title": "Stock Market Today: Stock Futures Edge Up",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-01-2026?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 08:46:18 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "SpaceX and Tesla Get Closer to a Merger",
@@ -103,10 +103,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "U.S. 10-Year Treasury Yield Could Rise to 5.10% by End-First Quarter 2027",
+      "title": "Gilt Yields Climb Due to Expectations of BOE Interest Rate Rises",
       "link": "https://www.wsj.com/finance/modest-long-duration-in-u-s-treasurys-favored-5cd4c6c3?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 06:36:00 GMT",
-      "sentiment": 0.125
+      "published": "Tue, 01 Dec 2026 08:40:00 GMT",
+      "sentiment": -0.11666666666666665
+    },
+    {
+      "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 07:17:00 GMT",
+      "sentiment": 0.3
     },
     {
       "title": "An Upside-Down Lending Trap Is Punishing Apartment Investors",
@@ -127,21 +133,15 @@
       "sentiment": -0.05555555555555555
     },
     {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 22:04:00 GMT",
-      "sentiment": 0.5
+      "title": "European Stock Indexes Higher as Industrials, Banks Gain",
+      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
+      "published": "Tue, 01 Dec 2026 08:53:00 GMT",
+      "sentiment": 0.15208333333333332
     },
     {
       "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
       "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally-ae693806?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 05:33:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Southeast Asian Stocks’ Focus Shifting to Borrowing Costs",
-      "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-1-led-by-tech-stocks-e4e46cac?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 02:21:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -229,10 +229,10 @@
       "sentiment": 0.17333333333333334
     },
     {
-      "title": "Asian Currencies Broadly Weaker Ahead of U.S. Data",
+      "title": "Dollar Has Limited Scope to Extend Rally",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-broadly-weaker-ahead-of-u-s-data-c718fdc8?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 02:16:00 GMT",
-      "sentiment": 0.014285714285714287
+      "published": "Tue, 01 Dec 2026 08:38:00 GMT",
+      "sentiment": -0.11428571428571428
     },
     {
       "title": "WSJ Dollar Index Rises 2.01% This Month to 99.03",
