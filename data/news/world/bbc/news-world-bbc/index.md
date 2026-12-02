@@ -9,7 +9,7 @@ folder: news-world-bbc
 url: https://feeds.bbci.co.uk/news/world/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-02T02:58
+last_fetched: 2026-12-02T03:58
 description: BBC News World
 link: http://bbc.co.uk
 ---
