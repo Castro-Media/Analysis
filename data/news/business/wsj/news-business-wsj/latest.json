@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "‘Melania’ Director Taps Trump Ties for New Series",
+      "link": "https://www.wsj.com/business/media/melania-director-taps-trump-ties-for-new-series-74ff3ad1?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 21:50:00 GMT",
+      "sentiment": 0.0037878787878787845
+    },
+    {
       "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
       "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 19:52:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 15:13:00 GMT",
       "sentiment": 0.2916666666666667
-    },
-    {
-      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
@@ -97,6 +97,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Snowflake Raises Full-Year View as AI Demand Boosts Revenue",
+      "link": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 21:33:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
+      "title": "Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates",
+      "link": "https://www.wsj.com/business/earnings/salesforce-lifts-guidance-logs-higher-revenue-as-ai-product-adoption-accelerates-2e18d379?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 21:25:00 GMT",
+      "sentiment": 0.04166666666666667
+    },
+    {
       "title": "Berkeley Shares Hit 10-Year Low After Warning on Tough Market Conditions",
       "link": "https://www.wsj.com/business/earnings/berkeley-shares-hit-10-year-low-after-warning-on-tough-market-conditions-f602d6f3?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 10:14:00 GMT",
@@ -115,16 +127,10 @@
       "sentiment": 0.19444444444444445
     },
     {
-      "title": "Johnson & Johnson Lowers Full-Year Guidance to Account for Ollin Biosciences Acquisition",
-      "link": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 22:15:00 GMT",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31a2faa3?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 22:01:00 GMT",
-      "sentiment": 0.5
+      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 16:02:00 GMT",
       "sentiment": 0.025
-    },
-    {
-      "title": "Ford to End a Century of Vehicle Production in Germany",
-      "link": "https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 13:28:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Opinion | The Talkies’ Lesson for AI",

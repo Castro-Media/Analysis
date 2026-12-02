@@ -4,7 +4,13 @@
       "title": "Stock Market Today: Tech Stocks Pare Losses After Huang's Surprise Appearance",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 10:04:20 GMT",
-      "sentiment": 0.2
+      "sentiment": 0.35
+    },
+    {
+      "title": "Nvidia Testimony Continues",
+      "link": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 21:19:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
@@ -67,12 +73,6 @@
       "sentiment": 0.225
     },
     {
-      "title": "Where to Find Bargains After the AI Power Boom Reality Check",
-      "link": "https://www.wsj.com/finance/where-to-find-bargains-after-the-ai-power-boom-reality-check-a6be0739?mod=rss_markets_main",
-      "published": "Wed, 25 Nov 2026 10:30:00 GMT",
-      "sentiment": -0.125
-    },
-    {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-b21f0709?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 17:26:00 GMT",
@@ -103,6 +103,12 @@
       "sentiment": 0.11111111111111112
     },
     {
+      "title": "U.S. Stocks Mixed as AI Rebound Stalls",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 21:45:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push",
       "link": "https://www.wsj.com/business/u-k-based-crypto-market-maker-wins-new-york-license-in-24-7-trading-push-8109305e?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 18:33:00 GMT",
@@ -127,22 +133,16 @@
       "sentiment": 0.43333333333333335
     },
     {
-      "title": "U.S. Businesses Warned About Heightened Risks of China Investments",
-      "link": "https://www.wsj.com/finance/investing/u-s-businesses-warned-about-heightened-risks-of-china-investments-c40eb469?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 11:41:00 GMT",
-      "sentiment": 0.75
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 21:52:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 19:42:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 17:27:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
@@ -199,6 +199,12 @@
       "sentiment": -0.03333333333333333
     },
     {
+      "title": "Oil Futures Rally Loses Some Steam",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 20:55:00 GMT",
+      "sentiment": -0.049999999999999996
+    },
+    {
       "title": "U.S. Natural Gas Futures Gain Ahead of Storage Data",
       "link": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 20:33:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 16:06:00 GMT",
       "sentiment": -0.19999999999999998
-    },
-    {
-      "title": "Oil Futures Extend Gains on Middle East Tensions",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 14:41:00 GMT",
-      "sentiment": -0.041666666666666664
     },
     {
       "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
