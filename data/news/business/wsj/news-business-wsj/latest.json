@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "The Morning Risk Report: Google’s AI School Push Runs Into Growing Backlash",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:34:00 GMT",
@@ -31,15 +37,9 @@
       "sentiment": 0.35000000000000003
     },
     {
-      "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
-      "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Safran in Talks to Buy Night-Vision System Maker Theon",
+      "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
       "link": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:40:00 GMT",
+      "published": "Wed, 02 Dec 2026 14:47:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -65,6 +65,12 @@
       "link": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 10:25:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Judge Allows Former Executive’s Lawsuit Against WPP to Proceed",
+      "link": "https://www.wsj.com/cmo-today/judge-allows-former-executives-lawsuit-against-wpp-to-proceed-6ec6f49c?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:32:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Macy’s Lifts Outlook Again Ahead of Holiday Season",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31a2faa3?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 22:01:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
-      "link": "https://www.wsj.com/business/earnings/okta-lifts-outlook-as-revenue-grows-ai-offerings-ramp-up-36fe0fd8?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 21:19:00 GMT",
-      "sentiment": 0.43333333333333335
     },
     {
       "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
@@ -433,6 +433,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
+      "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Five Takeaways From Jensen Huang’s Marathon Interview With Lawmakers",
       "link": "https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 05:11:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 23:15:00 GMT",
       "sentiment": 0.4
-    },
-    {
-      "title": "Nvidia’s Board Has Some Answering To Do, Too",
-      "link": "https://www.wsj.com/business/nvidias-board-has-some-answering-to-do-too-760c8643?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 17:00:00 GMT",
-      "sentiment": 0.8
     },
     {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
@@ -487,10 +487,10 @@
       "sentiment": 0.025
     },
     {
-      "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-      "link": "https://www.wsj.com/finance/investing/warren-buffett-tribute-video-20c6dc84?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 00:15:00 GMT",
-      "sentiment": 1.0
+      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
+      "link": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.07878787878787878
     },
     {
       "title": "Best Small-Business Loans in December 2026",
