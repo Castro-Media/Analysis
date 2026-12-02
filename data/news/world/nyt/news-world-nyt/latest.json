@@ -1,16 +1,22 @@
 {
   "entries": [
     {
+      "title": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+      "published": "Wed, 02 Dec 2026 10:04:13 +0000",
+      "sentiment": -0.25
+    },
+    {
       "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
       "published": "Wed, 02 Dec 2026 10:02:07 +0000",
       "sentiment": 0.0
     },
     {
-      "title": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-      "published": "Wed, 02 Dec 2026 10:04:13 +0000",
-      "sentiment": -0.25
+      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+      "published": "Wed, 02 Dec 2026 05:01:07 +0000",
+      "sentiment": 0.11517857142857142
     },
     {
       "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
@@ -19,16 +25,16 @@
       "sentiment": 0.2333333333333333
     },
     {
+      "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+      "published": "Wed, 02 Dec 2026 11:43:45 +0000",
+      "sentiment": -0.125
+    },
+    {
       "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
       "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
       "published": "Wed, 02 Dec 2026 05:11:23 +0000",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-      "published": "Wed, 02 Dec 2026 05:01:07 +0000",
-      "sentiment": 0.11517857142857142
     },
     {
       "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
@@ -73,12 +79,6 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
-      "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
-      "published": "Tue, 01 Dec 2026 19:40:30 +0000",
-      "sentiment": 0.21428571428571427
-    },
-    {
       "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
       "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
       "published": "Tue, 01 Dec 2026 10:00:51 +0000",
@@ -99,7 +99,7 @@
     {
       "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
       "link": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-      "published": "Wed, 02 Dec 2026 06:49:39 +0000",
+      "published": "Wed, 02 Dec 2026 12:52:32 +0000",
       "sentiment": -0.08125
     },
     {
@@ -155,6 +155,12 @@
       "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
       "published": "Wed, 02 Dec 2026 02:35:06 +0000",
       "sentiment": 0.175
+    },
+    {
+      "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
+      "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+      "published": "Tue, 01 Dec 2026 19:40:30 +0000",
+      "sentiment": 0.21428571428571427
     },
     {
       "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
@@ -311,12 +317,6 @@
       "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
       "published": "Sun, 29 Nov 2026 22:10:25 +0000",
       "sentiment": 0.5
-    },
-    {
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "published": "Sun, 29 Nov 2026 18:03:32 +0000",
-      "sentiment": 0.05555555555555555
     }
   ]
 }
