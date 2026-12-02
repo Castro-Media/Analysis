@@ -1,13 +1,25 @@
 {
   "entries": [
     {
+      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+      "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 16:30:00 GMT",
+      "sentiment": 0.325
+    },
+    {
+      "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
+      "link": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 15:13:00 GMT",
+      "sentiment": 0.2916666666666667
+    },
+    {
       "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
       "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 14:31:00 GMT",
       "sentiment": 0.25
     },
     {
-      "title": "The Morning Risk Report: Google’s AI School Push Runs Into Growing Backlash",
+      "title": "The Morning Risk Report: Google’s AI School Push Faces Backlash",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:34:00 GMT",
       "sentiment": 0.0
@@ -25,21 +37,9 @@
       "sentiment": 0.13636363636363635
     },
     {
-      "title": "One of Warren Buffett’s Lasting Lessons",
-      "link": "https://www.wsj.com/articles/one-of-warren-buffetts-lasting-lessons-ee8af8ba?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:01:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.",
-      "link": "https://www.wsj.com/business/retail/target-studied-what-shoppers-want-from-its-stores-the-answer-more-legos-5dcf3c59?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.35000000000000003
-    },
-    {
       "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
       "link": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 14:47:00 GMT",
+      "published": "Wed, 02 Dec 2026 15:27:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -67,6 +67,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
+      "link": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 16:51:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Cracker Barrel Bumps Up Outlook, Sees Strategy Paying Off After Failed Rebrand",
+      "link": "https://www.wsj.com/business/retail/cracker-barrel-bumps-up-outlook-as-customer-satisfaction-improves-ee4b70c4?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 15:39:00 GMT",
+      "sentiment": -0.05000000000000001
+    },
+    {
       "title": "Judge Allows Former Executive’s Lawsuit Against WPP to Proceed",
       "link": "https://www.wsj.com/cmo-today/judge-allows-former-executives-lawsuit-against-wpp-to-proceed-6ec6f49c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 14:32:00 GMT",
@@ -79,21 +91,9 @@
       "sentiment": 0.14444444444444446
     },
     {
-      "title": "Cracker Barrel Bumps Up Outlook as Customer Satisfaction Improves",
-      "link": "https://www.wsj.com/business/retail/cracker-barrel-bumps-up-outlook-as-customer-satisfaction-improves-ee4b70c4?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 12:48:00 GMT",
-      "sentiment": 0.175
-    },
-    {
       "title": "Zara Owner Inditex’s Sales Growth Slows Before Key Festive Shopping Season",
       "link": "https://www.wsj.com/business/retail/zara-owner-inditexs-sales-growth-slows-before-key-festive-shopping-season-ec9d33dc?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Gucci-Parent Kering Aims to Double Jewelry Revenue by 2030",
-      "link": "https://www.wsj.com/business/retail/kering-aims-to-double-jewelry-revenue-by-2030-b7da9490?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:32:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -193,6 +193,12 @@
       "sentiment": -0.0625
     },
     {
+      "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 16:06:00 GMT",
+      "sentiment": -0.19999999999999998
+    },
+    {
       "title": "Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:58:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-d2b19b45?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 22:02:00 GMT",
       "sentiment": 0.10000000000000002
-    },
-    {
-      "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
-      "link": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 20:26:00 GMT",
-      "sentiment": 0.039285714285714285
     },
     {
       "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
@@ -433,6 +433,18 @@
       "sentiment": -0.1
     },
     {
+      "title": "One of Warren Buffett’s Lasting Lessons",
+      "link": "https://www.wsj.com/articles/one-of-warren-buffetts-lasting-lessons-ee8af8ba?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 11:01:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.",
+      "link": "https://www.wsj.com/business/retail/target-studied-what-shoppers-want-from-its-stores-the-answer-more-legos-5dcf3c59?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.35000000000000003
+    },
+    {
       "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
       "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 10:30:00 GMT",
@@ -449,18 +461,6 @@
       "link": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 02:20:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-      "link": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 00:04:00 GMT",
-      "sentiment": -0.13333333333333333
-    },
-    {
-      "title": "Legendary Investor Warren Buffett Dead at 96",
-      "link": "https://www.wsj.com/politics/jensen-huang-tells-lawmakers-his-affair-didnt-compromise-national-security-39444170?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 23:15:00 GMT",
-      "sentiment": 0.4
     },
     {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
