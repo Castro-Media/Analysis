@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Highway Closures and Virtual School: Trump’s G-20 Summit to Lock Down South Florida",
+      "link": "https://www.wsj.com/politics/policy/highway-closures-and-virtual-school-trumps-g-20-summit-to-lock-down-south-florida-4004d2ae?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 21:59:00 GMT",
+      "sentiment": -0.15555555555555556
+    },
+    {
       "title": "Mass Shootings Hang Over Supreme Court Case About Right to Own AR-15s",
       "link": "https://www.wsj.com/us-news/law/mass-shootings-hang-over-supreme-court-case-about-right-to-own-ar-15s-0843f557?mod=rss_usnews",
       "published": "Wed, 02 Dec 2026 20:01:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/us-news/education/this-small-l-a-college-is-pulling-itself-out-of-an-enrollment-death-spiral-33d68302?mod=rss_usnews",
       "published": "Tue, 01 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "U.S. Judge Temporarily Halts Pentagon Execution of Fort Hood Shooter",
-      "link": "https://www.wsj.com/us-news/law/u-s-judge-temporarily-halts-pentagon-execution-of-fort-hood-shooter-eb331f35?mod=rss_usnews",
-      "published": "Tue, 01 Dec 2026 01:33:00 GMT",
-      "sentiment": 0.09285714285714285
     },
     {
       "title": "The $150,000-a-Year High School With a Money-Back Guarantee",
@@ -67,6 +67,12 @@
       "sentiment": 0.13333333333333333
     },
     {
+      "title": "U.S. Judge Temporarily Halts Pentagon Execution of Fort Hood Shooter",
+      "link": "https://www.wsj.com/us-news/law/u-s-judge-temporarily-halts-pentagon-execution-of-fort-hood-shooter-eb331f35?mod=rss_usnews",
+      "published": "Tue, 01 Dec 2026 01:33:00 GMT",
+      "sentiment": 0.09285714285714285
+    },
+    {
       "title": "The Great Sugar Debate Spreading Through America’s Courts",
       "link": "https://www.wsj.com/us-news/law/allulose-zero-sugar-lawsuit-costco-chobani-f935a2ae?mod=rss_usnews",
       "published": "Tue, 01 Dec 2026 00:10:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/us-news/law/ar-15-guns-ban-laws-737d0dc8?mod=rss_usnews",
       "published": "Fri, 27 Nov 2026 10:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Can Trump’s Legal Bulldog in California Jump-Start the Mar-a-Lago Probe?",
-      "link": "https://www.wsj.com/us-news/law/can-trumps-legal-bulldog-in-california-jump-start-the-mar-a-lago-probe-5a4fe703?mod=rss_usnews",
-      "published": "Thu, 26 Nov 2026 15:30:00 GMT",
-      "sentiment": 0.09999999999999998
     },
     {
       "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers",
@@ -127,40 +127,40 @@
       "sentiment": 0.04444444444444443
     },
     {
-      "title": "Opinion | Last of the Beach Boys",
-      "link": "https://www.wsj.com/opinion/last-of-the-beach-boys-0077c5d0?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 21:34:00 GMT",
-      "sentiment": 0.2125
+      "title": "Opinion | Party Schisms, Left and Right",
+      "link": "https://www.wsj.com/opinion/party-schisms-left-and-right-9657f940?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 22:18:00 GMT",
+      "sentiment": 0.14285714285714285
     },
     {
-      "title": "Opinion | The Wrong Way to Shrink the Racial Wealth Gap",
-      "link": "https://www.wsj.com/opinion/the-wrong-way-to-shrink-the-racial-wealth-gap-01beb593?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 18:02:00 GMT",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Opinion | The Talkies’ Lesson for AI",
-      "link": "https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 17:16:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Opinion | Democrats’ Unaffordable Medicaid Agenda",
-      "link": "https://www.wsj.com/opinion/democrats-unaffordable-medicaid-agenda-951b1dc5?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 17:14:00 GMT",
-      "sentiment": 0.5
+      "title": "Opinion | Warren Buffet Made an Investor of Me",
+      "link": "https://www.wsj.com/opinion/warren-buffet-made-an-investor-of-me-67d2cfde?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 22:16:00 GMT",
+      "sentiment": 0.44999999999999996
     },
     {
       "title": "Opinion | Warren Buffett Spread the Wealth",
       "link": "https://www.wsj.com/opinion/warren-buffett-dies-age-96-berkshire-hathaway-1dff9cbf?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 15:42:00 GMT",
+      "published": "Wed, 02 Dec 2026 22:08:00 GMT",
       "sentiment": 0.5583333333333333
     },
     {
-      "title": "Opinion | Santa’s Got a Brand New Labubu",
-      "link": "https://www.wsj.com/opinion/santas-got-a-brand-new-labubu-65a31794?mod=rss_usnews",
-      "published": "Tue, 01 Dec 2026 22:43:00 GMT",
-      "sentiment": 0.13636363636363635
+      "title": "Opinion | Woke 2.0 Is Here, and Just as Crazy",
+      "link": "https://www.wsj.com/opinion/orange-county-cancels-john-wayne-airport-6239fc64?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 22:08:00 GMT",
+      "sentiment": -0.3
+    },
+    {
+      "title": "Opinion | John Bolton Doesn’t Deserve Prison",
+      "link": "https://www.wsj.com/opinion/john-bolton-donald-trump-prosecution-prison-sentence-1ffc0c28?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 22:08:00 GMT",
+      "sentiment": 0.05
+    },
+    {
+      "title": "Opinion | A Permitting Miracle II in Congress",
+      "link": "https://www.wsj.com/opinion/permitting-reform-passes-congress-285acb85?mod=rss_usnews",
+      "published": "Wed, 02 Dec 2026 22:07:00 GMT",
+      "sentiment": -0.05
     },
     {
       "title": "Thanksgiving Parade Marches in New York—Two Days Later",
@@ -187,10 +187,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Macy’s Postpones Thanksgiving Day Parade as Powerful Storm Sweeps East Coast",
-      "link": "https://www.wsj.com/us-news/macys-postpones-its-thanksgiving-day-parade-until-saturday-261dc15c?mod=rss_usnews",
-      "published": "Thu, 26 Nov 2026 14:47:00 GMT",
-      "sentiment": 0.10166666666666668
+      "title": "Can Trump’s Legal Bulldog in California Jump-Start the Mar-a-Lago Probe?",
+      "link": "https://www.wsj.com/us-news/law/can-trumps-legal-bulldog-in-california-jump-start-the-mar-a-lago-probe-5a4fe703?mod=rss_usnews",
+      "published": "Thu, 26 Nov 2026 15:30:00 GMT",
+      "sentiment": 0.09999999999999998
     },
     {
       "title": "A Family Feud as Big as Texas Hangs Over Houston’s NFL Team",

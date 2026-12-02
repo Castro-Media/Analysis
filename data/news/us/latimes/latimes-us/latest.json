@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Long Beach plans major expansion of its bike lane network",
+      "link": "https://www.latimes.com/california/story/2026-12-02/long-beach-plans-major-expansion-of-its-bike-lane-network",
+      "published": "Wed, 2 Dec 2026 22:29:23 GMT",
+      "sentiment": -0.009375000000000001
+    },
+    {
+      "title": "Arellano: Why John Wayne Airport should have kept its name",
+      "link": "https://www.latimes.com/california/story/2026-12-02/what-orange-county-loses-by-renaming-john-wayne-airport",
+      "published": "Wed, 2 Dec 2026 22:22:36 GMT",
+      "sentiment": 0.7
+    },
+    {
       "title": "Trump slams Orange County for stripping John Wayne's name from airport",
       "link": "https://www.latimes.com/california/story/2026-12-02/john-wayne-airport-name-change-trump",
       "published": "Wed, 2 Dec 2026 20:38:38 GMT",
@@ -247,10 +259,10 @@
       "sentiment": 0.18500000000000003
     },
     {
-      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
-      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
+      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.3528409090909091
+      "sentiment": 0.10568181818181818
     },
     {
       "title": "Risk of 'life-threatening flash flooding' as powerful storm targets Southern California",
@@ -265,10 +277,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
-      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
+      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
+      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.10568181818181818
+      "sentiment": 0.3528409090909091
     },
     {
       "title": "'As if he was a dog': Video shows federal agent dragging man out of California grocery store",
@@ -301,12 +313,6 @@
       "sentiment": 0.12083333333333335
     },
     {
-      "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
-      "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.06606060606060607
-    },
-    {
       "title": "Ballot measure spending tops $1 billion in California November election",
       "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
@@ -323,6 +329,12 @@
       "link": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "sentiment": 0.012121212121212116
+    },
+    {
+      "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
+      "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.06606060606060607
     },
     {
       "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85",
@@ -433,16 +445,16 @@
       "sentiment": 0.05833333333333335
     },
     {
-      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
-      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.15
-    },
-    {
       "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
       "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": 0.015000000000000003
+    },
+    {
+      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
+      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.15
     },
     {
       "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
@@ -499,28 +511,22 @@
       "sentiment": -1.3877787807814457e-17
     },
     {
-      "title": "After vandalism at UCLA, USC band won't perform at pregame and halftime",
-      "link": "https://www.latimes.com/california/story/2026-11-26/after-alleged-vandalism-at-ucla-usc-band-wont-perform-at-pregame-halftime",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.011111111111111118
-    },
-    {
       "title": "Caregiving out loud: How humor, candor and pop culture are breaking the silence on an isolating role",
       "link": "https://www.latimes.com/science/story/2026-11-26/why-family-caregiving-becoming-cultural-conversation",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
       "sentiment": -0.02857142857142858
     },
     {
-      "title": "A landlord says he's fixing Skid Row's worst buildings. Tenants say they were pushed out",
-      "link": "https://www.latimes.com/california/story/2026-11-26/landlord-says-hes-fixing-skid-row-buildings-tenants-say-they-were-pushed-out",
+      "title": "After vandalism at UCLA, USC band won't perform at pregame and halftime",
+      "link": "https://www.latimes.com/california/story/2026-11-26/after-alleged-vandalism-at-ucla-usc-band-wont-perform-at-pregame-halftime",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.45
+      "sentiment": 0.011111111111111118
     },
     {
-      "title": "A new study maps the state's native bees, revealing remarkable diversity around L.A. basin",
-      "link": "https://www.latimes.com/environment/story/2026-11-26/new-study-maps-californias-native-bees-for-first-time-ucsb",
+      "title": "Walmart delivery drones are set to touch down in Los Angeles",
+      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.13658008658008658
+      "sentiment": 0.014814814814814817
     },
     {
       "title": "Californians pay taxes for the rest of the country. You're welcome",
@@ -529,10 +535,16 @@
       "sentiment": 0.29583333333333334
     },
     {
-      "title": "Walmart delivery drones are set to touch down in Los Angeles",
-      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
+      "title": "A new study maps the state's native bees, revealing remarkable diversity around L.A. basin",
+      "link": "https://www.latimes.com/environment/story/2026-11-26/new-study-maps-californias-native-bees-for-first-time-ucsb",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.014814814814814817
+      "sentiment": 0.13658008658008658
+    },
+    {
+      "title": "A landlord says he's fixing Skid Row's worst buildings. Tenants say they were pushed out",
+      "link": "https://www.latimes.com/california/story/2026-11-26/landlord-says-hes-fixing-skid-row-buildings-tenants-say-they-were-pushed-out",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.45
     },
     {
       "title": "Looking for a good deal on a Christmas tree? Try a national forest",
@@ -575,18 +587,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-25/man-pistol-whipped-trafficked-woman-on-l-a-s-notorious-figueroa-corridor-feds-say",
       "published": "Wed, 25 Nov 2026 22:51:46 GMT",
       "sentiment": 0.10833333333333334
-    },
-    {
-      "title": "Sunset Beach's fortifications against El Niño lessen flood damage, officials say",
-      "link": "https://www.latimes.com/california/story/2026-11-25/la-me-sunset-beach-fort-el-nino",
-      "published": "Wed, 25 Nov 2026 22:50:52 GMT",
-      "sentiment": 0.18055555555555555
-    },
-    {
-      "title": "Man dead after plunging from multimillion-dollar condo tower in West Hollywood, authorities say",
-      "link": "https://www.latimes.com/california/story/2026-11-25/man-plunges-to-death-from-west-hollywood-condo-tower-authorities-say",
-      "published": "Wed, 25 Nov 2026 21:44:47 GMT",
-      "sentiment": -0.2
     }
   ]
 }
