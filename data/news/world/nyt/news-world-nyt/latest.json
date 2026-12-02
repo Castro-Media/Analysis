@@ -1,16 +1,58 @@
 {
   "entries": [
     {
+      "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+      "published": "Wed, 02 Dec 2026 10:02:07 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+      "published": "Wed, 02 Dec 2026 10:04:13 +0000",
+      "sentiment": -0.25
+    },
+    {
+      "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+      "published": "Wed, 02 Dec 2026 10:32:07 +0000",
+      "sentiment": 0.2333333333333333
+    },
+    {
       "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
       "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
       "published": "Wed, 02 Dec 2026 05:11:23 +0000",
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+      "published": "Wed, 02 Dec 2026 05:01:07 +0000",
+      "sentiment": 0.11517857142857142
+    },
+    {
+      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+      "link": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+      "published": "Wed, 02 Dec 2026 10:03:13 +0000",
+      "sentiment": 0.25
+    },
+    {
       "title": "What Did North Korea’s Kim Jong-un Get in Beijing?",
       "link": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
       "published": "Tue, 01 Dec 2026 15:06:26 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+      "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+      "published": "Wed, 02 Dec 2026 10:03:05 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+      "published": "Wed, 02 Dec 2026 06:19:42 +0000",
+      "sentiment": 0.004166666666666666
     },
     {
       "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
@@ -25,24 +67,6 @@
       "sentiment": 0.04166666666666667
     },
     {
-      "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-      "published": "Tue, 01 Dec 2026 19:24:18 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-      "published": "Tue, 01 Dec 2026 16:59:22 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Israeli Extremists Attack 2 Churches in West Bank",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-      "published": "Wed, 02 Dec 2026 03:35:59 +0000",
-      "sentiment": -0.15
-    },
-    {
       "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
       "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
       "published": "Tue, 01 Dec 2026 10:12:31 +0000",
@@ -55,52 +79,10 @@
       "sentiment": 0.21428571428571427
     },
     {
-      "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-      "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
-      "published": "Wed, 02 Dec 2026 02:35:06 +0000",
-      "sentiment": 0.175
-    },
-    {
       "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
       "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
       "published": "Tue, 01 Dec 2026 10:00:51 +0000",
       "sentiment": -0.03392857142857143
-    },
-    {
-      "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
-      "published": "Tue, 01 Dec 2026 08:28:58 +0000",
-      "sentiment": 0.2089285714285714
-    },
-    {
-      "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
-      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
-      "published": "Tue, 01 Dec 2026 06:04:05 +0000",
-      "sentiment": -0.25
-    },
-    {
-      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-      "published": "Tue, 01 Dec 2026 23:16:48 +0000",
-      "sentiment": 0.016666666666666666
-    },
-    {
-      "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-      "published": "Wed, 02 Dec 2026 06:19:42 +0000",
-      "sentiment": 0.004166666666666666
-    },
-    {
-      "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
-      "published": "Wed, 02 Dec 2026 05:21:24 +0000",
-      "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-      "published": "Wed, 02 Dec 2026 05:01:07 +0000",
-      "sentiment": 0.11517857142857142
     },
     {
       "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
@@ -139,6 +121,12 @@
       "sentiment": 0.3666666666666667
     },
     {
+      "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
+      "published": "Tue, 01 Dec 2026 19:24:18 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Democrats Put Climate Policy in Stealth Mode",
       "link": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
       "published": "Tue, 01 Dec 2026 18:52:14 +0000",
@@ -151,10 +139,46 @@
       "sentiment": 0.04166666666666667
     },
     {
+      "title": "Israeli Extremists Attack 2 Churches in West Bank",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+      "published": "Wed, 02 Dec 2026 03:35:59 +0000",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+      "published": "Tue, 01 Dec 2026 16:59:22 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
+      "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
+      "published": "Wed, 02 Dec 2026 02:35:06 +0000",
+      "sentiment": 0.175
+    },
+    {
+      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+      "published": "Tue, 01 Dec 2026 23:16:48 +0000",
+      "sentiment": 0.016666666666666666
+    },
+    {
+      "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+      "published": "Tue, 01 Dec 2026 08:28:58 +0000",
+      "sentiment": 0.2089285714285714
+    },
+    {
       "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
       "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
       "published": "Tue, 01 Dec 2026 20:57:25 +0000",
       "sentiment": 0.21233766233766233
+    },
+    {
+      "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+      "published": "Tue, 01 Dec 2026 06:04:05 +0000",
+      "sentiment": -0.25
     },
     {
       "title": "Another Step Toward a Changed Europe?",
@@ -293,24 +317,6 @@
       "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
       "published": "Sun, 29 Nov 2026 18:03:32 +0000",
       "sentiment": 0.05555555555555555
-    },
-    {
-      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-      "published": "Sun, 29 Nov 2026 13:00:55 +0000",
-      "sentiment": 0.04545454545454545
-    },
-    {
-      "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-      "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-      "published": "Sun, 29 Nov 2026 12:02:04 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "published": "Sun, 29 Nov 2026 19:23:39 +0000",
-      "sentiment": -0.06666666666666665
     }
   ]
 }
