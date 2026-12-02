@@ -1,9 +1,39 @@
 {
   "entries": [
     {
+      "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+      "link": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
+      "published": "Wed, 02 Dec 2026 18:29:43 +0000",
+      "sentiment": -0.05555555555555556
+    },
+    {
+      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+      "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+      "published": "Wed, 02 Dec 2026 18:17:48 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
+      "link": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
+      "published": "Wed, 02 Dec 2026 18:10:14 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+      "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+      "published": "Wed, 02 Dec 2026 18:53:17 +0000",
+      "sentiment": 0.39999999999999997
+    },
+    {
+      "title": "Kalshi Blocks Sports Betting by Users Under 21 in New York",
+      "link": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+      "published": "Wed, 02 Dec 2026 18:12:04 +0000",
+      "sentiment": 0.25727272727272726
+    },
+    {
       "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
       "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html",
-      "published": "Wed, 02 Dec 2026 15:43:06 +0000",
+      "published": "Wed, 02 Dec 2026 18:55:47 +0000",
       "sentiment": 0.1
     },
     {
@@ -15,7 +45,7 @@
     {
       "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
       "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html",
-      "published": "Wed, 02 Dec 2026 15:27:19 +0000",
+      "published": "Wed, 02 Dec 2026 17:38:54 +0000",
       "sentiment": 0.0
     },
     {
@@ -69,7 +99,7 @@
     {
       "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
       "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
-      "published": "Wed, 02 Dec 2026 15:44:53 +0000",
+      "published": "Wed, 02 Dec 2026 18:31:01 +0000",
       "sentiment": 0.5222222222222223
     },
     {
@@ -93,7 +123,7 @@
     {
       "title": "Who Used A.I. Agents to Shop Over Black Friday? Hardly Anyone.",
       "link": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
-      "published": "Wed, 02 Dec 2026 02:45:54 +0000",
+      "published": "Wed, 02 Dec 2026 17:22:35 +0000",
       "sentiment": -0.08049242424242425
     },
     {
@@ -123,7 +153,7 @@
     {
       "title": "Millions of Trump Accounts for Children Are Unclaimed, but Are Already Collecting Money",
       "link": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
-      "published": "Tue, 01 Dec 2026 20:54:28 +0000",
+      "published": "Wed, 02 Dec 2026 17:24:35 +0000",
       "sentiment": 0.0
     },
     {
@@ -263,36 +293,6 @@
       "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
       "published": "Sat, 28 Nov 2026 22:44:00 +0000",
       "sentiment": 0.06369047619047619
-    },
-    {
-      "title": "A.I. Companies Race for Space in New York, a City That Doesn’t Have Much of It",
-      "link": "https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html",
-      "published": "Sun, 29 Nov 2026 03:06:38 +0000",
-      "sentiment": 0.08727272727272728
-    },
-    {
-      "title": "NBC Pulls an Ad That Some Described as Antisemitic",
-      "link": "https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html",
-      "published": "Sat, 28 Nov 2026 00:46:42 +0000",
-      "sentiment": 0.1645021645021645
-    },
-    {
-      "title": "It’s Boom Times for Old TV Shows. New TV, Not So Much.",
-      "link": "https://www.nytimes.com/2026/11/27/business/media/old-tv-shows-mad-men.html",
-      "published": "Sat, 28 Nov 2026 17:40:16 +0000",
-      "sentiment": 0.11227272727272727
-    },
-    {
-      "title": "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
-      "link": "https://www.nytimes.com/2026/11/27/business/influencers-black-friday-deals-holiday-shopping.html",
-      "published": "Fri, 27 Nov 2026 15:29:06 +0000",
-      "sentiment": 0.04
-    },
-    {
-      "title": "Climate Talks Imploded, but the ‘Age of Electricity’ Rolls On, Energy Chief Says",
-      "link": "https://www.nytimes.com/2026/11/27/business/fatih-birol-iea-cop31-electrification.html",
-      "published": "Fri, 27 Nov 2026 15:18:58 +0000",
-      "sentiment": 0.18333333333333335
     }
   ]
 }

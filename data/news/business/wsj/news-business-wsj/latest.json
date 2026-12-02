@@ -1,9 +1,21 @@
 {
   "entries": [
     {
+      "title": "Starbucks Is Open to M&A to Expand Its Reach",
+      "link": "https://www.wsj.com/business/hospitality/starbucks-open-to-m-a-to-expand-its-reach-8b32f9ef?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 18:33:00 GMT",
+      "sentiment": 0.04545454545454545
+    },
+    {
+      "title": "See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel",
+      "link": "https://www.wsj.com/business/energy-oil/see-how-exxon-is-revamping-its-biggest-refinery-to-make-more-diesel-e273a214?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 18:29:00 GMT",
+      "sentiment": 0.06666666666666667
+    },
+    {
       "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
       "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 16:30:00 GMT",
+      "published": "Wed, 02 Dec 2026 17:21:00 GMT",
       "sentiment": 0.325
     },
     {
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:34:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
-      "link": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 12:05:00 GMT",
-      "sentiment": 0.1
-    },
-    {
-      "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
-      "link": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:02:00 GMT",
-      "sentiment": 0.13636363636363635
     },
     {
       "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Macy’s Shares Slip as Divisions Post Slower Growth",
+      "link": "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 17:05:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
       "link": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 16:51:00 GMT",
@@ -83,12 +89,6 @@
       "link": "https://www.wsj.com/cmo-today/judge-allows-former-executives-lawsuit-against-wpp-to-proceed-6ec6f49c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 14:32:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Macy’s Lifts Outlook Again Ahead of Holiday Season",
-      "link": "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 12:52:00 GMT",
-      "sentiment": 0.14444444444444446
     },
     {
       "title": "Zara Owner Inditex’s Sales Growth Slows Before Key Festive Shopping Season",
@@ -157,6 +157,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Opinion | The Talkies’ Lesson for AI",
+      "link": "https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 17:16:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "Opinion | Trump-Lutnick Enterprises Inc.",
       "link": "https://www.wsj.com/opinion/donald-trump-nvidia-equity-stakes-47f54e75?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 22:27:00 GMT",
@@ -187,10 +193,10 @@
       "sentiment": 0.22
     },
     {
-      "title": "Opinion | U.S. Firms in China, Watch Out",
-      "link": "https://www.wsj.com/opinion/u-s-firms-in-china-watch-out-485a8578?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 20:00:00 GMT",
-      "sentiment": -0.0625
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-fbf13fe0?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 17:30:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 10:30:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-d2b19b45?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 22:02:00 GMT",
-      "sentiment": 0.10000000000000002
     },
     {
       "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
@@ -253,6 +253,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
+      "link": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 12:05:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO",
       "link": "https://www.wsj.com/business/c-suite/halliburton-names-shannon-slocum-to-succeed-jeff-miller-as-president-ceo-8f30878e?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 11:57:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 11:51:00 GMT",
       "sentiment": 0.20727272727272728
-    },
-    {
-      "title": "The Future of Work Is Flat, According to ServiceNow’s CEO",
-      "link": "https://www.wsj.com/articles/the-future-of-work-is-flat-according-to-servicenows-ceo-3deb2509?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 10:55:00 GMT",
-      "sentiment": -0.0125
     },
     {
       "title": "The Race to Make Dinner Delivery More Affordable",
@@ -343,6 +343,12 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
+      "link": "https://www.wsj.com/business/logistics/ups-ceo-eyes-drug-data-center-logistics-as-next-growth-drivers-f52661e9?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 17:26:00 GMT",
+      "sentiment": 0.025
+    },
+    {
       "title": "Copper Trade Flow Flips to China From U.S.",
       "link": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 12:10:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747?mod=pls_whats_news_us_business_f",
       "published": "Wed, 25 Nov 2026 11:56:00 GMT",
       "sentiment": 0.0625
-    },
-    {
-      "title": "Cyberattacks on Tankers Raise Fears of Iranian Disruption to Shipping, Ports",
-      "link": "https://www.wsj.com/logistics-report/cyberattacks-on-tankers-raise-fears-of-iranian-disruption-to-shipping-ports-b736a849?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 24 Nov 2026 11:55:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
@@ -433,6 +433,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+      "link": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 11:02:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "One of Warren Buffett’s Lasting Lessons",
       "link": "https://www.wsj.com/articles/one-of-warren-buffetts-lasting-lessons-ee8af8ba?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 11:01:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": 0.10714285714285714
     },
     {
-      "title": "Nvidia CEO Says He Doesn’t Think He Gave Alice Huang Sensitive Information",
-      "link": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 02:20:00 GMT",
-      "sentiment": 0.1
-    },
-    {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
       "link": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 00:04:00 GMT",
@@ -481,16 +481,16 @@
       "sentiment": -0.125
     },
     {
-      "title": "Ford’s Closure of Nearly Century-Old Plant Shows Global Industry’s Turmoil",
-      "link": "https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 16:02:00 GMT",
-      "sentiment": 0.025
+      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
+      "sentiment": 0.25
     },
     {
-      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It",
-      "link": "https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.07878787878787878
+      "title": "Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.",
+      "link": "https://www.wsj.com/business/retail/target-studied-what-shoppers-want-from-its-stores-the-answer-more-legos-5dcf3c59?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.35000000000000003
     },
     {
       "title": "Best Small-Business Loans in December 2026",
