@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "link": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+      "published": "Wed, 02 Dec 2026 20:51:39 +0000",
+      "sentiment": 0.25
+    },
+    {
       "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
       "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
       "published": "Wed, 02 Dec 2026 14:37:05 +0000",
@@ -9,8 +15,14 @@
     {
       "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-      "published": "Wed, 02 Dec 2026 14:28:57 +0000",
+      "published": "Wed, 02 Dec 2026 14:28:58 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+      "link": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "published": "Wed, 02 Dec 2026 19:10:54 +0000",
+      "sentiment": 0.075
     },
     {
       "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
@@ -21,19 +33,19 @@
     {
       "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-      "published": "Wed, 02 Dec 2026 18:37:29 +0000",
+      "published": "Wed, 02 Dec 2026 18:37:30 +0000",
       "sentiment": 0.11517857142857142
     },
     {
       "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-      "published": "Wed, 02 Dec 2026 17:30:29 +0000",
+      "published": "Wed, 02 Dec 2026 19:12:16 +0000",
       "sentiment": 0.22499999999999998
     },
     {
       "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
-      "published": "Wed, 02 Dec 2026 17:43:47 +0000",
+      "published": "Wed, 02 Dec 2026 20:34:49 +0000",
       "sentiment": -0.04107142857142858
     },
     {
@@ -45,7 +57,7 @@
     {
       "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-      "published": "Wed, 02 Dec 2026 11:43:46 +0000",
+      "published": "Wed, 02 Dec 2026 18:56:34 +0000",
       "sentiment": -0.125
     },
     {
@@ -73,22 +85,22 @@
       "sentiment": 0.2
     },
     {
-      "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-      "published": "Wed, 02 Dec 2026 06:19:42 +0000",
-      "sentiment": 0.004166666666666666
-    },
-    {
-      "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
-      "published": "Wed, 02 Dec 2026 03:34:40 +0000",
-      "sentiment": 0.0
+      "title": "Where Chinese A.I. Goes From Here",
+      "link": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+      "published": "Wed, 02 Dec 2026 20:51:49 +0000",
+      "sentiment": 0.15416666666666667
     },
     {
       "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
       "link": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
-      "published": "Wed, 02 Dec 2026 17:50:16 +0000",
+      "published": "Wed, 02 Dec 2026 19:15:37 +0000",
       "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+      "link": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+      "published": "Wed, 02 Dec 2026 06:19:42 +0000",
+      "sentiment": 0.004166666666666666
     },
     {
       "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
@@ -149,6 +161,12 @@
       "link": "https://www.nytimes.com/2026/12/01/arts/music/richard-drummie-go-west-dead.html",
       "published": "Tue, 01 Dec 2026 15:53:49 +0000",
       "sentiment": 0.04166666666666667
+    },
+    {
+      "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
+      "published": "Wed, 02 Dec 2026 03:34:40 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Israeli Extremists Attack 2 Churches in West Bank",
@@ -293,18 +311,6 @@
       "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
       "published": "Mon, 30 Nov 2026 13:55:30 +0000",
       "sentiment": 0.1578231292517007
-    },
-    {
-      "title": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-      "published": "Mon, 30 Nov 2026 22:30:14 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "North Korean Leader Kim Jong Un to Visit China",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
-      "published": "Mon, 30 Nov 2026 22:42:27 +0000",
-      "sentiment": 0.05
     }
   ]
 }
