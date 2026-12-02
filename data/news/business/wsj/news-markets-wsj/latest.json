@@ -1,13 +1,19 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+      "title": "Stock Market Today: Tech Stocks Pare Losses After Huang's Surprise Appearance",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 10:04:20 GMT",
-      "sentiment": 0.0
+      "sentiment": 0.2
     },
     {
-      "title": "‘Warren Will Call You’: How WSJ Got to Know Buffett Over Decades",
+      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 19:52:00 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
       "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 17:38:00 GMT",
       "sentiment": 1.0
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/investing/bipartisan-energy-bill-has-many-winners-87268541?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 10:30:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
-      "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "The Bond Market Is Flashing a New Warning on AI",
@@ -133,16 +133,22 @@
       "sentiment": 0.75
     },
     {
+      "title": "Tech Stocks Pare Losses After Huang’s Surprise Appearance",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 19:42:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
       "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9e5f90d3?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 17:27:00 GMT",
       "sentiment": 0.5
     },
     {
-      "title": "Aftermath of Jensen Huang Testimony Stalls Tech-Stock Rebound",
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 17:24:00 GMT",
-      "sentiment": 0.0
+      "title": "How Warren Buffett’s Annual Meeting Turned Into the Woodstock of Capitalism",
+      "link": "https://www.wsj.com/finance/how-warren-buffetts-annual-meeting-turned-into-the-woodstock-of-capitalism-43a3b15c?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "European Chip Stocks Mixed After Jensen Huang’s Capitol Hill Appearance",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/asian-equities-climb-as-ai-optimism-persists-6458d996?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 05:23:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
-      "link": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 04:59:00 GMT",
-      "sentiment": 0.44000000000000006
     },
     {
       "title": "Opinion | Warren Buffett Spread the Wealth",
@@ -199,28 +199,28 @@
       "sentiment": -0.03333333333333333
     },
     {
+      "title": "U.S. Natural Gas Futures Gain Ahead of Storage Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 20:33:00 GMT",
+      "sentiment": 0.14285714285714285
+    },
+    {
+      "title": "Gold Futures Settle Higher Looking for a Floor",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 19:08:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
       "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 16:06:00 GMT",
       "sentiment": -0.19999999999999998
     },
     {
-      "title": "U.S. Natural Gas Futures Extend Gains",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-falls-on-stronger-lng-supplies-5cff8ffc?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 15:04:00 GMT",
-      "sentiment": 0.26666666666666666
-    },
-    {
       "title": "Oil Futures Extend Gains on Middle East Tensions",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 14:41:00 GMT",
       "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "Copper Rises as Risk Appetite Improves After November Declines",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-market-conditions-challenge-its-recovery-b335ccf1?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 09:55:00 GMT",
-      "sentiment": 0.6
     },
     {
       "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium",
@@ -231,7 +231,7 @@
     {
       "title": "Dollar Rises to 21-Month High as Fed Rate-Rise Bets Ramp Up",
       "link": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 14:50:00 GMT",
+      "published": "Wed, 02 Dec 2026 20:33:00 GMT",
       "sentiment": 0.42
     },
     {
@@ -289,6 +289,12 @@
       "sentiment": -0.30000000000000004
     },
     {
+      "title": "Warren Buffett’s Advice for Living a Financially Savvy Life",
+      "link": "https://www.wsj.com/finance/investing/warren-buffetts-advice-for-living-a-financially-savvy-life-637ec488?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 04:59:00 GMT",
+      "sentiment": 0.44000000000000006
+    },
+    {
       "title": "Why Buffett’s Philosophy Is More Relevant Than Ever",
       "link": "https://www.wsj.com/finance/investing/why-buffetts-philosophy-is-more-relevant-than-ever-895dba62?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 01:07:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/the-signature-warren-buffett-bets-that-made-him-the-oracle-of-omaha-6456bb46?mod=rss_markets_main",
       "published": "Tue, 01 Dec 2026 23:59:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-      "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_markets_main",
-      "published": "Tue, 01 Dec 2026 23:19:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
