@@ -7,6 +7,18 @@
       "sentiment": -0.044444444444444446
     },
     {
+      "title": "Top State Department Lawyer Abruptly Resigns",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
+      "published": "Thu, 03 Dec 2026 16:30:58 +0000",
+      "sentiment": 0.255
+    },
+    {
+      "title": "Catching Up on Nvidia: A Brief Timeline of the Leadership Shake-Up",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-ceo-jensen-huang-return-timeline.html",
+      "published": "Thu, 03 Dec 2026 16:15:04 +0000",
+      "sentiment": 0.19999999999999998
+    },
+    {
       "title": "Edward Taub Has Died. He Helped Stroke Victims and Enraged Animal Rights Activists.",
       "link": "https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html",
       "published": "Thu, 03 Dec 2026 14:47:09 +0000",
@@ -15,8 +27,14 @@
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/heres-the-latest",
-      "published": "Thu, 03 Dec 2026 14:47:10 +0000",
+      "published": "Thu, 03 Dec 2026 15:46:10 +0000",
       "sentiment": 0.5
+    },
+    {
+      "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+      "link": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+      "published": "Thu, 03 Dec 2026 16:15:47 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
@@ -27,7 +45,7 @@
     {
       "title": "Why Washington Is Split Over Selling A.I. Chips to China",
       "link": "https://www.nytimes.com/video/us/100000011318935/why-washington-is-split-over-selling-ai-chips-to-china.html",
-      "published": "Thu, 03 Dec 2026 10:04:19 +0000",
+      "published": "Thu, 03 Dec 2026 15:07:17 +0000",
       "sentiment": 0.55
     },
     {
@@ -49,15 +67,15 @@
       "sentiment": 0.13636363636363635
     },
     {
-      "title": "Turmoil Over Donations After Maine Mass Shooting Adds to Families’ Grief",
+      "title": "After a Mass Shooting, a Touchy Question: Who Should Get Financial Help?",
       "link": "https://www.nytimes.com/2026/12/03/us/lewiston-maine-mass-shooting-donation-disputes.html",
-      "published": "Thu, 03 Dec 2026 14:50:38 +0000",
-      "sentiment": -0.09393939393939393
+      "published": "Thu, 03 Dec 2026 16:09:42 +0000",
+      "sentiment": 0.03939393939393939
     },
     {
       "title": "Telegram Alerting Washington to Pearl Harbor Attack Is Recovered 85 Years Later",
       "link": "https://www.nytimes.com/2026/12/02/us/pearl-harbor-attack-telegram.html",
-      "published": "Thu, 03 Dec 2026 03:55:31 +0000",
+      "published": "Thu, 03 Dec 2026 03:55:32 +0000",
       "sentiment": -0.03888888888888889
     },
     {
@@ -87,13 +105,13 @@
     {
       "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
       "link": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
-      "published": "Wed, 02 Dec 2026 22:44:26 +0000",
+      "published": "Wed, 02 Dec 2026 22:44:27 +0000",
       "sentiment": 0.1
     },
     {
       "title": "Trump Calls Schumer, Hinting at Possible Deals in New Congress",
       "link": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
-      "published": "Thu, 03 Dec 2026 03:20:15 +0000",
+      "published": "Thu, 03 Dec 2026 03:20:16 +0000",
       "sentiment": 0.03409090909090909
     },
     {
@@ -129,7 +147,7 @@
     {
       "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
       "link": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
-      "published": "Wed, 02 Dec 2026 18:29:43 +0000",
+      "published": "Thu, 03 Dec 2026 16:15:43 +0000",
       "sentiment": -0.05555555555555556
     },
     {
@@ -142,42 +160,6 @@
       "title": "Epstein Files Bill Heads to Trump After Clearing Congress",
       "link": "https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html",
       "published": "Wed, 02 Dec 2026 20:31:16 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "A gun ban stemming from the Sandy Hook massacre faces a crucial test.",
-      "link": "https://www.nytimes.com/2026/12/02/us/politics/a-gun-ban-stemming-from-the-sandy-hook-massacre-faces-a-crucial-test.html",
-      "published": "Wed, 02 Dec 2026 15:54:09 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Old Weapons Like Launcegays, Dirks and Bowie Knives May Feature in Supreme Court AR-15 Case",
-      "link": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-launcegays-dirks-bowie-knives.html",
-      "published": "Wed, 02 Dec 2026 15:49:42 +0000",
-      "sentiment": -0.26666666666666666
-    },
-    {
-      "title": "Majority of Americans Favor Banning AR-15-Style Weapons",
-      "link": "https://www.nytimes.com/2026/12/02/us/politics/ar-15-popularity-polls.html",
-      "published": "Wed, 02 Dec 2026 15:27:31 +0000",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "How Many AR-15s Are There in the U.S.?",
-      "link": "https://www.nytimes.com/2026/12/02/us/politics/ar-15-gun-supply-use.html",
-      "published": "Wed, 02 Dec 2026 15:20:47 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Is the AR-15 too common to ban? This gun company says yes.",
-      "link": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/is-the-ar-15-too-common-to-ban-this-gun-company-says-yes",
-      "published": "Wed, 02 Dec 2026 15:04:18 +0000",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Who are the lawyers arguing the case?",
-      "link": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/who-are-the-lawyers-arguing-the-case",
-      "published": "Wed, 02 Dec 2026 15:01:25 +0000",
       "sentiment": 0.0
     }
   ]
