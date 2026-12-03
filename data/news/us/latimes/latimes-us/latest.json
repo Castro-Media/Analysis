@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "Hundreds of animals died after floodwaters overwhelmed a Ventura County ranch",
+      "link": "https://www.latimes.com/california/story/2026-12-03/hundreds-of-animals-died-after-floodwaters-overwhelmed-ventura-county-ranch",
+      "published": "Thu, 3 Dec 2026 18:34:22 GMT",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Feds give up on attempt to force L.A. election officials to testify before grand jury",
+      "link": "https://www.latimes.com/california/story/2026-12-03/trump-administration-doj-la-election-grand-jury-subpoenas",
+      "published": "Thu, 3 Dec 2026 18:01:58 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "L.A. County prosecutors make arrests in Huntington Park 'Operation Dirty Pond' corruption probe",
+      "link": "https://www.latimes.com/california/story/2026-12-03/la-county-prosecutors-make-arrests-in-huntington-park-operation-dirty-pond-corruption-probe",
+      "published": "Thu, 3 Dec 2026 17:11:12 GMT",
+      "sentiment": -0.44999999999999996
+    },
+    {
+      "title": "Ventura County battered by direct hit from historic storm: What we know about damage, recovery",
+      "link": "https://www.latimes.com/california/story/2026-12-03/la-me-ventura-county-damage",
+      "published": "Thu, 3 Dec 2026 16:52:56 GMT",
+      "sentiment": 0.06666666666666667
+    },
+    {
       "title": "More rain is coming to Southern California. Here's how long it could last",
       "link": "https://www.latimes.com/california/story/2026-12-03/more-rain-is-coming-to-southern-california-heres-how-long-it-should-last",
       "published": "Thu, 3 Dec 2026 14:57:25 GMT",
@@ -25,12 +49,6 @@
       "sentiment": 0.05
     },
     {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
-    },
-    {
       "title": "Southern California's great sea turtle baby boom has ended — for now",
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -41,6 +59,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.056628787878787876
+    },
+    {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
@@ -55,10 +79,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Two found dead after reported shooting at Laguna Woods Community Center",
+      "title": "Two dead at Laguna Woods community center investigated as possible murder-suicide",
       "link": "https://www.latimes.com/california/story/2026-12-02/two-found-dead-after-reported-shooting-at-laguna-woods-community-center",
       "published": "Thu, 3 Dec 2026 02:14:34 GMT",
-      "sentiment": -0.125
+      "sentiment": -0.1
     },
     {
       "title": "Mt. Baldy closed through winter due to severe weather",
@@ -223,16 +247,16 @@
       "sentiment": -0.1
     },
     {
-      "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
-      "link": "https://www.latimes.com/environment/story/2026-12-01/california-tribes-say-sacred-sites-at-risk-in-federal-permitting-bill",
-      "published": "Tue, 1 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1
-    },
-    {
       "title": "California's biggest water agencies sue to challenge plan for central water hub",
       "link": "https://www.latimes.com/environment/story/2026-12-01/california-water-agencies-delta-plan",
       "published": "Tue, 1 Dec 2026 11:00:00 GMT",
       "sentiment": 0.11212121212121212
+    },
+    {
+      "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
+      "link": "https://www.latimes.com/environment/story/2026-12-01/california-tribes-say-sacred-sites-at-risk-in-federal-permitting-bill",
+      "published": "Tue, 1 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "Tensions mount between ICE and LAPD as immigration agents linger outside city jails",
@@ -409,16 +433,16 @@
       "sentiment": -0.06606060606060607
     },
     {
-      "title": "Ballot measure spending tops $1 billion in California November election",
-      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.1
-    },
-    {
       "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
       "link": "https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "sentiment": -0.02121212121212122
+    },
+    {
+      "title": "Ballot measure spending tops $1 billion in California November election",
+      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "California elected 48 House Democrats. How the new members want to make their mark",
@@ -475,12 +499,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
-      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
       "title": "Early endorsements leave labor in unusual position at start of Becerra era",
       "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -503,6 +521,12 @@
       "link": "https://www.latimes.com/science/story/2026-11-28/whats-next-for-southern-californias-native-born-sea-turtles",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": 0.10714285714285714
+    },
+    {
+      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
+      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "California's ocean temperatures are shattering records and fueling dangerous flooding",
@@ -535,16 +559,16 @@
       "sentiment": 0.05833333333333335
     },
     {
+      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
+      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.10444444444444445
+    },
+    {
       "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
       "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": 0.27999999999999997
-    },
-    {
-      "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
-      "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.015000000000000003
     },
     {
       "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
@@ -553,28 +577,10 @@
       "sentiment": -0.15
     },
     {
-      "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
-      "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
+      "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
+      "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.10444444444444445
-    },
-    {
-      "title": "Officials ID woman whose body washed ashore in Newport Beach",
-      "link": "https://www.latimes.com/california/story/2026-11-26/womans-body-washes-ashore-in-newport-beach-police-investigate",
-      "published": "Fri, 27 Nov 2026 05:27:39 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "SoCal Marine and father is one of two men killed in Temecula helicopter crash",
-      "link": "https://www.latimes.com/california/story/2026-11-26/two-men-killed-in-temecula-helicopter-crash-identified",
-      "published": "Thu, 26 Nov 2026 23:58:26 GMT",
-      "sentiment": -0.2
-    },
-    {
-      "title": "One flood threat eases as another looms: Heavy rain takes aim at Southern California",
-      "link": "https://www.latimes.com/california/story/2026-11-26/coastal-flood-warnings-extended-in-california-amid-high-tides",
-      "published": "Thu, 26 Nov 2026 23:01:05 GMT",
-      "sentiment": -0.25
+      "sentiment": 0.015000000000000003
     }
   ]
 }

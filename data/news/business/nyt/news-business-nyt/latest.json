@@ -1,10 +1,40 @@
 {
   "entries": [
     {
+      "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
+      "published": "Thu, 03 Dec 2026 18:51:26 +0000",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
+      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+      "published": "Thu, 03 Dec 2026 17:56:11 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
+      "published": "Thu, 03 Dec 2026 17:38:36 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
+      "published": "Thu, 03 Dec 2026 17:00:23 +0000",
+      "sentiment": 0.1
+    },
+    {
       "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
       "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html",
-      "published": "Thu, 03 Dec 2026 16:41:50 +0000",
+      "published": "Thu, 03 Dec 2026 18:32:16 +0000",
       "sentiment": -0.1625
+    },
+    {
+      "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+      "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
+      "published": "Thu, 03 Dec 2026 16:15:04 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Trump Administration Urges California Not to Ban Quartz Countertops",
@@ -25,10 +55,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption",
+      "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
       "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
-      "published": "Thu, 03 Dec 2026 16:43:43 +0000",
-      "sentiment": 0.5
+      "published": "Thu, 03 Dec 2026 17:23:32 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical",
@@ -75,7 +105,7 @@
     {
       "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
       "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "published": "Thu, 03 Dec 2026 13:39:41 +0000",
+      "published": "Thu, 03 Dec 2026 18:25:31 +0000",
       "sentiment": -0.04999999999999999
     },
     {
@@ -129,7 +159,7 @@
     {
       "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
       "link": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-      "published": "Wed, 02 Dec 2026 18:53:17 +0000",
+      "published": "Thu, 03 Dec 2026 18:50:29 +0000",
       "sentiment": 0.39999999999999997
     },
     {
@@ -269,36 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
       "published": "Wed, 02 Dec 2026 00:50:42 +0000",
       "sentiment": 0.22499999999999998
-    },
-    {
-      "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
-      "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
-      "published": "Tue, 01 Dec 2026 16:47:02 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Robert F. Kennedy Jr. Names Dr. Sara Brenner as Acting F.D.A. Commissioner",
-      "link": "https://www.nytimes.com/2026/12/01/health/fda-sara-brenner-rfk-jr.html",
-      "published": "Tue, 01 Dec 2026 20:28:30 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
-      "link": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html",
-      "published": "Tue, 01 Dec 2026 17:41:01 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
-      "link": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
-      "published": "Tue, 01 Dec 2026 16:21:45 +0000",
-      "sentiment": -0.35
-    },
-    {
-      "title": "Why Wall St. Doesn’t Seem to Mind Calls to Slow A.I.",
-      "link": "https://www.nytimes.com/2026/12/01/business/dealbook/anthropic-ai-government-guardrails.html",
-      "published": "Tue, 01 Dec 2026 12:48:38 +0000",
-      "sentiment": -0.30000000000000004
     }
   ]
 }
