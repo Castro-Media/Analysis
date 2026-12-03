@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
+      "link": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:55:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:43:00 GMT",
+      "sentiment": 0.2
+    },
+    {
+      "title": "The Unexpected Afterlife of EV Batteries",
+      "link": "https://www.wsj.com/business/autos/electric-vehicle-battery-reuse-recycle-72d50801?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.2
+    },
+    {
+      "title": "CEOs Are Getting Older. Does it Matter?",
+      "link": "https://www.wsj.com/business/ceos-are-getting-older-does-it-matter-65338121?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 11:08:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
       "link": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 04:15:00 GMT",
@@ -13,28 +37,10 @@
       "sentiment": 0.05000000000000002
     },
     {
-      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
-      "link": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 02:24:00 GMT",
-      "sentiment": -0.038888888888888896
-    },
-    {
-      "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
-      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.016666666666666677
-    },
-    {
-      "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
-      "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 00:48:00 GMT",
-      "sentiment": 0.019999999999999997
-    },
-    {
-      "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
-      "link": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "sentiment": -0.13333333333333333
+      "title": "Health Care Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-23fb50d7?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:15:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
@@ -61,10 +67,28 @@
       "sentiment": 0.0
     },
     {
-      "title": "I Read All 59 of Warren Buffett’s Annual Letters. These Are the Best Parts.",
-      "link": "https://www.wsj.com/finance/i-read-all-59-of-warren-buffetts-annual-letters-these-are-the-best-parts-068f834a?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 23:59:00 GMT",
-      "sentiment": 0.5
+      "title": "Victoria’s Secret to Sunset ‘Adore Me’ Brand, Lifts Outlook as Loss Narrows",
+      "link": "https://www.wsj.com/business/retail/victorias-secret-to-sunset-adore-me-brand-lifts-outlook-as-loss-narrows-35e0b8da?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:41:00 GMT",
+      "sentiment": -0.1375
+    },
+    {
+      "title": "Kroger Trims Sales Expectations on Sluggish Third-Quarter Growth",
+      "link": "https://www.wsj.com/business/retail/kroger-trims-sales-expectations-on-sluggish-third-quarter-growth-44edc2d9?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:28:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
+      "link": "https://www.wsj.com/business/retail/dollar-general-sales-rise-as-company-lays-out-2027-growth-plan-7e0a62fc?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:21:00 GMT",
+      "sentiment": 0.02500000000000001
+    },
+    {
+      "title": "Hormel Revenue Declines on Lower Commodity Meat Sales",
+      "link": "https://www.wsj.com/business/earnings/hormel-revenue-declines-on-lower-commodity-meat-sales-ad8e67ec?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 11:54:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -73,28 +97,10 @@
       "sentiment": 0.04545454545454545
     },
     {
-      "title": "Macy’s Shares Slip as Divisions Post Slower Growth",
-      "link": "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 17:05:00 GMT",
+      "title": "Calvin Klein Owner PVH Profit Jumps but Revenue Dips on EMEA Declines",
+      "link": "https://www.wsj.com/business/earnings/calvin-klein-owner-pvh-profit-jumps-but-revenue-dips-on-emea-declines-d53551c4?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:58:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Kraft Heinz CEO Says Investment, Not Split-Up, Will Spur Growth",
-      "link": "https://www.wsj.com/finance/investing/kraft-heinz-ceo-says-investment-not-split-up-will-spur-growth-6a809e7d?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 16:51:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Cracker Barrel Bumps Up Outlook, Sees Strategy Paying Off After Failed Rebrand",
-      "link": "https://www.wsj.com/business/retail/cracker-barrel-bumps-up-outlook-as-customer-satisfaction-improves-ee4b70c4?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 15:39:00 GMT",
-      "sentiment": -0.05000000000000001
-    },
-    {
-      "title": "Judge Allows Former Executive’s Lawsuit Against WPP to Proceed",
-      "link": "https://www.wsj.com/cmo-today/judge-allows-former-executives-lawsuit-against-wpp-to-proceed-6ec6f49c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 14:32:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "American Eagle Shares Fall After Third-Quarter Results Miss Expectations",
@@ -115,16 +121,10 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "Berkeley Shares Hit 10-Year Low After Warning on Tough Market Conditions",
-      "link": "https://www.wsj.com/business/earnings/berkeley-shares-hit-10-year-low-after-warning-on-tough-market-conditions-f602d6f3?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 10:14:00 GMT",
-      "sentiment": -0.03425925925925927
-    },
-    {
-      "title": "Volvo Car Sales Drop as Weakness in China, U.S. Persists",
-      "link": "https://www.wsj.com/business/autos/volvo-car-sales-drop-as-weakness-in-china-u-s-persists-e9b6499c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 08:45:00 GMT",
-      "sentiment": 0.25
+      "title": "Macy’s Shares Slip as Divisions Post Slower Growth",
+      "link": "https://www.wsj.com/business/retail/macys-again-lifts-outlook-as-same-store-sales-rise-ahead-of-holiday-season-ebc5ee3f?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 17:05:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Chinese EV Maker BYD to Begin Production at Hungarian Plant Next Year",
@@ -145,16 +145,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "Volvo Car Sales Drop as Weakness in China, U.S. Persists",
+      "link": "https://www.wsj.com/business/autos/volvo-car-sales-drop-as-weakness-in-china-u-s-persists-e9b6499c?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 08:45:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-3c584244?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 21:56:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Waymo Picks AMD Chips to Power Autonomous Ride-Hailing Fleet",
-      "link": "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 17:43:00 GMT",
-      "sentiment": 0.275
     },
     {
       "title": "Opinion | The Talkies’ Lesson for AI",
@@ -193,6 +193,12 @@
       "sentiment": 0.22
     },
     {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c6a02732?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:28:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 08:08:00 GMT",
@@ -217,10 +223,10 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
-      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-extend-build-to-four-weeks-ade512cb?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 16:06:00 GMT",
-      "sentiment": -0.19999999999999998
+      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+      "link": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 02:24:00 GMT",
+      "sentiment": -0.038888888888888896
     },
     {
       "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
@@ -247,9 +253,9 @@
       "sentiment": 0.5
     },
     {
-      "title": "The Five-Year-Old Budget Airline That Halted Operations on Thanksgiving",
-      "link": "https://www.wsj.com/business/airlines/the-five-year-old-budget-airliner-that-halted-operations-on-thanksgiving-adca4a2f?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 26 Nov 2026 13:17:00 GMT",
+      "title": "How Pascal Desroches Helped Reshape AT&T and Regain Its Credibility on Wall Street",
+      "link": "https://www.wsj.com/cfo-journal/how-pascal-desroches-helped-reshape-at-t-and-regain-its-credibility-on-wall-street-0da61e8b?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:19:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -277,10 +283,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "What CFOs Should Know About Holiday Shopping: Electronics Are in, Malls Are Back",
-      "link": "https://www.wsj.com/cfo-journal/what-cfos-should-know-about-holiday-shopping-electronics-are-in-malls-are-back-41428b30?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 11:56:00 GMT",
-      "sentiment": 0.25
+      "title": "Cracker Barrel Bumps Up Outlook, Sees Strategy Paying Off After Failed Rebrand",
+      "link": "https://www.wsj.com/business/retail/cracker-barrel-bumps-up-outlook-as-customer-satisfaction-improves-ee4b70c4?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 15:39:00 GMT",
+      "sentiment": -0.05000000000000001
     },
     {
       "title": "The Race to Make Dinner Delivery More Affordable",
@@ -307,12 +313,6 @@
       "sentiment": 0.39999999999999997
     },
     {
-      "title": "Wonder Explores Sale of Food-Delivery Business Grubhub",
-      "link": "https://www.wsj.com/business/retail/wonder-explores-sale-of-food-delivery-business-grubhub-3c80c830?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 20 Nov 2026 22:46:00 GMT",
-      "sentiment": -0.0625
-    },
-    {
       "title": "‘Melania’ Director Taps Trump Ties for New Series",
       "link": "https://www.wsj.com/business/media/melania-director-taps-trump-ties-for-new-series-74ff3ad1?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 21:50:00 GMT",
@@ -323,6 +323,12 @@
       "link": "https://www.wsj.com/business/media/regal-entertainment-inks-new-supply-pact-with-coke-in-another-blow-to-pepsi-623a29fd?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 19:34:00 GMT",
       "sentiment": 0.026515151515151512
+    },
+    {
+      "title": "Judge Allows Former Executive’s Lawsuit Against WPP to Proceed",
+      "link": "https://www.wsj.com/cmo-today/judge-allows-former-executives-lawsuit-against-wpp-to-proceed-6ec6f49c?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:32:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "How to Pay for College: Sell Ad Space on the Walls of Your Family’s Home",
@@ -337,9 +343,9 @@
       "sentiment": 0.0
     },
     {
-      "title": "How an Independent Book Publisher Uses Romantasy to Take On the Industry Heavyweights",
-      "link": "https://www.wsj.com/business/media/independent-book-publisher-romantasy-strategy-907db322?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 15:49:00 GMT",
+      "title": "Exxon Dials Up Diesel Production",
+      "link": "https://www.wsj.com/logistics-report/exxon-dials-up-diesel-production-bdf4b053?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 11:58:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 11:56:00 GMT",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "China and Other Countries Face Higher U.S. Tariffs Over Industrial Subsidies",
-      "link": "https://www.wsj.com/logistics-report/china-and-other-countries-face-higher-u-s-tariffs-over-industrial-subsidies-399e2747?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 25 Nov 2026 11:56:00 GMT",
-      "sentiment": 0.0625
     },
     {
       "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
@@ -403,6 +403,12 @@
       "sentiment": -0.17500000000000002
     },
     {
+      "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
+      "link": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "sentiment": -0.13333333333333333
+    },
+    {
       "title": "Mexican Drug Gangs Have Found a New Cash Cow in Microfinancing",
       "link": "https://www.wsj.com/world/americas/mexican-drug-gangs-have-found-a-new-cash-cow-in-microfinancing-31a3e07a?mod=pls_whats_news_us_business_f",
       "published": "Sun, 22 Nov 2026 03:00:00 GMT",
@@ -427,10 +433,16 @@
       "sentiment": 0.29000000000000004
     },
     {
-      "title": "Corporate-Card Startup Ramp Raising Funds at $70 Billion Valuation",
-      "link": "https://www.wsj.com/finance/corporate-card-startup-ramp-raising-funds-at-70-billion-valuation-631b071a?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 17 Nov 2026 20:00:00 GMT",
-      "sentiment": -0.1
+      "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
+      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.016666666666666677
+    },
+    {
+      "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
+      "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 00:48:00 GMT",
+      "sentiment": 0.019999999999999997
     },
     {
       "title": "Flock Safety Lays Off 28% of Its Staff",
@@ -449,18 +461,6 @@
       "link": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 15:13:00 GMT",
       "sentiment": 0.2916666666666667
-    },
-    {
-      "title": "The Morning Risk Report: Google’s AI School Push Faces Backlash",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-googles-ai-school-push-runs-into-growing-backlash-d669ba50?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 12:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
-      "link": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:02:00 GMT",
-      "sentiment": 0.13636363636363635
     },
     {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",

@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Electricity grid operator boss resigns as government backs change in leadership",
+      "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 13:00:42 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
       "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 07:12:58 GMT",
@@ -10,7 +16,7 @@
       "title": "Tech companies issue urgent call for advanced security over AI threat",
       "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:52:23 GMT",
-      "sentiment": 0.4
+      "sentiment": 0.13333333333333333
     },
     {
       "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
@@ -25,12 +31,6 @@
       "sentiment": -0.025
     },
     {
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 09:48:56 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "'It used to be against my morals': The young defence entrepreneurs",
       "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 00:08:05 GMT",
@@ -43,9 +43,15 @@
       "sentiment": -0.15000000000000002
     },
     {
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 09:48:56 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
       "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 09:50:12 GMT",
+      "published": "Thu, 03 Dec 2026 12:36:41 GMT",
       "sentiment": -0.33181818181818185
     },
     {
@@ -155,12 +161,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 01:55:03 GMT",
       "sentiment": 0.24444444444444446
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 10:17:10 GMT",
-      "sentiment": -0.25
     },
     {
       "title": "Could hackers take control of your car?",
