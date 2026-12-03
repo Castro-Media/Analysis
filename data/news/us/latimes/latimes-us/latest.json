@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Two found dead after reported shooting at Laguna Woods Community Center",
+      "link": "https://www.latimes.com/california/story/2026-12-02/two-found-dead-after-reported-shooting-at-laguna-woods-community-center",
+      "published": "Thu, 3 Dec 2026 02:14:34 GMT",
+      "sentiment": -0.125
+    },
+    {
+      "title": "Mt. Baldy closed through winter due to severe weather",
+      "link": "https://www.latimes.com/california/story/2026-12-02/mt-baldy-closed-through-winter-due-to-severe-weather",
+      "published": "Thu, 3 Dec 2026 01:30:42 GMT",
+      "sentiment": -0.17500000000000002
+    },
+    {
       "title": "Madison Beer clarifies why police were called to her neighborhood: 'My house did not get broken into'",
       "link": "https://www.latimes.com/entertainment-arts/music/story/2026-12-02/madison-beer-burglary-hollywood-hills-justin-herbert-lapd",
       "published": "Thu, 3 Dec 2026 00:01:05 GMT",
@@ -157,16 +169,16 @@
       "sentiment": -0.1
     },
     {
-      "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
-      "link": "https://www.latimes.com/environment/story/2026-12-01/california-tribes-say-sacred-sites-at-risk-in-federal-permitting-bill",
-      "published": "Tue, 1 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1
-    },
-    {
       "title": "California's biggest water agencies sue to challenge plan for central water hub",
       "link": "https://www.latimes.com/environment/story/2026-12-01/california-water-agencies-delta-plan",
       "published": "Tue, 1 Dec 2026 11:00:00 GMT",
       "sentiment": 0.11212121212121212
+    },
+    {
+      "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
+      "link": "https://www.latimes.com/environment/story/2026-12-01/california-tribes-say-sacred-sites-at-risk-in-federal-permitting-bill",
+      "published": "Tue, 1 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "Tensions mount between ICE and LAPD as immigration agents linger outside city jails",
@@ -337,10 +349,10 @@
       "sentiment": 0.12083333333333335
     },
     {
-      "title": "Ballot measure spending tops $1 billion in California November election",
-      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
+      "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
+      "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.1
+      "sentiment": -0.06606060606060607
     },
     {
       "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
@@ -349,16 +361,16 @@
       "sentiment": -0.02121212121212122
     },
     {
+      "title": "Ballot measure spending tops $1 billion in California November election",
+      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "California elected 48 House Democrats. How the new members want to make their mark",
       "link": "https://www.latimes.com/politics/story/2026-11-29/how-californias-new-house-members-seek-to-make-their-mark",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
       "sentiment": 0.012121212121212116
-    },
-    {
-      "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
-      "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.06606060606060607
     },
     {
       "title": "Mike Love, forever the face and voice of the Beach Boys, dies at 85",
@@ -469,18 +481,6 @@
       "sentiment": 0.05833333333333335
     },
     {
-      "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
-      "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.015000000000000003
-    },
-    {
-      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
-      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.15
-    },
-    {
       "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
       "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
@@ -491,6 +491,18 @@
       "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": 0.27999999999999997
+    },
+    {
+      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
+      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
+      "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.015000000000000003
     },
     {
       "title": "Officials ID woman whose body washed ashore in Newport Beach",
@@ -535,6 +547,30 @@
       "sentiment": -1.3877787807814457e-17
     },
     {
+      "title": "Californians pay taxes for the rest of the country. You're welcome",
+      "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.29583333333333334
+    },
+    {
+      "title": "Looking for a good deal on a Christmas tree? Try a national forest",
+      "link": "https://www.latimes.com/environment/story/2026-11-26/looking-for-good-deal-on-christmas-tree-try-national-forest",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.11597222222222223
+    },
+    {
+      "title": "A landlord says he's fixing Skid Row's worst buildings. Tenants say they were pushed out",
+      "link": "https://www.latimes.com/california/story/2026-11-26/landlord-says-hes-fixing-skid-row-buildings-tenants-say-they-were-pushed-out",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.45
+    },
+    {
+      "title": "A new study maps the state's native bees, revealing remarkable diversity around L.A. basin",
+      "link": "https://www.latimes.com/environment/story/2026-11-26/new-study-maps-californias-native-bees-for-first-time-ucsb",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.13658008658008658
+    },
+    {
       "title": "Caregiving out loud: How humor, candor and pop culture are breaking the silence on an isolating role",
       "link": "https://www.latimes.com/science/story/2026-11-26/why-family-caregiving-becoming-cultural-conversation",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
@@ -551,42 +587,6 @@
       "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
       "sentiment": 0.014814814814814817
-    },
-    {
-      "title": "Californians pay taxes for the rest of the country. You're welcome",
-      "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.29583333333333334
-    },
-    {
-      "title": "A new study maps the state's native bees, revealing remarkable diversity around L.A. basin",
-      "link": "https://www.latimes.com/environment/story/2026-11-26/new-study-maps-californias-native-bees-for-first-time-ucsb",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.13658008658008658
-    },
-    {
-      "title": "A landlord says he's fixing Skid Row's worst buildings. Tenants say they were pushed out",
-      "link": "https://www.latimes.com/california/story/2026-11-26/landlord-says-hes-fixing-skid-row-buildings-tenants-say-they-were-pushed-out",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.45
-    },
-    {
-      "title": "Looking for a good deal on a Christmas tree? Try a national forest",
-      "link": "https://www.latimes.com/environment/story/2026-11-26/looking-for-good-deal-on-christmas-tree-try-national-forest",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.11597222222222223
-    },
-    {
-      "title": "Mike Woo is back on the political ethics beat — this time for L.A. County",
-      "link": "https://www.latimes.com/california/story/2026-11-25/mike-woo-is-back-as-ethics-watchdog-for-la-county",
-      "published": "Thu, 26 Nov 2026 04:43:28 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Man steals Edison truck, smashes power pole, knocks out power in Tustin, police say",
-      "link": "https://www.latimes.com/california/story/2026-11-25/man-in-stolen-edison-truck-strikes-pole-after-rampage-police-say",
-      "published": "Thu, 26 Nov 2026 02:26:06 GMT",
-      "sentiment": 0.1
     }
   ]
 }
