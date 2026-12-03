@@ -1,15 +1,45 @@
 {
   "entries": [
     {
+      "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say",
+      "published": "Thu, 03 Dec 2026 14:52:42 +0000",
+      "sentiment": -0.016666666666666663
+    },
+    {
+      "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
+      "published": "Thu, 03 Dec 2026 14:21:32 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Crypto Prices Plunge on Fears of A.I. Attacking Encryption Systems",
+      "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+      "published": "Thu, 03 Dec 2026 14:16:14 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Hallmark Is Turning Its Christmas Show Empire Into a Stage Musical",
+      "link": "https://www.nytimes.com/2026/12/03/business/media/hallmark-is-turning-its-christmas-show-empire-into-a-stage-musical.html",
+      "published": "Thu, 03 Dec 2026 14:00:06 +0000",
+      "sentiment": 0.009090909090909087
+    },
+    {
+      "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+      "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws",
+      "published": "Thu, 03 Dec 2026 13:08:01 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Round 2 in Washington for Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html",
-      "published": "Thu, 03 Dec 2026 12:50:54 +0000",
+      "published": "Thu, 03 Dec 2026 13:22:21 +0000",
       "sentiment": -0.2
     },
     {
       "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
       "link": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-      "published": "Thu, 03 Dec 2026 12:23:38 +0000",
+      "published": "Thu, 03 Dec 2026 14:47:08 +0000",
       "sentiment": 0.0
     },
     {
@@ -39,7 +69,7 @@
     {
       "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
       "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "published": "Thu, 03 Dec 2026 10:00:40 +0000",
+      "published": "Thu, 03 Dec 2026 13:39:41 +0000",
       "sentiment": -0.04999999999999999
     },
     {
@@ -69,7 +99,7 @@
     {
       "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
       "link": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
-      "published": "Wed, 02 Dec 2026 19:55:40 +0000",
+      "published": "Thu, 03 Dec 2026 14:14:05 +0000",
       "sentiment": 0.375
     },
     {
@@ -269,36 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
       "published": "Wed, 02 Dec 2026 03:01:52 +0000",
       "sentiment": 0.2572727272727272
-    },
-    {
-      "title": "Binance Executive Tied to Drug Traffickers",
-      "link": "https://www.nytimes.com/video/business/100000011292549/binance-executive-tied-to-drug-traffickers.html",
-      "published": "Tue, 01 Dec 2026 11:27:28 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
-      "link": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
-      "published": "Tue, 01 Dec 2026 22:05:30 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "A White House Ally Could Soon Assume Watchdog Role",
-      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
-      "published": "Mon, 30 Nov 2026 23:25:30 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Claiming to Be GTA VI’s Jason Duval, Man Is Accused in D.C. Crime Spree",
-      "link": "https://www.nytimes.com/2026/11/30/us/virginia-crime-spree-arrest-gta-6.html",
-      "published": "Tue, 01 Dec 2026 00:54:41 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-      "link": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-      "published": "Mon, 30 Nov 2026 22:12:39 +0000",
-      "sentiment": 0.2
     }
   ]
 }
