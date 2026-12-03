@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
       "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 00:59:00 GMT",
+      "published": "Thu, 03 Dec 2026 02:47:00 GMT",
       "sentiment": 0.05000000000000002
+    },
+    {
+      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+      "link": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 02:24:00 GMT",
+      "sentiment": -0.30833333333333335
+    },
+    {
+      "title": "Who Is—and Who Isn’t—Getting the Biggest Piece of the Booming Economy",
+      "link": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.016666666666666677
     },
     {
       "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/tech/flock-safety-lays-off-28-of-its-staff-ac28611e?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 22:11:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "‘Melania’ Director Taps Trump Ties for New Series",
-      "link": "https://www.wsj.com/business/media/melania-director-taps-trump-ties-for-new-series-74ff3ad1?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 21:50:00 GMT",
-      "sentiment": 0.0037878787878787845
-    },
-    {
-      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
-      "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 19:52:00 GMT",
-      "sentiment": 0.35
     },
     {
       "title": "Safran in Talks to Buy Night-Vision System Maker Theon at $4 Billion Valuation",
@@ -313,6 +313,12 @@
       "sentiment": -0.0625
     },
     {
+      "title": "‘Melania’ Director Taps Trump Ties for New Series",
+      "link": "https://www.wsj.com/business/media/melania-director-taps-trump-ties-for-new-series-74ff3ad1?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 21:50:00 GMT",
+      "sentiment": 0.0037878787878787845
+    },
+    {
       "title": "Regal Entertainment Inks New Supply Pact With Coke in Another Blow to Pepsi",
       "link": "https://www.wsj.com/business/media/regal-entertainment-inks-new-supply-pact-with-coke-in-another-blow-to-pepsi-623a29fd?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 19:34:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/business/media/independent-book-publisher-romantasy-strategy-907db322?mod=pls_whats_news_us_business_f",
       "published": "Mon, 30 Nov 2026 15:49:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "It’s Beginning to Look a Lot Like Branded Holiday Rom-Coms",
-      "link": "https://www.wsj.com/cmo-today/its-beginning-to-look-a-lot-like-branded-holiday-rom-coms-51b19a87?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 30 Nov 2026 13:36:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
@@ -433,6 +433,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
+      "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 19:52:00 GMT",
+      "sentiment": 0.35
+    },
+    {
       "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
       "link": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 15:13:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/articles/one-of-warren-buffetts-lasting-lessons-ee8af8ba?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 11:01:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Target Studied What Shoppers Want From Its Stores. The Answer: More Legos.",
-      "link": "https://www.wsj.com/business/retail/target-studied-what-shoppers-want-from-its-stores-the-answer-more-legos-5dcf3c59?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.35000000000000003
     },
     {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
