@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "What CEOs Can Learn From Aaron Rodgers’s Messy Steelers Exit",
+      "link": "https://www.wsj.com/business/what-ceos-can-learn-from-aaron-rodgerss-messy-steelers-exit-96d9e390?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 16:21:00 GMT",
+      "sentiment": 0.09999999999999999
+    },
+    {
+      "title": "How Companies Can Manage Encryption Instability",
+      "link": "https://www.wsj.com/cio-journal/how-companies-can-manage-encryption-instability-16b9cd05?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 15:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Everyone Wants Big Tech to Pay Its Electric Bill",
       "link": "https://www.wsj.com/business/energy-oil/everyone-wants-big-tech-to-pay-its-electric-bill-a2c11797?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:25:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/autos/electric-vehicle-battery-reuse-recycle-72d50801?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 12:00:00 GMT",
       "sentiment": 0.2
-    },
-    {
-      "title": "CEOs Are Getting Older. Does it Matter?",
-      "link": "https://www.wsj.com/business/ceos-are-getting-older-does-it-matter-65338121?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 11:08:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
-      "link": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 04:15:00 GMT",
-      "sentiment": 0.18333333333333335
     },
     {
       "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
@@ -67,6 +67,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Hormel Struggles to Capitalize on Protein Craze",
+      "link": "https://www.wsj.com/business/earnings/hormel-revenue-declines-on-lower-commodity-meat-sales-ad8e67ec?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 15:40:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
+      "link": "https://www.wsj.com/business/retail/dollar-general-sales-rise-as-company-lays-out-2027-growth-plan-7e0a62fc?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 15:07:00 GMT",
+      "sentiment": 0.18333333333333335
+    },
+    {
       "title": "Hershey’s $2.8 Billion Bet on Built Expands Its Functional Snacking Push",
       "link": "https://www.wsj.com/cmo-today/hersheys-2-8-billion-bet-on-built-expands-its-functional-snacking-push-0b2f80f6?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:25:00 GMT",
@@ -85,18 +97,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Kroger Trims Sales Expectations on Sluggish Third-Quarter Growth",
-      "link": "https://www.wsj.com/business/retail/kroger-trims-sales-expectations-on-sluggish-third-quarter-growth-44edc2d9?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 12:28:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Dollar General Sales Rise as Company Lays Out 2027 Growth Plan",
-      "link": "https://www.wsj.com/business/retail/dollar-general-sales-rise-as-company-lays-out-2027-growth-plan-7e0a62fc?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 12:21:00 GMT",
-      "sentiment": 0.02500000000000001
-    },
-    {
       "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
       "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 13:47:00 GMT",
@@ -109,10 +109,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Hormel Revenue Declines on Lower Commodity Meat Sales",
-      "link": "https://www.wsj.com/business/earnings/hormel-revenue-declines-on-lower-commodity-meat-sales-ad8e67ec?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 11:54:00 GMT",
-      "sentiment": 0.0
+      "title": "Kroger Trims Sales Expectations on Sluggish Third-Quarter Growth",
+      "link": "https://www.wsj.com/business/retail/kroger-trims-sales-expectations-on-sluggish-third-quarter-growth-44edc2d9?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 12:28:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "American Eagle Shares Fall After Third-Quarter Results Miss Expectations",
@@ -157,6 +157,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "Opinion | Use AI to Fix Vulnerabilities",
+      "link": "https://www.wsj.com/opinion/use-ai-to-fix-vulnerabilities-f7c0ae66?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 16:10:00 GMT",
+      "sentiment": -0.375
+    },
+    {
       "title": "Opinion | The Talkies’ Lesson for AI",
       "link": "https://www.wsj.com/opinion/the-talkies-lesson-for-ai-e46a33de?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 17:16:00 GMT",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/opinion/how-to-reform-americas-air-traffic-control-b8a3ed74?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 16:38:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Jensen Huang Demonstrates the Value of High Standards",
-      "link": "https://www.wsj.com/opinion/jensen-huang-demonstrates-the-value-of-high-standards-9dd1ec70?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 16:36:00 GMT",
-      "sentiment": 0.22
     },
     {
       "title": "A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
@@ -259,6 +259,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "CEOs Are Getting Older. Does it Matter?",
+      "link": "https://www.wsj.com/business/ceos-are-getting-older-does-it-matter-65338121?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 11:08:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "The CFO Who Restored AT&T’s Credibility on Wall Street",
       "link": "https://www.wsj.com/cfo-journal/the-cfo-who-restored-at-ts-credibility-on-wall-street-ba6cff17?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 10:30:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 12:05:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO",
-      "link": "https://www.wsj.com/business/c-suite/halliburton-names-shannon-slocum-to-succeed-jeff-miller-as-president-ceo-8f30878e?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:57:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -379,6 +379,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO",
+      "link": "https://www.wsj.com/business/c-suite/halliburton-names-shannon-slocum-to-succeed-jeff-miller-as-president-ceo-8f30878e?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 11:57:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Allstate Joins Growing List of Companies Hit by Tech Outages",
       "link": "https://www.wsj.com/finance/allstate-joins-growing-list-of-companies-hit-by-tech-outages-77dbb488?mod=pls_whats_news_us_business_f",
       "published": "Fri, 27 Nov 2026 12:48:00 GMT",
@@ -395,12 +401,6 @@
       "link": "https://www.wsj.com/business/eu-fines-fragrance-giants-firmenich-givaudan-iff-517-million-over-pricing-f61209c0?mod=pls_whats_news_us_business_f",
       "published": "Wed, 25 Nov 2026 17:07:00 GMT",
       "sentiment": 0.05
-    },
-    {
-      "title": "China’s Huawei Convicted of Fraud in U.S. Criminal Trial",
-      "link": "https://www.wsj.com/business/telecom/chinas-huawei-convicted-of-fraud-in-u-s-criminal-trial-20e17ac3?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 24 Nov 2026 22:41:00 GMT",
-      "sentiment": -0.17500000000000002
     },
     {
       "title": "Cyber Startup Method Raises $140 Million  to Secure Critical Services",
@@ -433,6 +433,12 @@
       "sentiment": 0.2
     },
     {
+      "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
+      "link": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 04:15:00 GMT",
+      "sentiment": 0.18333333333333335
+    },
+    {
       "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
       "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 02:47:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": 0.5
     },
     {
-      "title": "How Warren Buffett and Charlie Munger Built the Greatest Business Partnership Ever",
-      "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 19:52:00 GMT",
-      "sentiment": 0.35
-    },
-    {
       "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
       "link": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 00:04:00 GMT",
@@ -475,22 +475,22 @@
       "sentiment": 0.019999999999999997
     },
     {
-      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
-      "sentiment": 0.25
-    },
-    {
       "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
       "link": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 00:00:00 GMT",
       "sentiment": -0.13333333333333333
     },
     {
-      "title": "See How Exxon Is Revamping Its Biggest Refinery to Make More Diesel",
-      "link": "https://www.wsj.com/business/energy-oil/see-how-exxon-is-revamping-its-biggest-refinery-to-make-more-diesel-e273a214?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 18:29:00 GMT",
-      "sentiment": 0.06666666666666667
+      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
+      "link": "https://www.wsj.com/business/airlines/trump-administration-turns-up-heat-on-contractor-behind-nationwide-ground-stop-d49a06c2?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 02:24:00 GMT",
+      "sentiment": -0.038888888888888896
     },
     {
       "title": "Best Small-Business Loans in December 2026",

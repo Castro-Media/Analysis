@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "More rain is coming to Southern California. Here's how long it could last",
+      "link": "https://www.latimes.com/california/story/2026-12-03/more-rain-is-coming-to-southern-california-heres-how-long-it-should-last",
+      "published": "Thu, 3 Dec 2026 14:57:25 GMT",
+      "sentiment": 0.04375
+    },
+    {
+      "title": "Dodger Stadium gondola project stays alive, but barely, after parks commission vote",
+      "link": "https://www.latimes.com/sports/dodgers/story/2026-12-03/dodger-stadium-gondola-project-barely-stays-alive-after-close-vote",
+      "published": "Thu, 3 Dec 2026 14:48:35 GMT",
+      "sentiment": 0.06333333333333334
+    },
+    {
       "title": "Commentary: How Orange County claimed John Wayne as one of its own — and dumped the Duke 47 years later",
       "link": "https://www.latimes.com/california/story/2026-12-03/how-orange-county-claimed-john-wayne-as-one-of-its-own-dumped-duke-47-years-later",
       "published": "Thu, 3 Dec 2026 13:00:00 GMT",
@@ -11,6 +23,12 @@
       "link": "https://www.latimes.com/opinion/story/2026-12-03/xavier-becerra-rural-early-childhood-education",
       "published": "Thu, 3 Dec 2026 11:09:00 GMT",
       "sentiment": 0.05
+    },
+    {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
     },
     {
       "title": "Southern California's great sea turtle baby boom has ended — for now",
@@ -25,16 +43,10 @@
       "sentiment": 0.056628787878787876
     },
     {
-      "title": "Over 2 billion gallons of water was saved during L.A.'s torrential downpour, officials say",
+      "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
       "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": -0.19523809523809524
-    },
-    {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
     },
     {
       "title": "LAFD rebukes L.A. River rafter after rescue effort amid storm, says investigation underway",
@@ -337,10 +349,10 @@
       "sentiment": 0.18500000000000003
     },
     {
-      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
-      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
+      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.3528409090909091
+      "sentiment": 0.10568181818181818
     },
     {
       "title": "Risk of 'life-threatening flash flooding' as powerful storm targets Southern California",
@@ -355,10 +367,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
-      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
+      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
+      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.10568181818181818
+      "sentiment": 0.3528409090909091
     },
     {
       "title": "'As if he was a dog': Video shows federal agent dragging man out of California grocery store",
@@ -463,6 +475,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
+      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.15
+    },
+    {
       "title": "Early endorsements leave labor in unusual position at start of Becerra era",
       "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -485,12 +503,6 @@
       "link": "https://www.latimes.com/science/story/2026-11-28/whats-next-for-southern-californias-native-born-sea-turtles",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": 0.10714285714285714
-    },
-    {
-      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
-      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.15
     },
     {
       "title": "California's ocean temperatures are shattering records and fueling dangerous flooding",
@@ -523,10 +535,10 @@
       "sentiment": 0.05833333333333335
     },
     {
-      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
-      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+      "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
+      "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.15
+      "sentiment": 0.27999999999999997
     },
     {
       "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
@@ -535,16 +547,16 @@
       "sentiment": 0.015000000000000003
     },
     {
+      "title": "LAUSD blocks Google AI, despite tech giant's move to pressure schools to go all in",
+      "link": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.15
+    },
+    {
       "title": "2 teens fell down a SoCal mountain; 14-year-old did not survive",
       "link": "https://www.latimes.com/california/story/2026-11-27/2-teens-fell-down-socal-mountain-wrightwood-14-year-old-did-not-survive",
       "published": "Fri, 27 Nov 2026 11:00:00 GMT",
       "sentiment": -0.10444444444444445
-    },
-    {
-      "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
-      "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.27999999999999997
     },
     {
       "title": "Officials ID woman whose body washed ashore in Newport Beach",
@@ -563,18 +575,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-26/coastal-flood-warnings-extended-in-california-amid-high-tides",
       "published": "Thu, 26 Nov 2026 23:01:05 GMT",
       "sentiment": -0.25
-    },
-    {
-      "title": "Appeals court temporarily pauses order disqualifying L.A.'s top federal prosecutor",
-      "link": "https://www.latimes.com/california/story/2026-11-26/appeals-court-temporarily-pauses-order-disqualifying-l-a-s-top-federal-prosecutor",
-      "published": "Thu, 26 Nov 2026 20:45:42 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "The truth behind Thanksgiving 405 Freeway gridlock",
-      "link": "https://www.latimes.com/california/story/2026-11-26/truth-behind-thanksgiving-405-freeway-gridlock",
-      "published": "Thu, 26 Nov 2026 18:44:27 GMT",
-      "sentiment": -0.5133333333333333
     }
   ]
 }
