@@ -1,13 +1,37 @@
 {
   "entries": [
     {
+      "title": "Glendale man beaten, pistol-whipped for his cryptocurrency by U.K. robbery crew, feds say",
+      "link": "https://www.latimes.com/california/story/2026-12-03/four-british-men-charged-with-beating-glendale-man-in-crypto-robbery",
+      "published": "Thu, 3 Dec 2026 21:57:42 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "LAPD sergeant arrested, accused of doing jiu-jitsu while claiming disability benefits",
+      "link": "https://www.latimes.com/california/story/2026-12-03/lapd-sergeant-disability-benefits-arrest",
+      "published": "Thu, 3 Dec 2026 21:53:44 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Newsom nominates Darrell Steinberg to California Supreme Court",
+      "link": "https://www.latimes.com/california/story/2026-12-03/newsom-nominates-darrell-steinberg-to-california-supreme-court",
+      "published": "Thu, 3 Dec 2026 21:18:31 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Airport commission OKs deal with contractor to get troubled people mover back on track",
+      "link": "https://www.latimes.com/california/story/2026-12-03/la-me-skylink",
+      "published": "Thu, 3 Dec 2026 21:16:47 GMT",
+      "sentiment": -0.19999999999999998
+    },
+    {
       "title": "California's death penalty is unconstitutional, Bonta tells state court",
       "link": "https://www.latimes.com/california/story/2026-12-03/bonta-california-death-penalty-unconstitutional",
       "published": "Thu, 3 Dec 2026 20:39:54 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "4.0 magnitude earthquake strikes Manhattan Beach",
+      "title": "Magnitude 4 earthquake strikes Manhattan Beach. There could be aftershocks.",
       "link": "https://www.latimes.com/california/story/2026-12-03/3-7-magnitude-earthquake-strikes-manhattan-beach",
       "published": "Thu, 3 Dec 2026 20:12:14 GMT",
       "sentiment": 0.0
@@ -25,7 +49,7 @@
       "sentiment": 0.5
     },
     {
-      "title": "L.A. County prosecutors make arrests in Huntington Park 'Operation Dirty Pond' corruption probe",
+      "title": "Huntington Park officials arrested in 'Operation Dirty Pond' corruption probe",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-county-prosecutors-make-arrests-in-huntington-park-operation-dirty-pond-corruption-probe",
       "published": "Thu, 3 Dec 2026 17:11:12 GMT",
       "sentiment": -0.44999999999999996
@@ -67,12 +91,6 @@
       "sentiment": -0.05833333333333334
     },
     {
-      "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.19523809523809524
-    },
-    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -83,6 +101,12 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
+    },
+    {
+      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.19523809523809524
     },
     {
       "title": "LAFD rebukes L.A. River rafter after rescue effort amid storm, says investigation underway",
@@ -385,10 +409,10 @@
       "sentiment": 0.18500000000000003
     },
     {
-      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
-      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
+      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
+      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.10568181818181818
+      "sentiment": 0.3528409090909091
     },
     {
       "title": "Risk of 'life-threatening flash flooding' as powerful storm targets Southern California",
@@ -403,10 +427,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
-      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
+      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.3528409090909091
+      "sentiment": 0.10568181818181818
     },
     {
       "title": "'As if he was a dog': Video shows federal agent dragging man out of California grocery store",
@@ -511,12 +535,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
-      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
       "title": "Early endorsements leave labor in unusual position at start of Becerra era",
       "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
@@ -533,6 +551,12 @@
       "link": "https://www.latimes.com/politics/story/2026-11-28/supreme-court-at-crossroads-over-gun-rights-assault-weapons",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": -0.09351851851851851
+    },
+    {
+      "title": "Caltech's 90-year hold on NASA's Jet Propulsion Laboratory faces challenge",
+      "link": "https://www.latimes.com/science/story/2026-11-28/race-for-control-of-nasas-jpl-is-on",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "After a historic hatch, what's next for Southern California's sea turtles?",
@@ -557,30 +581,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-27/ugarte-declares-victory-in-9th-council-district-race-beating-mazariegos-by-66-votes",
       "published": "Fri, 27 Nov 2026 21:06:43 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Multiple South L.A. vehicle fires break out Friday morning. Arson investigation underway",
-      "link": "https://www.latimes.com/california/story/2026-11-27/car-fires-breakout-across-south-la-san-pedro",
-      "published": "Fri, 27 Nov 2026 18:31:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Lopez: 'The trash is not OK': An L.A. immigrant's two-year quest for a cleaner city",
-      "link": "https://www.latimes.com/california/story/2026-11-27/the-trash-is-not-ok-immigrants-two-year-quest-for-cleaner-la",
-      "published": "Fri, 27 Nov 2026 13:00:00 GMT",
-      "sentiment": 0.05833333333333335
-    },
-    {
-      "title": "Improv for lawyers: L.A. acting class offers tips on influencing jurors, courtroom banter",
-      "link": "https://www.latimes.com/california/story/2026-11-27/la-acting-class-lawyer-improv",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.27999999999999997
-    },
-    {
-      "title": "Celebrity eagle Jackie's death from bird flu highlights massive, ongoing outbreak",
-      "link": "https://www.latimes.com/environment/story/2026-11-27/celebrity-eagle-jackies-death-from-bird-flu-highlights-massive-ongoing-epidemic",
-      "published": "Fri, 27 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.015000000000000003
     }
   ]
 }
