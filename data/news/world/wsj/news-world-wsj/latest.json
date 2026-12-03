@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Syrian Navy Head Dies in Incident at Saudi Military Base",
+      "title": "Moscow Threatens the West Over a Call the U.K. and France Say Didn’t Happen",
+      "link": "https://www.wsj.com/world/russia/moscow-threatens-the-west-over-a-call-the-u-k-and-france-say-didnt-happen-2fdfb24c?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 18:41:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
+      "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+      "link": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 17:38:00 GMT",
+      "sentiment": -0.3333333333333333
+    },
+    {
+      "title": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base",
       "link": "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 15:07:00 GMT",
-      "sentiment": -0.3666666666666667
+      "published": "Thu, 03 Dec 2026 17:27:00 GMT",
+      "sentiment": -0.225
     },
     {
       "title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/world/europe/european-leaders-see-new-dangers-in-u-s-owned-social-media-companies-09b9c6b5?mod=rss_worldnews",
       "published": "Thu, 03 Dec 2026 03:00:00 GMT",
       "sentiment": 0.009090909090909087
-    },
-    {
-      "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins",
-      "link": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.04074074074074074
-    },
-    {
-      "title": "How Russia Is Trying to Split Kyiv by Targeting Its Bridges",
-      "link": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews",
-      "published": "Wed, 02 Dec 2026 18:42:00 GMT",
-      "sentiment": -0.2777777777777778
     },
     {
       "title": "Russian Experts Are Helping Iran With ICBM Technologies",
@@ -97,6 +97,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
+      "link": "https://www.wsj.com/world/americas/canadas-carney-reveals-climate-plan-focused-on-clean-energy-incentives-4853cfe3?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 17:13:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins",
+      "link": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.04074074074074074
+    },
+    {
       "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
       "link": "https://www.wsj.com/world/americas/venezuelans-sour-on-trumps-post-maduro-strategy-208de8a5?mod=rss_worldnews",
       "published": "Sun, 29 Nov 2026 19:34:00 GMT",
@@ -113,18 +125,6 @@
       "link": "https://www.wsj.com/world/americas/colombia-president-espriella-military-drug-traffickers-17a62644?mod=rss_worldnews",
       "published": "Sat, 28 Nov 2026 03:00:00 GMT",
       "sentiment": -0.03787878787878789
-    },
-    {
-      "title": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
-      "link": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
-      "published": "Fri, 27 Nov 2026 19:51:00 GMT",
-      "sentiment": 0.27
-    },
-    {
-      "title": "Canada Posts Current-Account Surplus of C$4.48 Billion",
-      "link": "https://www.wsj.com/world/americas/canada-posts-current-account-surplus-of-c-4-48-billion-6d4451a7?mod=rss_worldnews",
-      "published": "Fri, 27 Nov 2026 14:48:00 GMT",
-      "sentiment": 0.049999999999999996
     },
     {
       "title": "BOE’s Breeden Says Another Rate Rise Isn’t Guaranteed",
@@ -157,6 +157,12 @@
       "sentiment": 0.1
     },
     {
+      "title": "Opinion | A Strategy for Rebuilding Gaza",
+      "link": "https://www.wsj.com/opinion/a-strategy-for-rebuilding-gaza-bdc5fd77?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 17:29:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Opinion | Marco Rubio’s Indispensable Role in Foreign Policy",
       "link": "https://www.wsj.com/opinion/marco-rubios-indispensable-role-in-foreign-policy-8b5794b4?mod=rss_worldnews",
       "published": "Thu, 03 Dec 2026 16:12:00 GMT",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/opinion/is-hanukkah-a-holiday-for-all-jewsor-some-c09fe49e?mod=rss_worldnews",
       "published": "Wed, 02 Dec 2026 18:01:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | The End of Ford in Germany",
-      "link": "https://www.wsj.com/opinion/germany-ford-cologne-closes-electric-vehicles-21681ae0?mod=rss_worldnews",
-      "published": "Tue, 01 Dec 2026 22:24:00 GMT",
-      "sentiment": 0.05874999999999999
     },
     {
       "title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
@@ -373,6 +373,12 @@
       "sentiment": -0.2518518518518518
     },
     {
+      "title": "How Russia Is Trying to Split Kyiv by Targeting Its Bridges",
+      "link": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews",
+      "published": "Wed, 02 Dec 2026 18:42:00 GMT",
+      "sentiment": -0.2777777777777778
+    },
+    {
       "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
       "link": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=rss_worldnews",
       "published": "Wed, 02 Dec 2026 11:02:00 GMT",
@@ -383,12 +389,6 @@
       "link": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews",
       "published": "Tue, 01 Dec 2026 17:58:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Russian Strikes in Ukraine Kill Five, Damage Major Bridge",
-      "link": "https://www.wsj.com/world/russian-strikes-in-ukraine-kill-five-damage-major-bridge-0add74f4?mod=rss_worldnews",
-      "published": "Tue, 01 Dec 2026 16:02:00 GMT",
-      "sentiment": -0.009375000000000001
     },
     {
       "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
