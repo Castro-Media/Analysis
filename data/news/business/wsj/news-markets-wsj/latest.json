@@ -7,6 +7,18 @@
       "sentiment": -0.375
     },
     {
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 19:24:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
+      "link": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 18:58:00 GMT",
+      "sentiment": 0.0875
+    },
+    {
       "title": "How One Walmart Executive Changed Card Fees Everywhere",
       "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 17:01:00 GMT",
@@ -29,18 +41,6 @@
       "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 02:04:00 GMT",
       "sentiment": 0.15328282828282827
-    },
-    {
-      "title": "AI Is Threatening to Swallow the Crypto Trade",
-      "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:55:00 GMT",
-      "sentiment": 0.3181818181818182
-    },
-    {
-      "title": "Jensen Huang Faces Tough Questions",
-      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
-      "sentiment": -0.3888888888888889
     },
     {
       "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
@@ -103,6 +103,12 @@
       "sentiment": 0.25
     },
     {
+      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 19:45:00 GMT",
+      "sentiment": -0.041666666666666664
+    },
+    {
       "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
       "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 18:52:00 GMT",
@@ -127,15 +133,9 @@
       "sentiment": 0.05454545454545454
     },
     {
-      "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 14:14:00 GMT",
-      "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
+      "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 17:30:00 GMT",
+      "published": "Fri, 04 Dec 2026 19:41:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -157,10 +157,10 @@
       "sentiment": -0.08125
     },
     {
-      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 19:34:00 GMT",
-      "sentiment": 0.0
+      "title": "Jensen Huang Faces Tough Questions",
+      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
+      "sentiment": -0.3888888888888889
     },
     {
       "title": "Opinion | Warren Buffett Made an Investor of Me",
@@ -199,10 +199,10 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields",
+      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 17:42:00 GMT",
-      "sentiment": 0.02651515151515151
+      "published": "Fri, 04 Dec 2026 19:12:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "Crude Futures Extend Losses As Oil Flows Continue",
@@ -247,16 +247,16 @@
       "sentiment": 0.6
     },
     {
-      "title": "Bitcoin Drops on NSA Encryption Warning",
-      "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 18:55:00 GMT",
-      "sentiment": -0.4
+      "title": "AI Is Threatening to Swallow the Crypto Trade",
+      "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 21:55:00 GMT",
+      "sentiment": 0.3181818181818182
     },
     {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
-      "sentiment": 0.25
+      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 19:34:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
@@ -301,6 +301,12 @@
       "sentiment": 0.1
     },
     {
+      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "A Budget Crisis Looms. Babies to the Rescue?",
       "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 11:38:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 11:13:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
-      "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 00:48:00 GMT",
-      "sentiment": 0.019999999999999997
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
