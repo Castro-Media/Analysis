@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "World Economic Forum Selects Christine Lagarde as Next Chair",
+      "link": "https://www.wsj.com/world/europe/world-economic-forum-selects-christine-lagarde-as-next-chair-18b78f6c?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 18:45:00 GMT",
+      "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "The Tiny Ultra-Orthodox Party Set to Play Kingmaker in Israel",
+      "link": "https://www.wsj.com/world/middle-east/the-tiny-ultra-orthodox-party-set-to-play-kingmaker-in-israel-ea25100e?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 18:43:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Low-Flying Aircraft Enters Cuban Airspace, Drops Leaflets Calling for Freedom",
+      "link": "https://www.wsj.com/world/americas/low-flying-aircraft-enters-cuban-airspace-drops-leaflets-calling-for-freedom-9b63676f?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 18:12:00 GMT",
+      "sentiment": -0.25
+    },
+    {
       "title": "Explosion at Russian Nuclear-Research Facility Kills Five",
       "link": "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746?mod=rss_worldnews",
       "published": "Fri, 04 Dec 2026 17:43:00 GMT",
@@ -23,18 +41,6 @@
       "link": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
       "published": "Fri, 04 Dec 2026 02:00:00 GMT",
       "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
-      "link": "https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
-      "link": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 20:58:00 GMT",
-      "sentiment": -0.3333333333333333
     },
     {
       "title": "Head of Syrian Navy, 3 Others Die in Incident at Saudi Military Base",
@@ -61,16 +67,22 @@
       "sentiment": 0.0
     },
     {
-      "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
-      "link": "https://www.wsj.com/world/europe/authorities-probe-suspicious-package-at-u-k-air-base-after-positive-test-267542e1?mod=rss_worldnews",
-      "published": "Tue, 01 Dec 2026 22:23:00 GMT",
-      "sentiment": -0.1431818181818182
+      "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
+      "link": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 18:43:00 GMT",
+      "sentiment": 0.1125
     },
     {
       "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
       "link": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_worldnews",
       "published": "Fri, 04 Dec 2026 06:30:00 GMT",
       "sentiment": 0.03125
+    },
+    {
+      "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China",
+      "link": "https://www.wsj.com/world/asia/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-6723ad06?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling",
@@ -83,18 +95,6 @@
       "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews",
       "published": "Thu, 03 Dec 2026 06:15:00 GMT",
       "sentiment": -0.02083333333333333
-    },
-    {
-      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
-      "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 02:47:00 GMT",
-      "sentiment": 0.05000000000000002
-    },
-    {
-      "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
-      "link": "https://www.wsj.com/world/india/india-votes-to-expand-parliament-reserving-a-third-of-seats-for-women-c4ab50d2?mod=rss_worldnews",
-      "published": "Tue, 01 Dec 2026 15:07:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Canada’s Carney Reveals Climate Plan Focused on Clean-Energy Incentives",
@@ -343,6 +343,12 @@
       "sentiment": -0.02727272727272728
     },
     {
+      "title": "India Votes to Expand Parliament, Reserving a Third of Seats for Women",
+      "link": "https://www.wsj.com/world/india/india-votes-to-expand-parliament-reserving-a-third-of-seats-for-women-c4ab50d2?mod=rss_worldnews",
+      "published": "Tue, 01 Dec 2026 15:07:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
       "link": "https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews",
       "published": "Sun, 29 Nov 2026 03:00:00 GMT",
@@ -367,10 +373,10 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "India Locks Down Heart of Capital to Thwart Voter Rights Protest",
-      "link": "https://www.wsj.com/world/india/india-locks-down-heart-of-capital-to-thwart-voter-rights-protest-c7aad7a4?mod=rss_worldnews",
-      "published": "Sun, 11 Oct 2026 11:40:00 GMT",
-      "sentiment": -0.2518518518518518
+      "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
+      "link": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
+      "published": "Thu, 03 Dec 2026 20:58:00 GMT",
+      "sentiment": -0.3333333333333333
     },
     {
       "title": "Trump Administration Calls for Probe of Contractor Behind Air-Traffic Outage",
@@ -415,10 +421,10 @@
       "sentiment": 0.02500000000000001
     },
     {
-      "title": "Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine",
-      "link": "https://www.wsj.com/world/rubio-told-nato-officials-russia-isnt-serious-about-peace-in-ukraine-8d4afd14?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 20:58:00 GMT",
-      "sentiment": -0.3333333333333333
+      "title": "The 48 Hours When Iran’s Future Hung in the Balance",
+      "link": "https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=rss_worldnews",
+      "published": "Fri, 04 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.2333333333333333
     },
     {
       "title": "How to Refinance a Car Loan in 6 Steps",
