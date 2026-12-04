@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 02:33:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 02:04:00 GMT",
+      "sentiment": 0.15328282828282827
+    },
+    {
       "title": "The Gas Station Trap Near the Airport Is Drawing Crackdowns",
       "link": "https://www.wsj.com/business/energy-oil/the-gas-station-trap-near-the-airport-is-drawing-crackdowns-b5b084b7?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 01:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 19:50:00 GMT",
       "sentiment": 0.05555555555555556
-    },
-    {
-      "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
-      "link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 18:39:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
-      "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 18:22:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
@@ -127,6 +127,18 @@
       "sentiment": 0.25
     },
     {
+      "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
+      "link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 18:39:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
+      "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 18:22:00 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "The Unexpected Afterlife of EV Batteries",
       "link": "https://www.wsj.com/business/autos/electric-vehicle-battery-reuse-recycle-72d50801?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 12:00:00 GMT",
@@ -142,18 +154,6 @@
       "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
       "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 14:31:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
-      "link": "https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 11:51:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Volvo Car Sales Drop as Weakness in China, U.S. Persists",
-      "link": "https://www.wsj.com/business/autos/volvo-car-sales-drop-as-weakness-in-china-u-s-persists-e9b6499c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 08:45:00 GMT",
       "sentiment": 0.25
     },
     {
@@ -361,16 +361,16 @@
       "sentiment": 0.025
     },
     {
+      "title": "Plan to Curb Emissions From Shipping Is Delayed, Again",
+      "link": "https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 11:51:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Copper Trade Flow Flips to China From U.S.",
       "link": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a?mod=pls_whats_news_us_business_f",
       "published": "Tue, 01 Dec 2026 12:10:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
-      "link": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
