@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 22:52:00 GMT",
+      "sentiment": -0.075
+    },
+    {
+      "title": "Can Logging Save the Sierra Nevada? A New Sawmill Aims to Reduce Wildfires",
+      "link": "https://www.wsj.com/us-news/climate-environment/can-logging-save-the-sierra-nevada-a-new-sawmill-aims-to-reduce-wildfires-4e569c94?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 21:56:00 GMT",
+      "sentiment": 0.17424242424242423
+    },
+    {
       "title": "Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.",
       "link": "https://www.wsj.com/business/retail/retailers-want-to-sell-more-hanukkah-gifts-they-need-to-stop-making-mistakes-c5cc5293?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 20:45:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 17:01:00 GMT",
       "sentiment": 0.5333333333333333
-    },
-    {
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 16:59:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "The Hidden Costs of America’s Transactional Capitalism",
-      "link": "https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 16:13:00 GMT",
-      "sentiment": -0.16666666666666666
     },
     {
       "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
@@ -67,12 +67,6 @@
       "sentiment": 0.125
     },
     {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-ed4e9c01?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 17:25:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Eurozone Retail Sales Rise Despite Cost-of-Living Concerns",
       "link": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 11:25:00 GMT",
@@ -95,6 +89,12 @@
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-278da403?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 17:30:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
+      "link": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 17:14:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Swiss Re Shares Fall After Profit Outlook Disappoints",
@@ -193,16 +193,16 @@
       "sentiment": 0.05874999999999999
     },
     {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 21:57:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 20:35:00 GMT",
       "sentiment": -0.057499999999999996
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 17:27:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "The Gas Station Trap Near the Airport Is Drawing Crackdowns",
@@ -433,6 +433,18 @@
       "sentiment": 0.05060606060606061
     },
     {
+      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 16:59:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "The Hidden Costs of America’s Transactional Capitalism",
+      "link": "https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 16:13:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
       "title": "The Morning Risk Report: ‘I Needed to Be More Careful,’ Huang Tells Senators",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-i-needed-to-be-more-careful-huang-tells-senators-83018867?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 12:48:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": 0.15328282828282827
     },
     {
-      "title": "The Six Key Takeaways From Jensen Huang’s Capitol Hill Grilling",
-      "link": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 19:50:00 GMT",
-      "sentiment": 0.05555555555555556
-    },
-    {
-      "title": "Hershey Strikes $2.8 Billion Deal for Protein-Bar Maker Built",
-      "link": "https://www.wsj.com/business/retail/hershey-strikes-2-8-billion-deal-for-protein-bar-maker-built-154f5705?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 17:14:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
       "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 16:59:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": 0.010000000000000009
     },
     {
-      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
-      "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 18:22:00 GMT",
-      "sentiment": 0.3
-    },
-    {
       "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
       "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 02:04:00 GMT",
       "sentiment": 0.15328282828282827
+    },
+    {
+      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
+      "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 18:22:00 GMT",
+      "sentiment": 0.3
     },
     {
       "title": "How One Walmart Executive Changed Card Fees Everywhere",

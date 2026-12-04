@@ -4,7 +4,19 @@
       "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Stocks",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 10:21:45 GMT",
-      "sentiment": -0.375
+      "sentiment": -0.05
+    },
+    {
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 22:52:00 GMT",
+      "sentiment": -0.075
+    },
+    {
+      "title": "Wall Street’s AI Revival Is Running on Fumes",
+      "link": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 22:18:00 GMT",
+      "sentiment": -0.125
     },
     {
       "title": "OpenAI Misses Targets",
@@ -29,12 +41,6 @@
       "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 17:01:00 GMT",
       "sentiment": 0.5333333333333333
-    },
-    {
-      "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
-      "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 11:30:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
@@ -67,12 +73,6 @@
       "sentiment": 0.7
     },
     {
-      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
-      "link": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8?mod=rss_markets_main",
-      "published": "Sun, 29 Nov 2026 10:30:00 GMT",
-      "sentiment": 0.26666666666666666
-    },
-    {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:53:00 GMT",
@@ -103,6 +103,24 @@
       "sentiment": 0.25
     },
     {
+      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+      "link": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 22:27:00 GMT",
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 22:09:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 21:53:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 21:52:00 GMT",
@@ -113,24 +131,6 @@
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 19:45:00 GMT",
       "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 18:52:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 17:24:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 17:23:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
@@ -145,6 +145,12 @@
       "sentiment": 0.05454545454545454
     },
     {
+      "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
+      "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 11:30:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
       "link": "https://www.wsj.com/finance/stocks/asian-stocks-rally-need-fundamentals-beyond-buybacks-support-measures-ca8bdc4b?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 08:38:00 GMT",
@@ -157,10 +163,10 @@
       "sentiment": 0.03125
     },
     {
-      "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
-      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:54:00 GMT",
-      "sentiment": -0.08125
+      "title": "Opinion | A Lesson in Digital Fool’s Gold",
+      "link": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 22:38:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Opinion | Warren Buffett Made an Investor of Me",
@@ -193,10 +199,10 @@
       "sentiment": -0.5
     },
     {
-      "title": "Opinion | Who’s an ‘Accredited Investor’?",
-      "link": "https://www.wsj.com/opinion/whos-an-accredited-investor-0a1124ac?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 18:23:00 GMT",
-      "sentiment": 0.06666666666666667
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 21:57:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Oil Futures Extend Losses on Supply Outlook",
@@ -223,10 +229,10 @@
       "sentiment": 0.0625
     },
     {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:55:00 GMT",
-      "sentiment": 0.25
+      "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 18:52:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:55:00 GMT",
       "sentiment": 0.3181818181818182
-    },
-    {
-      "title": "Jensen Huang Faces Tough Questions",
-      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
-      "sentiment": -0.3888888888888889
     },
     {
       "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
@@ -295,6 +295,12 @@
       "sentiment": 0.15328282828282827
     },
     {
+      "title": "Jensen Huang Faces Tough Questions",
+      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
+      "sentiment": -0.3888888888888889
+    },
+    {
       "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
       "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:00:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 13:22:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "A Budget Crisis Looms. Babies to the Rescue?",
-      "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 11:38:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
