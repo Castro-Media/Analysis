@@ -9,7 +9,7 @@ folder: news-world-wapo
 url: https://feeds.washingtonpost.com/rss/world
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-04T04:55
+last_fetched: 2026-12-04T06:55
 description: World News from the Washington Post
 link: https://www.washingtonpost.com
 ---
