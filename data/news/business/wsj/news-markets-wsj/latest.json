@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Slowing Growth at OpenAI Sparks Tech Slide Ahead of Jobs Report",
+      "title": "Jobs Report Today: U.S. Lost 6,000 Jobs in November; OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 10:21:45 GMT",
       "sentiment": 0.0
@@ -127,10 +127,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
-      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 09:32:00 GMT",
+      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 09:08:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Stock Futures Mostly Lower as Tech Jitters Return",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 13:20:00 GMT",
+      "sentiment": 0.3333333333333333
     },
     {
       "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 19:34:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
-      "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 19:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Opinion | Warren Buffett Made an Investor of Me",
@@ -232,13 +232,7 @@
       "title": "Dollar Could Rise Further if Fed Signals Back-To-Back Hikes",
       "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 12:19:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 09:08:00 GMT",
-      "sentiment": 0.0
+      "sentiment": -0.1875
     },
     {
       "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
@@ -257,6 +251,12 @@
       "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 18:55:00 GMT",
       "sentiment": -0.4
+    },
+    {
+      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
@@ -289,10 +289,10 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
-      "sentiment": 0.25
+      "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+      "link": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 19:00:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "A Budget Crisis Looms. Babies to the Rescue?",
