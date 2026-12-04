@@ -1,10 +1,34 @@
 {
   "entries": [
     {
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "published": "Fri, 04 Dec 2026 17:47:34 +0000",
+      "sentiment": 0.05606060606060606
+    },
+    {
       "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
       "published": "Fri, 04 Dec 2026 11:19:33 +0000",
       "sentiment": 0.09166666666666667
+    },
+    {
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "published": "Fri, 04 Dec 2026 16:33:03 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana, Stoking Tensions",
+      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "published": "Fri, 04 Dec 2026 17:37:19 +0000",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Israel Says It Killed Armed Militants in Southern Syria",
+      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "published": "Fri, 04 Dec 2026 17:28:55 +0000",
+      "sentiment": 0.075
     },
     {
       "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
@@ -13,10 +37,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-      "published": "Fri, 04 Dec 2026 15:14:39 +0000",
-      "sentiment": -0.1
+      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+      "published": "Fri, 04 Dec 2026 17:18:53 +0000",
+      "sentiment": -0.050841750841750834
     },
     {
       "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
@@ -27,7 +51,7 @@
     {
       "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "published": "Fri, 04 Dec 2026 13:53:15 +0000",
+      "published": "Fri, 04 Dec 2026 17:24:43 +0000",
       "sentiment": 0.13333333333333333
     },
     {
@@ -39,7 +63,7 @@
     {
       "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
       "link": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-      "published": "Thu, 03 Dec 2026 13:48:13 +0000",
+      "published": "Fri, 04 Dec 2026 16:14:24 +0000",
       "sentiment": -0.1
     },
     {
@@ -59,30 +83,6 @@
       "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
       "published": "Thu, 03 Dec 2026 21:02:45 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
-      "link": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-      "published": "Thu, 03 Dec 2026 15:37:40 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-      "published": "Fri, 04 Dec 2026 06:28:41 +0000",
-      "sentiment": -0.15000000000000002
-    },
-    {
-      "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
-      "link": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-      "published": "Thu, 03 Dec 2026 15:18:17 +0000",
-      "sentiment": 0.10833333333333334
-    },
-    {
-      "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-      "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-      "published": "Thu, 03 Dec 2026 17:55:39 +0000",
-      "sentiment": -0.35
     },
     {
       "title": "El Niño Drives Peru’s Anchovies Out of Reach",
@@ -115,16 +115,40 @@
       "sentiment": -0.05000000000000001
     },
     {
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "published": "Fri, 04 Dec 2026 06:28:41 +0000",
+      "sentiment": -0.15000000000000002
+    },
+    {
+      "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+      "link": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+      "published": "Thu, 03 Dec 2026 17:55:39 +0000",
+      "sentiment": -0.35
+    },
+    {
       "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
       "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
       "published": "Thu, 03 Dec 2026 15:05:50 +0000",
       "sentiment": 0.5
     },
     {
+      "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+      "link": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+      "published": "Thu, 03 Dec 2026 15:37:40 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
       "link": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
       "published": "Fri, 04 Dec 2026 09:25:30 +0000",
       "sentiment": 0.08333333333333334
+    },
+    {
+      "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+      "link": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+      "published": "Thu, 03 Dec 2026 15:18:17 +0000",
+      "sentiment": 0.10833333333333334
     },
     {
       "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
@@ -317,30 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html",
       "published": "Wed, 02 Dec 2026 03:34:40 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Israeli Extremists Attack 2 Churches in West Bank",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
-      "published": "Wed, 02 Dec 2026 03:35:59 +0000",
-      "sentiment": -0.15
-    },
-    {
-      "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-      "published": "Tue, 01 Dec 2026 16:59:22 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
-      "published": "Tue, 01 Dec 2026 10:12:31 +0000",
-      "sentiment": -0.03333333333333333
-    },
-    {
-      "title": "A Japanese Journalist Who Loved Russia Is Now Being Held on Spy Charges",
-      "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
-      "published": "Wed, 02 Dec 2026 02:35:06 +0000",
-      "sentiment": 0.175
     }
   ]
 }

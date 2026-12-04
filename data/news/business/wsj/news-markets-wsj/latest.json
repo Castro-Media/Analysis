@@ -7,6 +7,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "How One Walmart Executive Changed Card Fees Everywhere",
+      "link": "https://www.wsj.com/business/walmart-mike-cook-credit-card-fees-visa-mastercard-fedffb2c?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:01:00 GMT",
+      "sentiment": 0.5333333333333333
+    },
+    {
       "title": "Potato Chips Are Trouncing Microchips. Don’t Overpay.",
       "link": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 11:30:00 GMT",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:28:00 GMT",
       "sentiment": -0.3888888888888889
-    },
-    {
-      "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
-      "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:00:00 GMT",
-      "sentiment": 0.4000000000000001
     },
     {
       "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
@@ -103,39 +103,39 @@
       "sentiment": 0.25
     },
     {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:24:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-dcbe767b?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:23:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Bitcoin Continues Slide on Mounting Encryption-Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:03:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:02:00 GMT",
+      "sentiment": 0.05454545454545454
+    },
+    {
       "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 14:14:00 GMT",
       "sentiment": -0.041666666666666664
     },
     {
-      "title": "PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion",
-      "link": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 12:43:00 GMT",
-      "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Seven Favorite Leadership Quotes From Warren Buffett",
-      "link": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "The Booming Economy Doesn’t Benefit All Americans",
-      "link": "https://www.wsj.com/finance/investing/the-booming-economy-doesnt-benefit-all-americans-fb8fa7b5?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 11:25:00 GMT",
-      "sentiment": 0.75
-    },
-    {
-      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 09:08:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Tech Stocks Slide After OpenAI Slowdown",
+      "title": "U.S. Stocks Fall as OpenAI Slowdown Sparks Tech Slide",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 14:55:00 GMT",
+      "published": "Fri, 04 Dec 2026 17:30:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -199,10 +199,10 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "Gold Futures Curb Losses Following U.S. Jobs Report",
+      "title": "Gold Futures Turn Positive as U.S. Jobs Data Hit Dollar, Yields",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 15:40:00 GMT",
-      "sentiment": 0.05
+      "published": "Fri, 04 Dec 2026 17:42:00 GMT",
+      "sentiment": 0.02651515151515151
     },
     {
       "title": "Crude Futures Extend Losses As Oil Flows Continue",
@@ -259,6 +259,12 @@
       "sentiment": 0.25
     },
     {
+      "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
+      "link": "https://www.wsj.com/finance/regulation/freedom-holding-charged-with-defrauding-investors-through-brokerage-firm-a60ebb7e?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 16:38:00 GMT",
+      "sentiment": -0.07500000000000001
+    },
+    {
       "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-wants-to-shape-nvidia-narrative-with-huang-hearings-0eea136f?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 12:43:00 GMT",
@@ -283,10 +289,10 @@
       "sentiment": 0.125
     },
     {
-      "title": "The Morning Risk Report: White-Collar Talent Pipeline Hit by Immigration Crackdown",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-white-collar-worker-pipeline-is-being-choked-off-in-the-immigration-crackdown-ee8781d6?mod=rss_markets_main",
-      "published": "Mon, 30 Nov 2026 12:45:00 GMT",
-      "sentiment": 0.06818181818181818
+      "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
+      "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+      "sentiment": 0.4000000000000001
     },
     {
       "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 00:48:00 GMT",
       "sentiment": 0.019999999999999997
-    },
-    {
-      "title": "Nvidia Testimony Continues",
-      "link": "https://www.wsj.com/finance/stocks/nvidia-testimony-continues-113ca8d3?mod=rss_markets_main",
-      "published": "Wed, 02 Dec 2026 21:19:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
