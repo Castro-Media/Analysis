@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "published": "Fri, 04 Dec 2026 11:19:33 +0000",
+      "sentiment": 0.07333333333333333
+    },
+    {
       "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
       "published": "Fri, 04 Dec 2026 05:01:15 +0000",
@@ -79,10 +85,16 @@
       "sentiment": -0.05
     },
     {
-      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-      "published": "Thu, 03 Dec 2026 15:05:50 +0000",
-      "sentiment": 0.5
+      "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "published": "Fri, 04 Dec 2026 11:50:04 +0000",
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "published": "Fri, 04 Dec 2026 11:42:48 +0000",
+      "sentiment": 0.13333333333333333
     },
     {
       "title": "El Niño Drives Peru’s Anchovies Out of Reach",
@@ -107,6 +119,12 @@
       "link": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
       "published": "Thu, 03 Dec 2026 18:50:45 +0000",
       "sentiment": -0.05000000000000001
+    },
+    {
+      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+      "published": "Thu, 03 Dec 2026 15:05:50 +0000",
+      "sentiment": 0.5
     },
     {
       "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
@@ -323,24 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/01/world/asia/japan-journalist-detained-russia-yuki-imai.html",
       "published": "Wed, 02 Dec 2026 02:35:06 +0000",
       "sentiment": 0.175
-    },
-    {
-      "title": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
-      "link": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-      "published": "Tue, 01 Dec 2026 10:00:51 +0000",
-      "sentiment": -0.03392857142857143
-    },
-    {
-      "title": "U.S. Boat Strikes Blew Up Their Boat. What Happened to the Men on Board?",
-      "link": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
-      "published": "Tue, 01 Dec 2026 19:40:30 +0000",
-      "sentiment": 0.21428571428571427
-    },
-    {
-      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
-      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
-      "published": "Tue, 01 Dec 2026 23:16:48 +0000",
-      "sentiment": 0.016666666666666666
     }
   ]
 }
