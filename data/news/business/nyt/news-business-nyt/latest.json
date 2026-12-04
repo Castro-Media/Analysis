@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "You’re About to Make Your Last Mortgage Payment. Now What?",
+      "link": "https://www.nytimes.com/2026/12/04/your-money/paying-off-mortgage.html",
+      "published": "Fri, 04 Dec 2026 14:00:04 +0000",
+      "sentiment": 0.08611111111111111
+    },
+    {
       "title": "Congress Isn’t Done With Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
       "published": "Fri, 04 Dec 2026 12:55:00 +0000",
@@ -9,25 +15,25 @@
     {
       "title": "The Public Interrogation of Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-      "published": "Fri, 04 Dec 2026 11:01:39 +0000",
+      "published": "Fri, 04 Dec 2026 14:14:39 +0000",
       "sentiment": 0.0
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-latest",
-      "published": "Fri, 04 Dec 2026 13:51:41 +0000",
+      "published": "Fri, 04 Dec 2026 14:17:46 +0000",
       "sentiment": 0.5
     },
     {
-      "title": "Fed Expected to Keep its Focus on Inflation",
-      "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-      "published": "Fri, 04 Dec 2026 13:42:51 +0000",
-      "sentiment": -0.04
+      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+      "published": "Fri, 04 Dec 2026 13:55:06 +0000",
+      "sentiment": -0.025
     },
     {
       "title": "Are Tech Stocks a Bargain or Are They Heading for Trouble?",
       "link": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "published": "Fri, 04 Dec 2026 10:02:49 +0000",
+      "published": "Fri, 04 Dec 2026 14:50:36 +0000",
       "sentiment": -0.016666666666666677
     },
     {
@@ -49,7 +55,7 @@
       "sentiment": 0.03409090909090909
     },
     {
-      "title": "Don’t Count Out ‘Bloomies’",
+      "title": "Don’t Count Out ‘Bloomie’s’",
       "link": "https://www.nytimes.com/2026/12/04/style/dont-count-out-bloomies.html",
       "published": "Fri, 04 Dec 2026 10:00:28 +0000",
       "sentiment": 0.008333333333333331
@@ -293,12 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/02/business/iran-war-fertilizer-india-farming.html",
       "published": "Fri, 04 Dec 2026 06:37:37 +0000",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
-      "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
-      "published": "Wed, 02 Dec 2026 18:31:01 +0000",
-      "sentiment": 0.5222222222222223
     }
   ]
 }
