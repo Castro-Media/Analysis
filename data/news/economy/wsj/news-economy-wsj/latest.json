@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Eurozone Retail Sales Rise Despite Cost-Of-Living Concerns",
+      "link": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=rss_socialeconomyfeed",
+      "published": "Fri, 04 Dec 2026 10:37:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+      "link": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e?mod=rss_socialeconomyfeed",
+      "published": "Fri, 04 Dec 2026 10:14:00 GMT",
+      "sentiment": 0.04
+    },
+    {
       "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
       "link": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_socialeconomyfeed",
       "published": "Fri, 04 Dec 2026 09:52:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/economy/central-banking/u-s-services-sector-activity-expands-again-in-november-3bbdef02?mod=rss_socialeconomyfeed",
       "published": "Thu, 03 Dec 2026 15:36:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Canada Services PMI Weakens in November, Sixth Month Running in Contraction",
-      "link": "https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f?mod=rss_socialeconomyfeed",
-      "published": "Thu, 03 Dec 2026 15:24:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "U.S. Jobless Claims Unexpectedly Keep Falling",
-      "link": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774?mod=rss_socialeconomyfeed",
-      "published": "Thu, 03 Dec 2026 13:48:00 GMT",
-      "sentiment": 0.07878787878787878
     },
     {
       "title": "ECB’s Lane Says Financial Tightening May Ease Need For Rate Rises",
@@ -97,6 +97,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Canada Services PMI Weakens in November, Sixth Month Running in Contraction",
+      "link": "https://www.wsj.com/economy/central-banking/canada-services-pmi-weakens-to-47-7-in-november-a-sixth-month-running-in-contraction-79e1790f?mod=rss_socialeconomyfeed",
+      "published": "Thu, 03 Dec 2026 15:24:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Swiss Inflation Inches Lower Ahead of SNB Meeting",
       "link": "https://www.wsj.com/economy/central-banking/swiss-inflation-inches-lower-ahead-of-snb-meeting-8f9c32c1?mod=rss_socialeconomyfeed",
       "published": "Wed, 02 Dec 2026 09:50:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/economy/central-banking/german-inflation-fell-further-in-november-76cf6eb3?mod=rss_socialeconomyfeed",
       "published": "Mon, 30 Nov 2026 13:35:00 GMT",
       "sentiment": -0.06388888888888888
-    },
-    {
-      "title": "Bank of Japan’s Governor Signals Possible December Rate Hike",
-      "link": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed",
-      "published": "Mon, 30 Nov 2026 05:57:00 GMT",
-      "sentiment": 0.04
     },
     {
       "title": "Canada Retail Sales Pull Back After 0.8% Rise in September",
@@ -187,6 +187,12 @@
       "sentiment": 0.008333333333333331
     },
     {
+      "title": "U.S. Jobless Claims Unexpectedly Keep Falling",
+      "link": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774?mod=rss_socialeconomyfeed",
+      "published": "Thu, 03 Dec 2026 13:48:00 GMT",
+      "sentiment": 0.07878787878787878
+    },
+    {
       "title": "U.S. Employer Layoff Plans Surged in November, Challenger Says",
       "link": "https://www.wsj.com/economy/jobs/u-s-employer-layoff-plans-surged-in-november-challenger-says-700959f9?mod=rss_socialeconomyfeed",
       "published": "Thu, 03 Dec 2026 11:08:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6?mod=rss_socialeconomyfeed",
       "published": "Wed, 02 Dec 2026 11:45:00 GMT",
       "sentiment": 0.2875
-    },
-    {
-      "title": "The U.S. labor market has settled into an unusual state. Nearly everyone who wants a job has one, but workers are holding on to those jobs for longer and job openings are hard to come by.",
-      "link": "https://www.wsj.com/economy/jobs/why-a-stable-job-market-feels-so-frustrating-ea2d5b23?mod=rss_socialeconomyfeed",
-      "published": "Mon, 30 Nov 2026 02:00:00 GMT",
-      "sentiment": -0.016666666666666673
     }
   ]
 }
