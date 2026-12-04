@@ -91,16 +91,16 @@
       "sentiment": 0.3528409090909091
     },
     {
-      "title": "Early endorsements leave labor in unusual position at start of Becerra era",
-      "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.16527777777777777
-    },
-    {
       "title": "How an army of rolling robots acts as Santa's little helpers in Los Angeles",
       "link": "https://www.latimes.com/business/story/2026-11-28/puma-autonomous-robots-los-angeles",
       "published": "Sat, 28 Nov 2026 11:00:00 GMT",
       "sentiment": -0.1875
+    },
+    {
+      "title": "Early endorsements leave labor in unusual position at start of Becerra era",
+      "link": "https://www.latimes.com/california/story/2026-11-28/fewer-endorsements-leave-labor-in-unusual-position-at-start-of-becerra-era",
+      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.16527777777777777
     },
     {
       "title": "Long lines, short shopping lists: Black Friday in an uncertain economy",
@@ -109,16 +109,16 @@
       "sentiment": -0.20416666666666666
     },
     {
-      "title": "Walmart delivery drones are set to touch down in Los Angeles",
-      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.014814814814814817
-    },
-    {
       "title": "Californians pay taxes for the rest of the country. You're welcome",
       "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
       "sentiment": 0.29583333333333334
+    },
+    {
+      "title": "Walmart delivery drones are set to touch down in Los Angeles",
+      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.014814814814814817
     },
     {
       "title": "SpaceX gets approval for 1 million data center satellites",
@@ -145,6 +145,12 @@
       "sentiment": -0.025
     },
     {
+      "title": "Hiltzik: Jensen Huang's return to Nvidia makes everyone involved look corrupt",
+      "link": "https://www.latimes.com/business/story/2026-11-25/hiltzik-how-huangs-reinstatement-will-hobble-his-company-u-s",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.25
+    },
+    {
       "title": "Shein to pay $100 million to settle claims it deceived U.S. shoppers",
       "link": "https://www.latimes.com/business/story/2026-11-25/shein-to-pay-100-million-to-settle-claims-it-deceived-u-s-shoppers",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
@@ -155,12 +161,6 @@
       "link": "https://www.latimes.com/business/story/2026-11-25/how-one-developer-plans-to-build-big-data-center-in-la-county-where-nimbys-wont-notice",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
       "sentiment": 0.1272727272727273
-    },
-    {
-      "title": "Hiltzik: Jensen Huang's return to Nvidia makes everyone involved look corrupt",
-      "link": "https://www.latimes.com/business/story/2026-11-25/hiltzik-how-huangs-reinstatement-will-hobble-his-company-u-s",
-      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.25
     },
     {
       "title": "Trump's Nvidia intervention raises questions about corporate impunity",
@@ -181,16 +181,16 @@
       "sentiment": -0.1
     },
     {
-      "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
-      "link": "https://www.latimes.com/business/story/2026-11-24/jensen-huang-is-back-at-nvidia-but-his-startling-return-causes-more-scrutiny",
-      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
       "title": "Newsom's utilities commission moves to pass electricity rate hikes, other industry-friendly measures",
       "link": "https://www.latimes.com/business/story/2026-11-24/newsoms-utilities-commission-pushes-to-pass-electricity-rate-hikes-other-industry-friendly-measures",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
       "sentiment": -0.041666666666666664
+    },
+    {
+      "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
+      "link": "https://www.latimes.com/business/story/2026-11-24/jensen-huang-is-back-at-nvidia-but-his-startling-return-causes-more-scrutiny",
+      "published": "Tue, 24 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Hiltzik: Who's to blame for tech outages? Clue: It's not AI or hackers",
@@ -373,12 +373,6 @@
       "sentiment": 0.2
     },
     {
-      "title": "Merv Griffin desert estate hits the market",
-      "link": "https://www.latimes.com/business/story/2026-11-17/merv-griffin-desert-estate-hits-market",
-      "published": "Tue, 17 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Popular Californian brewery set to close",
       "link": "https://www.latimes.com/business/story/2026-11-17/popular-californian-brewery-set-to-close",
       "published": "Tue, 17 Nov 2026 11:00:00 GMT",
@@ -389,6 +383,12 @@
       "link": "https://www.latimes.com/business/story/2026-11-17/if-jensen-huang-really-was-irreplaceable-at-nvidia-that-shows-he-was-a-terrible-manager",
       "published": "Tue, 17 Nov 2026 11:00:00 GMT",
       "sentiment": -0.4
+    },
+    {
+      "title": "Merv Griffin desert estate hits the market",
+      "link": "https://www.latimes.com/business/story/2026-11-17/merv-griffin-desert-estate-hits-market",
+      "published": "Tue, 17 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Kaiser mental health clinicians in California ratify labor contract with some AI guardrails",
@@ -445,16 +445,16 @@
       "sentiment": -0.05
     },
     {
-      "title": "Hiltzik: The meltdown in high-tech and science jobs has happened before, and is sure to happen again",
-      "link": "https://www.latimes.com/business/story/2026-11-12/the-meltdown-in-tech-and-science-jobs-has-happened-before-will-happen-again",
-      "published": "Thu, 12 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Cancer institute backed by Larry Ellison plans major layoffs in Los Angeles",
       "link": "https://www.latimes.com/business/story/2026-11-12/cancer-institute-backed-by-larry-ellison-plans-major-layoffs-in-los-angeles",
       "published": "Thu, 12 Nov 2026 11:00:00 GMT",
       "sentiment": 0.04971590909090909
+    },
+    {
+      "title": "Hiltzik: The meltdown in high-tech and science jobs has happened before, and is sure to happen again",
+      "link": "https://www.latimes.com/business/story/2026-11-12/the-meltdown-in-tech-and-science-jobs-has-happened-before-will-happen-again",
+      "published": "Thu, 12 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Look dine-in theater chain to reopen former iPic theater in Pasadena",
