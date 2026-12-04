@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Shares",
+      "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Stocks",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 10:21:45 GMT",
       "sentiment": -0.375
+    },
+    {
+      "title": "OpenAI Misses Targets",
+      "link": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 21:24:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 02:04:00 GMT",
-      "sentiment": 0.15328282828282827
     },
     {
       "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
@@ -103,6 +103,12 @@
       "sentiment": 0.25
     },
     {
+      "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 21:52:00 GMT",
+      "sentiment": -0.125
+    },
+    {
       "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 19:45:00 GMT",
@@ -127,16 +133,16 @@
       "sentiment": 0.5
     },
     {
-      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
-      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 17:02:00 GMT",
-      "sentiment": 0.05454545454545454
-    },
-    {
       "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 19:41:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+      "link": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 17:02:00 GMT",
+      "sentiment": 0.05454545454545454
     },
     {
       "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:54:00 GMT",
       "sentiment": -0.08125
-    },
-    {
-      "title": "Jensen Huang Faces Tough Questions",
-      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
-      "sentiment": -0.3888888888888889
     },
     {
       "title": "Opinion | Warren Buffett Made an Investor of Me",
@@ -199,22 +199,22 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 19:12:00 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Crude Futures Extend Losses As Oil Flows Continue",
+      "title": "Oil Futures Extend Losses on Supply Outlook",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 15:00:00 GMT",
-      "sentiment": -0.35
+      "published": "Fri, 04 Dec 2026 20:51:00 GMT",
+      "sentiment": 0.26666666666666666
     },
     {
       "title": "U.S. Natural Gas Futures Give Back Some Gains",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 14:48:00 GMT",
-      "sentiment": 0.08
+      "published": "Fri, 04 Dec 2026 20:24:00 GMT",
+      "sentiment": 0.12222222222222223
+    },
+    {
+      "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 19:12:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
@@ -253,10 +253,10 @@
       "sentiment": 0.3181818181818182
     },
     {
-      "title": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto",
-      "link": "https://www.wsj.com/finance/stocks/stock-futures-mixed-as-investors-await-huang-testimony-86de63a3?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 19:34:00 GMT",
-      "sentiment": 0.0
+      "title": "Jensen Huang Faces Tough Questions",
+      "link": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
+      "sentiment": -0.3888888888888889
     },
     {
       "title": "Freedom Holding Charged With Defrauding Investors Through Brokerage Firm",
@@ -289,6 +289,12 @@
       "sentiment": 0.125
     },
     {
+      "title": "Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+      "link": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 02:04:00 GMT",
+      "sentiment": 0.15328282828282827
+    },
+    {
       "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
       "link": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:00:00 GMT",
@@ -310,12 +316,6 @@
       "title": "A Budget Crisis Looms. Babies to the Rescue?",
       "link": "https://www.wsj.com/finance/investing/a-budget-crisis-looms-babies-to-the-rescue-dd99c4ef?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 11:38:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Greenspan and Buffett Embodied Peak Human",
-      "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 11:13:00 GMT",
       "sentiment": 0.0
     },
     {
