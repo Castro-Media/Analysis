@@ -103,6 +103,18 @@
       "sentiment": 0.21666666666666667
     },
     {
+      "title": "Stock Futures Lower as Tech Jitters Return on OpenAI Revenue Concerns",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 09:32:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Bitcoin Falls Further on Mounting Encryption Security Concerns",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 09:08:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "U.S. Treasury Yields Decline as Stock Markets Remain Jittery; Employment Data Awaited",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 07:10:00 GMT",
@@ -119,18 +131,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-1a98249c?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 21:55:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c6a02732?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:55:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-e090743b?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:55:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "European Markets Open Mixed, FTSE 100 Continues Record Run",
@@ -199,16 +199,22 @@
       "sentiment": 0.06666666666666667
     },
     {
+      "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
+      "link": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 09:52:00 GMT",
+      "sentiment": 0.0625
+    },
+    {
+      "title": "Gold Futures Drop on Stronger Dollar, With Focus on U.S. Jobs Data",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 09:18:00 GMT",
+      "sentiment": -0.05
+    },
+    {
       "title": "Oil Muted as Positive Supply Signs Vie With War Risks",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
       "published": "Fri, 04 Dec 2026 02:02:00 GMT",
       "sentiment": 0.07575757575757576
-    },
-    {
-      "title": "Gold Drops Amid Interest-Rate Headwinds",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 01:07:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Natural Gas Gains 3% After Storage Report",
@@ -223,22 +229,10 @@
       "sentiment": -0.37592592592592594
     },
     {
-      "title": "Treasury Yields Stabilize at High Levels",
-      "link": "https://www.wsj.com/finance/commodities-futures/treasury-eurozone-bond-yields-fall-rally-in-french-bonds-fades-429adfc0?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 19:52:00 GMT",
-      "sentiment": -0.009166666666666665
-    },
-    {
-      "title": "Bitcoin Falls on Mounting Encryption Security Concerns",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 07:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Dollar Hits 21-Month High on Rate-Rise Bets Ahead of Jobs Data",
+      "title": "Dollar Gains on Rate-Rise Bets, Weaker Risk Sentiment",
       "link": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 07:47:00 GMT",
-      "sentiment": 0.3977777777777778
+      "published": "Fri, 04 Dec 2026 09:17:00 GMT",
+      "sentiment": 0.3
     },
     {
       "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
@@ -257,6 +251,12 @@
       "link": "https://www.wsj.com/finance/investing/bitcoin-sinks-below-56-000-as-cryptography-fears-grow-678bbc1c?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 18:55:00 GMT",
       "sentiment": -0.4
+    },
+    {
+      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
+      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
+      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "The Morning Risk Report: Congress Wants to Shape Nvidia Narrative With Huang Hearings",
@@ -289,12 +289,6 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "link": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 13:22:00 GMT",
-      "sentiment": 0.25
-    },
-    {
       "title": "Greenspan and Buffett Embodied Peak Human",
       "link": "https://www.wsj.com/finance/investing/greenspan-and-buffett-embodied-peak-human-3e6204c6?mod=rss_markets_main",
       "published": "Thu, 03 Dec 2026 11:13:00 GMT",
@@ -317,6 +311,12 @@
       "link": "https://www.wsj.com/finance/investing/how-warren-buffett-and-charlie-munger-built-the-greatest-business-partnership-ever-26c911de?mod=rss_markets_main",
       "published": "Wed, 02 Dec 2026 19:52:00 GMT",
       "sentiment": 0.35
+    },
+    {
+      "title": "‘Warren Will Call You’: How Our WSJ Reporters Got to Know Buffett Over Decades",
+      "link": "https://www.wsj.com/finance/investing/warren-will-call-you-how-wsj-got-to-know-buffett-over-decades-3bb7fde2?mod=rss_markets_main",
+      "published": "Wed, 02 Dec 2026 17:38:00 GMT",
+      "sentiment": 1.0
     },
     {
       "title": "Long-Term-Care Insurance Promised Them Peace of Mind. It Became a Nightmare.",
