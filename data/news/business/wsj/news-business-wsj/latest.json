@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "The Morning Risk Report: ‘I Needed to Be More Careful,’ Huang Tells Senators",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-i-needed-to-be-more-careful-huang-tells-senators-83018867?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 12:48:00 GMT",
+      "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "No Lights, No Camera, No Makeup: The Podcasters Sticking to Audio",
+      "link": "https://www.wsj.com/business/media/no-lights-no-camera-no-makeup-the-podcasters-sticking-to-audio-5d1d1143?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Nvidia’s Board Has Put Itself in the Worst of All Worlds",
       "link": "https://www.wsj.com/business/nvidias-board-has-put-itself-in-the-worst-of-all-worlds-983e23ac?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 10:58:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/energy-oil/the-gas-station-trap-near-the-airport-is-drawing-crackdowns-b5b084b7?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 01:00:00 GMT",
       "sentiment": 0.010000000000000009
-    },
-    {
-      "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
-      "link": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 22:01:00 GMT",
-      "sentiment": -0.020000000000000007
-    },
-    {
-      "title": "What the Bipartisan Permitting Overhaul Means for the Energy Economy",
-      "link": "https://www.wsj.com/business/energy-oil/what-the-bipartisan-permitting-overhaul-means-for-the-energy-economy-721107b0?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 20:16:00 GMT",
-      "sentiment": -0.2
     },
     {
       "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
@@ -127,6 +127,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Small Importers Worry About Customs Crackdown",
+      "link": "https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 12:18:00 GMT",
+      "sentiment": -0.125
+    },
+    {
       "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042",
       "link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 18:39:00 GMT",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/chinese-ev-maker-byd-to-begin-production-at-hungarian-plant-next-year-c99ff564?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 10:46:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
-      "link": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 14:31:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Opinion | Jensen Huang Deserves the Hook",
@@ -205,6 +205,12 @@
       "sentiment": 0.3333333333333333
     },
     {
+      "title": "What the Bipartisan Permitting Overhaul Means for the Energy Economy",
+      "link": "https://www.wsj.com/business/energy-oil/what-the-bipartisan-permitting-overhaul-means-for-the-energy-economy-721107b0?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 20:16:00 GMT",
+      "sentiment": -0.2
+    },
+    {
       "title": "Everyone Wants Big Tech to Pay Its Electric Bill",
       "link": "https://www.wsj.com/business/energy-oil/everyone-wants-big-tech-to-pay-its-electric-bill-a2c11797?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:25:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:00:00 GMT",
       "sentiment": 0.05
-    },
-    {
-      "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 13:15:00 GMT",
-      "sentiment": -0.07142857142857142
     },
     {
       "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
@@ -253,6 +253,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "Seven Favorite Leadership Quotes From Warren Buffett",
+      "link": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "How Pascal Desroches Helped Reshape AT&T and Regain Its Credibility on Wall Street",
       "link": "https://www.wsj.com/cfo-journal/how-pascal-desroches-helped-reshape-at-t-and-regain-its-credibility-on-wall-street-0da61e8b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 12:19:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/business/c-suite/cleveland-cliffs-ceo-goncalves-to-be-succeeded-by-son-become-executive-chairman-d3107af6?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 23:04:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
-      "link": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 12:05:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -373,6 +373,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
+      "link": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 22:01:00 GMT",
+      "sentiment": -0.020000000000000007
+    },
+    {
       "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
       "link": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 09:22:00 GMT",
@@ -395,12 +401,6 @@
       "link": "https://www.wsj.com/business/fcc-authorizes-spacex-to-build-1-million-data-centers-in-space-0eb20ee7?mod=pls_whats_news_us_business_f",
       "published": "Wed, 25 Nov 2026 19:39:00 GMT",
       "sentiment": -0.1
-    },
-    {
-      "title": "Fragrance Giants Handed $630 Million in EU, U.K. Antitrust Fines",
-      "link": "https://www.wsj.com/business/eu-fines-fragrance-giants-firmenich-givaudan-iff-517-million-over-pricing-f61209c0?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 25 Nov 2026 17:07:00 GMT",
-      "sentiment": 0.05
     },
     {
       "title": "Cyber Startup Method Raises $140 Million  to Secure Critical Services",
@@ -463,6 +463,12 @@
       "sentiment": 0.18333333333333335
     },
     {
+      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 02:33:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
       "link": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 00:00:00 GMT",
@@ -475,22 +481,16 @@
       "sentiment": 0.3
     },
     {
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 02:33:00 GMT",
-      "sentiment": 0.5
+      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
+      "link": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 02 Dec 2026 00:04:00 GMT",
+      "sentiment": -0.13333333333333333
     },
     {
       "title": "Cahill Gordon Is the Latest Storied Law Firm Fighting for Its Future",
       "link": "https://www.wsj.com/business/cahill-gordon-is-the-latest-storied-law-firm-fighting-for-its-future-accfd933?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 00:48:00 GMT",
       "sentiment": 0.019999999999999997
-    },
-    {
-      "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-      "link": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 00:04:00 GMT",
-      "sentiment": -0.13333333333333333
     },
     {
       "title": "Best Small-Business Loans in December 2026",
