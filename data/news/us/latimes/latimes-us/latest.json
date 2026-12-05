@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+      "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.0625
+    },
+    {
+      "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
+      "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03125
+    },
+    {
+      "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
+      "link": "https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.03928571428571429
+    },
+    {
       "title": "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County",
       "link": "https://www.latimes.com/california/story/2026-12-04/sea-turtle-spotted-laying-eggs-on-torrance-beach-in-first-for-los-angeles-county",
       "published": "Sat, 5 Dec 2026 06:16:46 GMT",
@@ -73,16 +91,16 @@
       "sentiment": -0.24444444444444446
     },
     {
-      "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
-      "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
-      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.04177489177489177
-    },
-    {
       "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
       "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
       "published": "Fri, 4 Dec 2026 11:00:00 GMT",
       "sentiment": 0.033333333333333326
+    },
+    {
+      "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
+      "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
+      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.04177489177489177
     },
     {
       "title": "Plan to turn famous horse racetrack into park approved by state board",
@@ -187,12 +205,6 @@
       "sentiment": 0.05
     },
     {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
-    },
-    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -203,6 +215,12 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
+    },
+    {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
@@ -511,10 +529,10 @@
       "sentiment": 0.18500000000000003
     },
     {
-      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
-      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
+      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.3528409090909091
+      "sentiment": 0.10568181818181818
     },
     {
       "title": "Risk of 'life-threatening flash flooding' as powerful storm targets Southern California",
@@ -529,10 +547,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "L.A. considers new tax plan to rebuild fire-ravaged Pacific Palisades",
-      "link": "https://www.latimes.com/california/story/2026-11-30/la-wants-to-create-palisades-disaster-recovery-district",
+      "title": "Geothermal has helped power California for 60 years. It will soon be even more important",
+      "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.10568181818181818
+      "sentiment": 0.3528409090909091
     },
     {
       "title": "'As if he was a dog': Video shows federal agent dragging man out of California grocery store",
@@ -557,24 +575,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
       "published": "Sun, 29 Nov 2026 16:55:15 GMT",
       "sentiment": 0.056666666666666664
-    },
-    {
-      "title": "Aftershocks keep rattling Los Angeles. How long will the earthquakes keep coming?",
-      "link": "https://www.latimes.com/california/story/2026-11-29/la-me-aftershocks-la-quake",
-      "published": "Sun, 29 Nov 2026 14:27:36 GMT",
-      "sentiment": 0.12083333333333335
-    },
-    {
-      "title": "Cross or die trying. These maps reveal the impossible decisions made by California's young mountain lions",
-      "link": "https://www.latimes.com/environment/story/2026-11-29/these-maps-show-how-california-mountain-lions-navigate-states-deadly-freeways",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.06606060606060607
-    },
-    {
-      "title": "Ballot measure spending tops $1 billion in California November election",
-      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
-      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.1
     }
   ]
 }
