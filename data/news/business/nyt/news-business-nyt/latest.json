@@ -1,9 +1,21 @@
 {
   "entries": [
     {
+      "title": "Skydance Has a New Co-C.E.O. Some Call Him the Terminator.",
+      "link": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
+      "published": "Sat, 05 Dec 2026 13:13:49 +0000",
+      "sentiment": 0.10101010101010101
+    },
+    {
+      "title": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+      "link": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+      "published": "Sat, 05 Dec 2026 13:00:07 +0000",
+      "sentiment": -0.35
+    },
+    {
       "title": "Uncrustables Announced a Possible Shortage. Cue Panic.",
       "link": "https://www.nytimes.com/2026/12/05/business/uncrustables-smuckers-shortage.html",
-      "published": "Sat, 05 Dec 2026 10:02:20 +0000",
+      "published": "Sat, 05 Dec 2026 13:47:08 +0000",
       "sentiment": 0.0
     },
     {
@@ -249,7 +261,7 @@
     {
       "title": "Unusual Orders Help Used Booksellers Stay Afloat, Raising Questions About A.I. Model Training",
       "link": "https://www.nytimes.com/2026/12/03/books/ai-used-books-amazon-anthropic.html",
-      "published": "Thu, 03 Dec 2026 21:46:45 +0000",
+      "published": "Sat, 05 Dec 2026 13:49:59 +0000",
       "sentiment": -0.13333333333333333
     },
     {
@@ -287,18 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
       "published": "Thu, 03 Dec 2026 16:15:43 +0000",
       "sentiment": -0.05555555555555556
-    },
-    {
-      "title": "California Judge Likely to Rule Against Tesla in Racism Case",
-      "link": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
-      "published": "Fri, 04 Dec 2026 13:28:34 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Ford Recalls 700,000 Vehicles Over Carbon Monoxide Safety Defect",
-      "link": "https://www.nytimes.com/2026/12/02/business/ford-bronco-recall-exhaust.html",
-      "published": "Wed, 02 Dec 2026 19:14:52 +0000",
-      "sentiment": 0.0
     }
   ]
 }
