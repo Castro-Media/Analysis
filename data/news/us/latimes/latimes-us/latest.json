@@ -187,12 +187,6 @@
       "sentiment": 0.05
     },
     {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
-    },
-    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -203,6 +197,12 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
+    },
+    {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
@@ -571,10 +571,10 @@
       "sentiment": -0.06606060606060607
     },
     {
-      "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
-      "link": "https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead",
+      "title": "Ballot measure spending tops $1 billion in California November election",
+      "link": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
       "published": "Sun, 29 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.02121212121212122
+      "sentiment": 0.1
     }
   ]
 }
