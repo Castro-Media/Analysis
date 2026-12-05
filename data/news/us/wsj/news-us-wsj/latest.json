@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
+      "link": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc?mod=rss_usnews",
+      "published": "Sat, 05 Dec 2026 18:09:00 GMT",
+      "sentiment": -0.5
+    },
+    {
+      "title": "He Poured Millions Into a Luxury Resort in Venezuela. Now It’s Mired in Court.",
+      "link": "https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_usnews",
+      "published": "Sat, 05 Dec 2026 17:59:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "News Quiz for Dec. 5, 2026",
       "link": "https://www.wsj.com/us-news/news-quiz-for-dec-5-2026-59fd50c0?mod=rss_usnews",
       "published": "Sat, 05 Dec 2026 11:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/us-news/ice-agent-shoots-man-in-texas-police-say-42e0e3c0?mod=rss_usnews",
       "published": "Sat, 05 Dec 2026 00:20:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-      "link": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_usnews",
-      "published": "Sat, 05 Dec 2026 00:03:00 GMT",
-      "sentiment": -0.02222222222222222
-    },
-    {
-      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
-      "link": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_usnews",
-      "published": "Fri, 04 Dec 2026 22:27:00 GMT",
-      "sentiment": -0.03333333333333333
     },
     {
       "title": "Arizona Was a Model for School Choice. Now Democrats Want to Rein In Vouchers.",
@@ -163,6 +163,18 @@
       "sentiment": -0.3
     },
     {
+      "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+      "link": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_usnews",
+      "published": "Sat, 05 Dec 2026 00:03:00 GMT",
+      "sentiment": -0.02222222222222222
+    },
+    {
+      "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+      "link": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_usnews",
+      "published": "Fri, 04 Dec 2026 22:27:00 GMT",
+      "sentiment": -0.03333333333333333
+    },
+    {
       "title": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter",
       "link": "https://www.wsj.com/us-news/law/appeals-court-allows-firing-squad-execution-of-fort-hood-shooter-def5b14e?mod=rss_usnews",
       "published": "Thu, 03 Dec 2026 09:26:00 GMT",
@@ -181,18 +193,6 @@
       "sentiment": 0.25
     },
     {
-      "title": "U.S. Prosecutor Denies Misconduct in Failed Case Against Anti-ICE Protesters",
-      "link": "https://www.wsj.com/us-news/law/u-s-prosecutor-denies-misconduct-in-failed-case-against-anti-ice-protesters-0fd0b22a?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 23:46:00 GMT",
-      "sentiment": 0.13333333333333333
-    },
-    {
-      "title": "Highway Closures and Virtual School: Trump’s G-20 Summit to Lock Down South Florida",
-      "link": "https://www.wsj.com/politics/policy/highway-closures-and-virtual-school-trumps-g-20-summit-to-lock-down-south-florida-4004d2ae?mod=rss_usnews",
-      "published": "Wed, 02 Dec 2026 21:59:00 GMT",
-      "sentiment": -0.15555555555555556
-    },
-    {
       "title": "John Wayne’s Name to Be Removed From California Airport",
       "link": "https://www.wsj.com/us-news/john-waynes-name-to-be-removed-from-california-airport-960bce8a?mod=rss_usnews",
       "published": "Tue, 01 Dec 2026 23:24:00 GMT",
@@ -205,16 +205,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers",
-      "link": "https://www.wsj.com/us-news/im-not-stopping-louisianas-governor-goes-all-in-on-data-centers-95a60a16?mod=rss_usnews",
-      "published": "Tue, 01 Dec 2026 01:00:00 GMT",
-      "sentiment": -0.13333333333333333
-    },
-    {
       "title": "A University Cut Ties With Greek Life. The Frats Went Rogue.",
       "link": "https://www.wsj.com/us-news/education/greek-life-zombie-frats-af797f2b?mod=rss_usnews",
       "published": "Sat, 05 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers",
+      "link": "https://www.wsj.com/us-news/im-not-stopping-louisianas-governor-goes-all-in-on-data-centers-95a60a16?mod=rss_usnews",
+      "published": "Tue, 01 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.13333333333333333
     },
     {
       "title": "Silicon Valley Suburb Bows to California’s Housing Push",
