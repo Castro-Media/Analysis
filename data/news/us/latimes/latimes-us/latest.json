@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-      "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.0625
-    },
-    {
       "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
       "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
@@ -17,6 +11,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": 0.03928571428571429
+    },
+    {
+      "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+      "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.0625
     },
     {
       "title": "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County",
@@ -205,6 +205,12 @@
       "sentiment": 0.05
     },
     {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
+    },
+    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
-    },
-    {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
