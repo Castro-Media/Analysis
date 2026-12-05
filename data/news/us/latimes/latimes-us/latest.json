@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters",
+      "link": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
+      "published": "Sat, 5 Dec 2026 20:40:40 GMT",
+      "sentiment": -0.06000000000000001
+    },
+    {
       "title": "Huntington Park city manager put on paid leave after arrests in $24-million aquatic center corruption probe",
       "link": "https://www.latimes.com/california/story/2026-12-05/huntington-park-city-manager-put-on-paid-leave-after-arrests-in-24-million-aquatic-center-corruption-probe",
       "published": "Sat, 5 Dec 2026 18:17:14 GMT",
@@ -19,16 +25,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
-      "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03125
-    },
-    {
       "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
       "link": "https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": 0.03928571428571429
+    },
+    {
+      "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
+      "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03125
     },
     {
       "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
@@ -223,12 +229,6 @@
       "sentiment": 0.05
     },
     {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
-    },
-    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -239,6 +239,12 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
+    },
+    {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
@@ -569,12 +575,6 @@
       "link": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
       "published": "Mon, 30 Nov 2026 11:00:00 GMT",
       "sentiment": 0.3528409090909091
-    },
-    {
-      "title": "'As if he was a dog': Video shows federal agent dragging man out of California grocery store",
-      "link": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
-      "published": "Mon, 30 Nov 2026 00:06:33 GMT",
-      "sentiment": -0.26666666666666666
     }
   ]
 }
