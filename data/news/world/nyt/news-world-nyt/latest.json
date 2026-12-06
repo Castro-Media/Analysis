@@ -1,16 +1,28 @@
 {
   "entries": [
     {
+      "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
+      "published": "Sun, 06 Dec 2026 20:53:42 +0000",
+      "sentiment": 0.29318181818181815
+    },
+    {
+      "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+      "published": "Sun, 06 Dec 2026 20:37:49 +0000",
+      "sentiment": -0.25
+    },
+    {
       "title": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
       "link": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
       "published": "Sun, 06 Dec 2026 05:01:10 +0000",
       "sentiment": 0.25555555555555554
     },
     {
-      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-      "published": "Sun, 06 Dec 2026 15:05:08 +0000",
-      "sentiment": 0.3181818181818182
+      "title": "Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge",
+      "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
+      "published": "Sun, 06 Dec 2026 20:13:24 +0000",
+      "sentiment": 0.075
     },
     {
       "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
@@ -29,12 +41,6 @@
       "link": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
       "published": "Sat, 05 Dec 2026 23:31:49 +0000",
       "sentiment": 0.0625
-    },
-    {
-      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
-      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-      "published": "Sat, 05 Dec 2026 13:23:06 +0000",
-      "sentiment": 0.18452380952380956
     },
     {
       "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
@@ -79,10 +85,34 @@
       "sentiment": 0.05
     },
     {
-      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-      "published": "Fri, 04 Dec 2026 11:19:33 +0000",
-      "sentiment": 0.09166666666666667
+      "title": "Breaking Ukraine’s Will",
+      "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+      "published": "Sun, 06 Dec 2026 20:41:31 +0000",
+      "sentiment": 0.09375
+    },
+    {
+      "title": "Eisenkot still has work to do before he can become prime minister.",
+      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
+      "published": "Sun, 06 Dec 2026 20:08:19 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Here are 5 things to know about Gadi Eisenkot.",
+      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+      "published": "Sun, 06 Dec 2026 19:55:10 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+      "published": "Sun, 06 Dec 2026 20:20:09 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "published": "Sun, 06 Dec 2026 15:05:08 +0000",
+      "sentiment": 0.3181818181818182
     },
     {
       "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
@@ -107,6 +137,12 @@
       "link": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
       "published": "Sat, 05 Dec 2026 11:00:08 +0000",
       "sentiment": 0.3181818181818182
+    },
+    {
+      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+      "link": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+      "published": "Sat, 05 Dec 2026 13:23:06 +0000",
+      "sentiment": 0.18452380952380956
     },
     {
       "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
@@ -143,6 +179,12 @@
       "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
       "published": "Fri, 04 Dec 2026 18:14:42 +0000",
       "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "published": "Fri, 04 Dec 2026 11:19:33 +0000",
+      "sentiment": 0.09166666666666667
     },
     {
       "title": "El Niño Drives Peru’s Anchovies Out of Reach",
@@ -311,42 +353,6 @@
       "link": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
       "published": "Wed, 02 Dec 2026 20:34:50 +0000",
       "sentiment": -0.04107142857142858
-    },
-    {
-      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
-      "link": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-      "published": "Wed, 02 Dec 2026 18:23:29 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
-      "published": "Wed, 02 Dec 2026 18:56:34 +0000",
-      "sentiment": -0.125
-    },
-    {
-      "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-      "link": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-      "published": "Wed, 02 Dec 2026 14:37:06 +0000",
-      "sentiment": -0.025
-    },
-    {
-      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
-      "link": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-      "published": "Sun, 06 Dec 2026 10:09:03 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
-      "link": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-      "published": "Wed, 02 Dec 2026 16:28:20 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-      "published": "Wed, 02 Dec 2026 14:28:58 +0000",
-      "sentiment": 0.0
     }
   ]
 }

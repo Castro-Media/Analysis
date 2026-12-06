@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Israeli Opposition Agrees to Form Government That Will Oust Netanyahu",
+      "link": "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834?mod=rss_worldnews",
+      "published": "Sun, 06 Dec 2026 20:42:00 GMT",
+      "sentiment": 0.4
+    },
+    {
+      "title": "CIA Director Says Putin Doesn’t Want Peace in Ukraine for Now, Despite Trump Hopes",
+      "link": "https://www.wsj.com/world/russia/cia-director-says-putin-doesnt-want-peace-in-ukraine-for-now-despite-trump-hopes-cb80c0a1?mod=rss_worldnews",
+      "published": "Sun, 06 Dec 2026 20:13:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
       "link": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
       "published": "Sun, 06 Dec 2026 08:50:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/world/middle-east/iran-will-crack-down-hard-if-protesters-rise-up-again-foreign-minister-says-e5c8638f?mod=rss_worldnews",
       "published": "Sat, 05 Dec 2026 16:22:00 GMT",
       "sentiment": -0.08055555555555555
-    },
-    {
-      "title": "News Quiz for Dec. 5, 2026",
-      "link": "https://www.wsj.com/us-news/news-quiz-for-dec-5-2026-59fd50c0?mod=rss_worldnews",
-      "published": "Sat, 05 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children",
-      "link": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
-      "published": "Sat, 05 Dec 2026 03:00:00 GMT",
-      "sentiment": -0.8
     },
     {
       "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
@@ -67,6 +67,12 @@
       "sentiment": 0.2333333333333333
     },
     {
+      "title": "The North Korean Youth Retreat Accused of Indoctrinating Ukrainian Children",
+      "link": "https://www.wsj.com/world/north-korea-youth-camp-ukraine-children-0ab4ed90?mod=rss_worldnews",
+      "published": "Sat, 05 Dec 2026 03:00:00 GMT",
+      "sentiment": -0.8
+    },
+    {
       "title": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
       "link": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_worldnews",
       "published": "Fri, 04 Dec 2026 18:43:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/politics/policy/the-six-key-takeaways-from-jensen-huangs-capitol-hill-grilling-7a01c1a4?mod=rss_worldnews",
       "published": "Thu, 03 Dec 2026 19:50:00 GMT",
       "sentiment": 0.05555555555555556
-    },
-    {
-      "title": "Asia Stocks Get Tech Boost But Gains Look Fragile",
-      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-tech-rally-resumes-9a855d85?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 06:15:00 GMT",
-      "sentiment": -0.02083333333333333
     },
     {
       "title": "Eager Latin America Is a World Away From the Data-Center Backlash",
@@ -157,6 +157,12 @@
       "sentiment": 0.1
     },
     {
+      "title": "Opinion | Germany Reverts to Appeasing Moscow",
+      "link": "https://www.wsj.com/opinion/germany-reverts-to-appeasing-moscow-0abe74c8?mod=rss_worldnews",
+      "published": "Sun, 06 Dec 2026 19:58:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Opinion | Congress Can Make a Deal on Tariffs",
       "link": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772?mod=rss_worldnews",
       "published": "Fri, 04 Dec 2026 22:49:00 GMT",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=rss_worldnews",
       "published": "Thu, 03 Dec 2026 23:23:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Jensen Huang’s Capitol Hill Crucible",
-      "link": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=rss_worldnews",
-      "published": "Thu, 03 Dec 2026 22:51:00 GMT",
-      "sentiment": -0.3
     },
     {
       "title": "Fort Hood Shooter Executed by Military Firing Squad",
@@ -371,6 +371,12 @@
       "link": "https://www.wsj.com/world/india/young-protesters-are-putting-indias-modi-on-the-defensive-56108d4c?mod=rss_worldnews",
       "published": "Mon, 19 Oct 2026 18:33:00 GMT",
       "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "News Quiz for Dec. 5, 2026",
+      "link": "https://www.wsj.com/us-news/news-quiz-for-dec-5-2026-59fd50c0?mod=rss_worldnews",
+      "published": "Sat, 05 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",

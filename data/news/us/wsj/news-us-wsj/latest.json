@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Supreme Court Confronts One of Trump’s Sharpest Deportation Tools",
+      "link": "https://www.wsj.com/politics/policy/supreme-court-confronts-one-of-trumps-sharpest-deportation-tools-aeefe7ec?mod=rss_usnews",
+      "published": "Sun, 06 Dec 2026 19:00:00 GMT",
+      "sentiment": 0.375
+    },
+    {
       "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
       "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_usnews",
       "published": "Sun, 06 Dec 2026 16:00:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/world/americas/he-poured-millions-into-a-luxury-resort-in-venezuela-now-its-mired-in-court-5726d8f2?mod=rss_usnews",
       "published": "Sat, 05 Dec 2026 19:00:00 GMT",
       "sentiment": -0.3
-    },
-    {
-      "title": "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
-      "link": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc?mod=rss_usnews",
-      "published": "Sat, 05 Dec 2026 18:09:00 GMT",
-      "sentiment": -0.5
     },
     {
       "title": "A University Cut Ties With Greek Life. The Frats Went Rogue.",
@@ -67,6 +67,12 @@
       "sentiment": 0.16
     },
     {
+      "title": "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
+      "link": "https://www.wsj.com/us-news/law/luigi-mangione-says-hes-truly-sorry-and-not-a-hero-for-insurance-ceo-killing-91ee63cc?mod=rss_usnews",
+      "published": "Sat, 05 Dec 2026 18:09:00 GMT",
+      "sentiment": -0.5
+    },
+    {
       "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
       "link": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?mod=rss_usnews",
       "published": "Sat, 05 Dec 2026 10:30:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/business/energy-oil/the-gas-station-trap-near-the-airport-is-drawing-crackdowns-b5b084b7?mod=rss_usnews",
       "published": "Fri, 04 Dec 2026 01:00:00 GMT",
       "sentiment": 0.010000000000000009
-    },
-    {
-      "title": "California’s Attorney General Says He Won’t Defend State’s Death Penalty Law",
-      "link": "https://www.wsj.com/us-news/law/californias-attorney-general-says-he-wont-defend-states-death-penalty-law-e549d7e9?mod=rss_usnews",
-      "published": "Thu, 03 Dec 2026 21:49:00 GMT",
-      "sentiment": 0.05000000000000002
     },
     {
       "title": "Can Logging Save the Sierra Nevada? A New Sawmill Aims to Reduce Wildfires",
@@ -127,6 +127,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "Opinion | The Oracle Knew How to Pivot",
+      "link": "https://www.wsj.com/opinion/the-oracle-knew-how-to-pivot-9d7a1b72?mod=rss_usnews",
+      "published": "Sun, 06 Dec 2026 19:59:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Opinion | Congress Can Deliver Affordable Electricity",
+      "link": "https://www.wsj.com/opinion/congress-can-deliver-affordable-electricity-c14d14c0?mod=rss_usnews",
+      "published": "Sun, 06 Dec 2026 19:57:00 GMT",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Opinion | Why Mike Waltz’s Move Makes Sense",
+      "link": "https://www.wsj.com/opinion/why-mike-waltzs-move-makes-sense-366c4d84?mod=rss_usnews",
+      "published": "Sun, 06 Dec 2026 19:57:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Opinion | Transgender Runaway Policy Reaches the Supreme Court",
       "link": "https://www.wsj.com/opinion/transgender-runaway-policy-reaches-the-supreme-court-6688db7d?mod=rss_usnews",
       "published": "Sun, 06 Dec 2026 18:11:00 GMT",
@@ -142,24 +160,6 @@
       "title": "Opinion | JD Vance and the Three Ways He Says Politicians Lie",
       "link": "https://www.wsj.com/opinion/jd-vance-and-the-three-ways-he-says-politicians-lie-bcaad399?mod=rss_usnews",
       "published": "Sun, 06 Dec 2026 18:06:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
-      "link": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_usnews",
-      "published": "Sun, 06 Dec 2026 16:13:00 GMT",
-      "sentiment": -0.25
-    },
-    {
-      "title": "Opinion | Congress Can Make a Deal on Tariffs",
-      "link": "https://www.wsj.com/opinion/congress-can-make-a-deal-on-tariffs-fe7e4772?mod=rss_usnews",
-      "published": "Fri, 04 Dec 2026 22:49:00 GMT",
-      "sentiment": 0.75
-    },
-    {
-      "title": "Opinion | Judge Chuang’s Misguided Sentence for John Bolton",
-      "link": "https://www.wsj.com/opinion/john-bolton-prison-sentence-six-months-theodore-chuang-ae78eef1?mod=rss_usnews",
-      "published": "Fri, 04 Dec 2026 22:42:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -205,16 +205,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "This Small L.A. College Is Pulling Itself Out of an Enrollment Death Spiral",
-      "link": "https://www.wsj.com/us-news/education/this-small-l-a-college-is-pulling-itself-out-of-an-enrollment-death-spiral-33d68302?mod=rss_usnews",
-      "published": "Tue, 01 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "The Hardest Financial Decision in Retirement Isn’t Your Portfolio. It’s Your House.",
       "link": "https://www.wsj.com/finance/investing/retirement-selling-home-80f303bc?mod=rss_usnews",
       "published": "Sun, 06 Dec 2026 01:00:00 GMT",
       "sentiment": 0.215
+    },
+    {
+      "title": "This Small L.A. College Is Pulling Itself Out of an Enrollment Death Spiral",
+      "link": "https://www.wsj.com/us-news/education/this-small-l-a-college-is-pulling-itself-out-of-an-enrollment-death-spiral-33d68302?mod=rss_usnews",
+      "published": "Tue, 01 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Luigi Mangione Says He’s ‘Truly Sorry’ and ‘Not a Hero’ for Insurance CEO Killing",
