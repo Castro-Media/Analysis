@@ -7,22 +7,16 @@
       "sentiment": 0.1090909090909091
     },
     {
-      "title": "ICE facility staffers who call 911 often clueless about emergency details",
-      "link": "https://www.latimes.com/politics/story/2026-12-06/ice-facility-staffers-who-call-911-clueless-about-emergency-details",
+      "title": "Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
+      "link": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.075
+      "sentiment": 0.125
     },
     {
       "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
       "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
       "sentiment": 0.03333333333333334
-    },
-    {
-      "title": "Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
-      "link": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.125
     },
     {
       "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
@@ -35,6 +29,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1925925925925926
+    },
+    {
+      "title": "ICE facility staffers who call 911 often clueless about emergency details",
+      "link": "https://www.latimes.com/politics/story/2026-12-06/ice-facility-staffers-who-call-911-clueless-about-emergency-details",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.075
     },
     {
       "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
@@ -277,6 +277,12 @@
       "sentiment": 0.05
     },
     {
+      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05833333333333334
+    },
+    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -287,12 +293,6 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
-    },
-    {
-      "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05833333333333334
     },
     {
       "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
