@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "title": "Australian journalist wins reinstatement after Christmas trip, secures over A$40,000",
+      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-radio-journalist-returned-from-an-approved-christmas-trip-to-visit-his-elderly-parents-and-found-his-work-accounts-disabled-a-tribunal-ordered-the-abc-to-reinstate-him-and-pay-over-a40000/articleshow/136493980.cms",
+      "published": "2026-12-06T11:04:52+05:30",
+      "sentiment": 0.21666666666666667
+    },
+    {
+      "title": "Red-winged blackbirds in Oregon struck model gopher snakes near their nests more than 80 times",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/red-winged-blackbirds-in-oregon-struck-model-gopher-snakes-near-their-nests-more-than-80-times-but-hit-a-rattlesnake-model-just-once-even-though-rattlesnakes-vanished-from-the-area-more-than-a-century-ago/articleshow/136453371.cms",
+      "published": "2026-12-06T11:03:43+05:30",
+      "sentiment": 0.06190476190476191
+    },
+    {
+      "title": "26 critically endangered Vallarta mud turtles smuggled at Amsterdam airport",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/dutch-customs-found-26-palm-sized-vallarta-mud-turtles-wrapped-in-tape-and-stuffed-in-a-sock-in-a-passengers-luggage-at-schiphol-almost-a-tenth-of-the-fewer-than-300-thought-to-survive-in-the-wild/articleshow/136450568.cms",
+      "published": "2026-12-06T11:02:45+05:30",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Russia unlikely to consider Ukraine peace deal before spring: CIA chief",
+      "link": "https://timesofindia.indiatimes.com/defence/international/russia-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-john-ratcliffe/articleshow/136492275.cms",
+      "published": "2026-12-06T08:25:19+05:30",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Amid US Golden Dome plan, China's 'brazen' space weapon test lifts veil on space warfare",
+      "link": "https://timesofindia.indiatimes.com/world/us/amid-us-golden-dome-plan-chinas-brazen-space-weapon-test-lifts-veil-on-space-warfare/articleshow/136491861.cms",
+      "published": "2026-12-06T07:48:25+05:30",
+      "sentiment": 0.15
+    },
+    {
+      "title": "'Ready, aim, fire!' Inside US army's first firing squad execution since WWII",
+      "link": "https://timesofindia.indiatimes.com/world/us/first-since-wwii-how-14-us-soldiers-carried-out-nidal-hasans-firing-squad-execution/articleshow/136491782.cms",
+      "published": "2026-12-06T07:07:07+05:30",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "'A bare minimum' of $1.5 trillion: Hegseth urges Congress to approve Trump's military budget demand",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-bare-minimum-of-1-5-trillion-hegseth-urges-congress-to-approve-trumps-military-budget-demand/articleshow/136493081.cms",
+      "published": "2026-12-06T10:57:24+05:30",
+      "sentiment": -0.016666666666666666
+    },
+    {
       "title": "Two British suffragettes posted themselves to 10 Downing Street in 1909; officials rejected the 'human letters'",
       "link": "https://timesofindia.indiatimes.com/world/uk/in-1909-two-british-suffragettes-tried-to-post-themselves-to-the-prime-ministers-residence-at-10-downing-street-the-delivery-boy-returned-them-after-officials-refused-to-accept-the-human-parcels/articleshow/136475413.cms",
       "published": "2026-12-06T10:02:00+05:30",
@@ -77,48 +119,6 @@
       "link": "https://timesofindia.indiatimes.com/world/us/indian-man-karanpreet-singh-sentenced-to-66-months-in-us-for-1-6-million-elder-fraud-scam-posed-as-courier-collecting-gold-silver/articleshow/136489135.cms",
       "published": "2026-12-06T01:34:15+05:30",
       "sentiment": 0.0
-    },
-    {
-      "title": "Australian family business faces A$180,000 loss after relying on ChatGPT to challenge fireworks seizure",
-      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-family-business-used-chatgpt-to-challenge-the-seizure-of-a80000-worth-of-fireworks-the-chatbot-supplied-the-wrong-email-address-and-a-commissions-ruling-has-now-left-the-company-facing-losses-of-more-than-a180000/articleshow/136456401.cms",
-      "published": "2026-12-06T05:58:00+05:30",
-      "sentiment": 0.1332070707070707
-    },
-    {
-      "title": "Australian charity buys 129,000-hectare outback station for over $4 million to create wildlife sanctuary; 228 species found on land",
-      "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-conservation-charity-paid-more-than-4-million-for-129000-hectare-wooleen-station-the-former-sheep-and-tourism-property-has-228-wildlife-species-including-five-threatened-and-will-reopen-in-2028/articleshow/136448366.cms",
-      "published": "2026-12-06T05:53:00+05:30",
-      "sentiment": 0.21979166666666666
-    },
-    {
-      "title": "New gravity model eases Hubble tension across 33 measures without dark energy",
-      "link": "https://timesofindia.indiatimes.com/science/space/dark-energy-alternative-new-multi-tier-newtonian-gravity-model-eases-the-hubble-tension-across-33-measurements-but-the-unreviewed-study-still-leans-on-standard-cosmology/articleshow/136473325.cms",
-      "published": "2026-12-06T05:50:00+05:30",
-      "sentiment": -0.004545454545454547
-    },
-    {
-      "title": "Super El Niño threatens Pacific wildlife as thousands of sea lions die",
-      "link": "https://timesofindia.indiatimes.com/science/earth/super-el-nio-raises-fears-of-mass-animal-deaths-across-the-pacific-as-peru-reports-thousands-of-dead-sea-lions-and-seabirds-warming-waters-are-pushing-anchovies-away-leaving-penguins-and-other-animals-struggling-to-find-food/articleshow/136422550.cms",
-      "published": "2026-12-06T05:40:00+05:30",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Florida Burmese python mothers stay with nests for 42 hours after hatching",
-      "link": "https://timesofindia.indiatimes.com/world/us/floridas-wild-burmese-python-mothers-stayed-with-their-nests-after-eggs-began-hatching-researchers-recorded-up-to-42-hours-of-rare-post-hatching-care/articleshow/136417346.cms",
-      "published": "2026-12-06T05:15:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Texas man's 1976 will names four trusts; state's top court reverses ruling favouring his daughter",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-man-wrote-a-will-in-1976-leaving-the-remainder-of-his-estate-to-four-family-trusts-50-years-later-the-states-top-court-has-reversed-an-appeals-court-ruling-that-upheld-an-award-of-the-entire-remainder-to-his-daughter/articleshow/136474809.cms",
-      "published": "2026-12-06T04:58:00+05:30",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Florida turns donated industrial reels into offshore reefs to create new marine habitats",
-      "link": "https://timesofindia.indiatimes.com/science/nature/florida-has-turned-donated-industrial-reels-weighing-several-thousand-pounds-each-into-offshore-artificial-reefs-connecting-at-least-four-of-the-giant-structures-at-each-site-to-create-new-marine-habitats/articleshow/136448219.cms",
-      "published": "2026-12-06T04:55:00+05:30",
-      "sentiment": 0.03580705009276438
     }
   ]
 }
