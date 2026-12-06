@@ -9,7 +9,7 @@ folder: news-economy-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-06T10:55
+last_fetched: 2026-12-06T12:55
 description: Economic News from the New York Times
 link: https://www.nytimes.com
 ---
