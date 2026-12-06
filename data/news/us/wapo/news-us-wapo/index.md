@@ -9,7 +9,7 @@ folder: news-us-wapo
 url: http://feeds.washingtonpost.com/rss/national
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-05T23:54
+last_fetched: 2026-12-06T01:00
 description: US News from the Washington Post
 link: https://www.washingtonpost.com
 ---
