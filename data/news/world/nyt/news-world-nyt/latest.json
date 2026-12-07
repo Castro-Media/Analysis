@@ -1,15 +1,21 @@
 {
   "entries": [
     {
-      "title": "Gadi Eisenkot Says He Is Ready to Form Government in Israel",
-      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government",
-      "published": "Sun, 06 Dec 2026 22:54:45 +0000",
-      "sentiment": 0.34545454545454546
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "published": "Sun, 06 Dec 2026 23:34:57 +0000",
+      "sentiment": 0.11212121212121212
+    },
+    {
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "published": "Sun, 06 Dec 2026 23:09:18 +0000",
+      "sentiment": 0.06666666666666668
     },
     {
       "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
       "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-      "published": "Sun, 06 Dec 2026 22:53:00 +0000",
+      "published": "Sun, 06 Dec 2026 23:01:32 +0000",
       "sentiment": -0.25
     },
     {
@@ -79,12 +85,6 @@
       "sentiment": -0.024999999999999994
     },
     {
-      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-      "published": "Fri, 04 Dec 2026 20:17:51 +0000",
-      "sentiment": 0.05
-    },
-    {
       "title": "Breaking Ukraine’s Will",
       "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
       "published": "Sun, 06 Dec 2026 20:41:31 +0000",
@@ -149,6 +149,12 @@
       "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
       "published": "Sat, 05 Dec 2026 04:33:16 +0000",
       "sentiment": -0.5
+    },
+    {
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "published": "Fri, 04 Dec 2026 20:17:51 +0000",
+      "sentiment": 0.05
     },
     {
       "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
@@ -335,18 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
       "published": "Thu, 03 Dec 2026 07:33:10 +0000",
       "sentiment": 0.075
-    },
-    {
-      "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
-      "published": "Wed, 02 Dec 2026 19:15:37 +0000",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-      "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-      "published": "Thu, 03 Dec 2026 19:21:14 +0000",
-      "sentiment": 0.22499999999999998
     }
   ]
 }
