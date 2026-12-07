@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:41:00 GMT",
+      "sentiment": 0.3
+    },
+    {
+      "title": "SpaceX, Tesla Call Off Talks Toward Largest Merger in History",
+      "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:40:00 GMT",
+      "sentiment": -0.20833333333333334
+    },
+    {
+      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
+      "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:19:00 GMT",
+      "sentiment": -0.06666666666666667
+    },
+    {
+      "title": "Film Studio Behind Elizabeth Holmes Movie Secures $5 Billion Valuation",
+      "link": "https://www.wsj.com/business/media/a24-valuation-film-studio-4efb868c?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.13333333333333336
+    },
+    {
       "title": "Alphabet’s Wing Drone-Delivery Service Expands Partnership With DoorDash",
       "link": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 11:00:00 GMT",
@@ -11,30 +35,6 @@
       "link": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 10:58:00 GMT",
       "sentiment": -0.025
-    },
-    {
-      "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
-      "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 01:00:00 GMT",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
-      "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 06 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
-      "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 06 Dec 2026 10:30:00 GMT",
-      "sentiment": -0.13333333333333333
-    },
-    {
-      "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
-      "link": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 06 Dec 2026 03:43:00 GMT",
-      "sentiment": 0.06818181818181818
     },
     {
       "title": "Warburg Pincus Withdraws $1.5 Billion Offer for Australia’s Ingenia",
@@ -67,12 +67,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Glencore Lifts Earnings View for Trading Unit on Boost from Volatile Energy Market",
-      "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 11:51:00 GMT",
-      "sentiment": -0.16666666666666666
-    },
-    {
       "title": "Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.",
       "link": "https://www.wsj.com/business/retail/retailers-want-to-sell-more-hanukkah-gifts-they-need-to-stop-making-mistakes-c5cc5293?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 20:45:00 GMT",
@@ -97,6 +91,12 @@
       "sentiment": 0.4666666666666667
     },
     {
+      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
+      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 22:18:00 GMT",
+      "sentiment": 0.18125
+    },
+    {
       "title": "LG Energy Partly Resumes Production After Cyberattack",
       "link": "https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 08:51:00 GMT",
@@ -109,12 +109,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 22:18:00 GMT",
-      "sentiment": 0.18125
-    },
-    {
       "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
       "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 18:10:00 GMT",
@@ -125,6 +119,18 @@
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-278da403?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 17:30:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Hormel Struggles to Capitalize on Protein Craze",
+      "link": "https://www.wsj.com/business/earnings/hormel-revenue-declines-on-lower-commodity-meat-sales-ad8e67ec?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 15:40:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+      "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.05
     },
     {
       "title": "Inside Ford’s Quest to Fix Its Terrible Quality Control Issues",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 18:22:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "The Unexpected Afterlife of EV Batteries",
-      "link": "https://www.wsj.com/business/autos/electric-vehicle-battery-reuse-recycle-72d50801?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.2
     },
     {
       "title": "Opinion | Congress Can Deliver Affordable Electricity",
@@ -193,6 +193,12 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "Glencore Lifts Earnings View for Trading Unit on Boost From Volatile Energy Market",
+      "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:32:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 11:23:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 21:57:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 20:35:00 GMT",
-      "sentiment": -0.057499999999999996
     },
     {
       "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
@@ -253,6 +253,18 @@
       "sentiment": 0.5
     },
     {
+      "title": "Regulators and CEO Summits Kick Off With Eye Toward 2027",
+      "link": "https://www.wsj.com/cfo-journal/regulators-and-ceo-summits-kick-off-with-eye-toward-2027-f3288f29?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:03:00 GMT",
+      "sentiment": -0.025
+    },
+    {
+      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+      "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 06 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.13333333333333333
+    },
+    {
       "title": "Seven Favorite Leadership Quotes From Warren Buffett",
       "link": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 12:00:00 GMT",
@@ -269,18 +281,6 @@
       "link": "https://www.wsj.com/business/ceos-are-getting-older-does-it-matter-65338121?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 11:08:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "The CFO Who Restored AT&T’s Credibility on Wall Street",
-      "link": "https://www.wsj.com/cfo-journal/the-cfo-who-restored-at-ts-credibility-on-wall-street-ba6cff17?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Cleveland-Cliffs CEO Goncalves to Be Succeeded by Son, Become Executive Chairman",
-      "link": "https://www.wsj.com/business/c-suite/cleveland-cliffs-ceo-goncalves-to-be-succeeded-by-son-become-executive-chairman-d3107af6?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 23:04:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -343,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Ford’s Quality Problems Spur High Stakes Overhaul",
+      "link": "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:15:00 GMT",
+      "sentiment": 0.04693602693602694
+    },
+    {
       "title": "Customs Cracks Down at the Border, Rattling U.S. Importers",
       "link": "https://www.wsj.com/logistics-report/customs-cracks-down-at-the-border-rattling-u-s-importers-6b4ba5be?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 17:00:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/plan-to-curb-emissions-from-shipping-is-delayed-again-5445387c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 02 Dec 2026 11:51:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Copper Trade Flow Flips to China From U.S.",
-      "link": "https://www.wsj.com/logistics-report/copper-trade-flow-flips-to-china-from-u-s-d0f16d0a?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 01 Dec 2026 12:10:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
@@ -433,6 +433,18 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
+      "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 06 Dec 2026 16:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+      "link": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 06 Dec 2026 03:43:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow",
       "link": "https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 20:00:00 GMT",
@@ -449,18 +461,6 @@
       "link": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 10:30:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Nvidia Should Not Be Too Big to Fail",
-      "link": "https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 05 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 05 Dec 2026 01:19:00 GMT",
-      "sentiment": -0.171875
     },
     {
       "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
