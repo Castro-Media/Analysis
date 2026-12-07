@@ -9,7 +9,7 @@ folder: latimes-us
 url: https://www.latimes.com/local/rss2.0.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-07T05:54
+last_fetched: 2026-12-07T07:04
 description: US News from the Los Angeles Times
 link: https://www.latimes.com
 ---
