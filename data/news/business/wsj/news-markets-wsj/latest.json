@@ -7,6 +7,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
+      "link": "https://www.wsj.com/finance/banking/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
+      "published": "Mon, 07 Dec 2026 16:04:00 GMT",
+      "sentiment": -0.09166666666666667
+    },
+    {
       "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
       "link": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 11:22:00 GMT",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
       "published": "Sun, 06 Dec 2026 15:00:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Experienced Workers Are Winning in America’s AI Economy",
-      "link": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
-      "published": "Sun, 06 Dec 2026 11:52:00 GMT",
-      "sentiment": 0.225
     },
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -103,16 +103,16 @@
       "sentiment": -0.033333333333333326
     },
     {
+      "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+      "link": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=rss_markets_main",
+      "published": "Mon, 07 Dec 2026 15:09:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
       "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 14:05:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "CoreWeave Seeks Nearly $3 Billion in Stock-and-Warrant Offering",
-      "link": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 14:02:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Technology Is Enabling an Always-On Economy",
@@ -133,10 +133,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Stocks Mixed, Tesla Shares Slide After SpaceX Merger Talks End",
+      "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 14:50:00 GMT",
-      "sentiment": 0.25
+      "sentiment": 0.0
     },
     {
       "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
@@ -199,6 +199,18 @@
       "sentiment": 0.5583333333333333
     },
     {
+      "title": "Natural Gas Falls as Traders Evaluate Weather Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+      "published": "Mon, 07 Dec 2026 15:29:00 GMT",
+      "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "Gold Remains Above $3,800 an Ounce, With Fed Meeting in Focus",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
+      "published": "Mon, 07 Dec 2026 15:21:00 GMT",
+      "sentiment": 0.11221590909090909
+    },
+    {
       "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 12:56:00 GMT",
@@ -211,28 +223,16 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "Gold Above $3,800 an Ounce Ahead of Fed Meeting",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-assess-outlook-for-u-s-monetary-policy-63f5b66b?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 08:48:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "European Gas Prices Fall on Higher U.S. Supplies",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 08:45:00 GMT",
-      "sentiment": 0.08333333333333333
-    },
-    {
       "title": "Oil Flat; Risk-Off Tone Likely Weighing on Sentiment",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-risk-off-tone-likely-weighing-on-sentiment-12ba90fe?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 00:55:00 GMT",
       "sentiment": -0.0125
     },
     {
-      "title": "Sterling’s Main Influences Likely U.S. Fed Rate Meeting, Global Risk Tone",
+      "title": "Dollar Expected to Lose Steam",
       "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 11:44:00 GMT",
-      "sentiment": 0.18666666666666665
+      "published": "Mon, 07 Dec 2026 15:29:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
@@ -289,6 +289,12 @@
       "sentiment": -0.07500000000000001
     },
     {
+      "title": "Experienced Workers Are Winning in America’s AI Economy",
+      "link": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
+      "published": "Sun, 06 Dec 2026 11:52:00 GMT",
+      "sentiment": 0.225
+    },
+    {
       "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
       "link": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
       "published": "Sun, 06 Dec 2026 10:30:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/investing/warren-buffett-berkshire-hathaway-quotes-quiz-06468644?mod=rss_markets_main",
       "published": "Sun, 06 Dec 2026 00:00:00 GMT",
       "sentiment": 0.12
-    },
-    {
-      "title": "Bank of America Investors Privately Question CEO’s Future",
-      "link": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?mod=rss_markets_main",
-      "published": "Sat, 05 Dec 2026 11:56:00 GMT",
-      "sentiment": -0.013888888888888888
     },
     {
       "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",

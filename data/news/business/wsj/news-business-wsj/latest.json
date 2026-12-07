@@ -3,7 +3,7 @@
     {
       "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
       "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 14:30:00 GMT",
+      "published": "Mon, 07 Dec 2026 15:54:00 GMT",
       "sentiment": -0.20833333333333334
     },
     {
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+      "link": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 15:09:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "Retailers Want to Sell More Hanukkah Gifts. They Need to Stop Making Mistakes.",
       "link": "https://www.wsj.com/business/retail/retailers-want-to-sell-more-hanukkah-gifts-they-need-to-stop-making-mistakes-c5cc5293?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 20:45:00 GMT",
@@ -91,12 +97,6 @@
       "sentiment": 0.4666666666666667
     },
     {
-      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 22:18:00 GMT",
-      "sentiment": 0.18125
-    },
-    {
       "title": "LG Energy Partly Resumes Production After Cyberattack",
       "link": "https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 08:51:00 GMT",
@@ -107,6 +107,12 @@
       "link": "https://www.wsj.com/business/earnings/swiss-re-expects-profit-to-fall-next-year-on-pricing-pressures-e981bc25?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 09:22:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
+      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 22:18:00 GMT",
+      "sentiment": 0.18125
     },
     {
       "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
@@ -121,10 +127,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Hormel Struggles to Capitalize on Protein Craze",
-      "link": "https://www.wsj.com/business/earnings/hormel-revenue-declines-on-lower-commodity-meat-sales-ad8e67ec?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 15:40:00 GMT",
-      "sentiment": 0.0
+      "title": "Energy Bill Divides Environmental and Industry Groups",
+      "link": "https://www.wsj.com/pro/business-resilience/energy-bill-divides-environmental-and-industry-groups-18de9ac5?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 16:10:00 GMT",
+      "sentiment": 0.1
     },
     {
       "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 18:39:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
-      "link": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 18:22:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "Opinion | Congress Can Deliver Affordable Electricity",
@@ -211,16 +211,16 @@
       "sentiment": 0.5
     },
     {
-      "title": "European Gas Prices Fall on Higher U.S. Supplies",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 08:45:00 GMT",
-      "sentiment": 0.08333333333333333
-    },
-    {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 21:57:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 20:35:00 GMT",
+      "sentiment": -0.057499999999999996
     },
     {
       "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
@@ -463,16 +463,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
-      "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 01:00:00 GMT",
-      "sentiment": -0.05
-    },
-    {
       "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
       "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 13:57:00 GMT",
       "sentiment": -0.06666666666666667
+    },
+    {
+      "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+      "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.05
     },
     {
       "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
@@ -481,16 +481,16 @@
       "sentiment": 0.5
     },
     {
+      "title": "Film Studio Behind Elizabeth Holmes Movie Secures $5 Billion Valuation",
+      "link": "https://www.wsj.com/business/media/a24-valuation-film-studio-4efb868c?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.13333333333333336
+    },
+    {
       "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
       "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 01:19:00 GMT",
       "sentiment": -0.171875
-    },
-    {
-      "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow",
-      "link": "https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 05 Dec 2026 20:00:00 GMT",
-      "sentiment": -0.25056818181818186
     },
     {
       "title": "Best Small-Business Loans in December 2026",
