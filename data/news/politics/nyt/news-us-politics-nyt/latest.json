@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+      "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+      "link": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+      "published": "Mon, 07 Dec 2026 22:16:39 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+      "link": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+      "published": "Mon, 07 Dec 2026 22:00:34 +0000",
+      "sentiment": -0.28750000000000003
+    },
+    {
+      "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
       "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
       "published": "Mon, 07 Dec 2026 21:42:39 +0000",
-      "sentiment": -0.08240740740740742
+      "sentiment": -0.061111111111111116
     },
     {
       "title": "Torture Ruling in Sept. 11 Case Is Overturned",
@@ -107,18 +119,6 @@
       "link": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
       "published": "Sun, 06 Dec 2026 18:21:58 +0000",
       "sentiment": 0.1331709956709957
-    },
-    {
-      "title": "A Timeline of Chuck Schumer’s Long Political Career",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
-      "published": "Sun, 06 Dec 2026 22:43:12 +0000",
-      "sentiment": 0.09772727272727272
-    },
-    {
-      "title": "Chuck Schumer, Senate Democratic Leader, Won’t Seek Re-Election in 2028, Ending a Nearly Half-Century Run",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-      "published": "Sun, 06 Dec 2026 20:34:44 +0000",
-      "sentiment": 0.20909090909090908
     }
   ]
 }
