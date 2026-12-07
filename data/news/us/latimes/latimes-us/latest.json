@@ -97,16 +97,16 @@
       "sentiment": 0.03928571428571429
     },
     {
-      "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
-      "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03125
-    },
-    {
       "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
       "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": -0.0625
+    },
+    {
+      "title": "Anti-immigrant crimes increased sharply in L.A. County last year",
+      "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03125
     },
     {
       "title": "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County",
@@ -181,16 +181,16 @@
       "sentiment": -0.24444444444444446
     },
     {
-      "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
-      "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
-      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.04177489177489177
-    },
-    {
       "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
       "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
       "published": "Fri, 4 Dec 2026 11:00:00 GMT",
       "sentiment": 0.033333333333333326
+    },
+    {
+      "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
+      "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
+      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.04177489177489177
     },
     {
       "title": "Plan to turn famous horse racetrack into park approved by state board",
@@ -295,12 +295,6 @@
       "sentiment": 0.05
     },
     {
-      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.19523809523809524
-    },
-    {
       "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
       "link": "https://www.latimes.com/environment/story/2026-12-03/extreme-storm-record-rainfall",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -317,6 +311,12 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
+    },
+    {
+      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.19523809523809524
     },
     {
       "title": "LAFD rebukes L.A. River rafter after rescue effort amid storm, says investigation underway",
