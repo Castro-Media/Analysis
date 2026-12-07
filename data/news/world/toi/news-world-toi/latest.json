@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "title": "NYC jogger Katie Suarez's murder: Accused cop says 'I did what I did' moments before his lawyer entered a not guilty plea",
+      "link": "https://timesofindia.indiatimes.com/world/us/nyc-jogger-katie-suarezs-murder-accused-cop-says-i-did-what-i-did-moments-before-his-lawyer-entered-a-not-guilty-plea/articleshow/136541229.cms",
+      "published": "2026-12-08T01:35:10+05:30",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Terry Fox's foundation gets record C$25m gift, matched by Canadian government after 46 years",
+      "link": "https://timesofindia.indiatimes.com/world/canada/in-1980-terry-fox-began-running-across-canada-to-raise-money-for-cancer-research-46-years-later-the-foundation-bearing-his-name-has-received-a-record-c25-million-gift-matched-by-the-federal-government/articleshow/136523651.cms",
+      "published": "2026-12-08T01:56:00+05:30",
+      "sentiment": 0.32
+    },
+    {
+      "title": "Archaeologists digging through 5 mts of debris have found the real burial chamber of pharaoh Sahura",
+      "link": "https://timesofindia.indiatimes.com/science/archaeology/archaeologists-digging-through-5-metres-of-debris-and-an-80-tonne-stone-beam-inside-a-4400-year-old-egyptian-pyramid-have-found-the-real-burial-chamber-of-pharaoh-sahura-overturning-a-190-year-old-belief/articleshow/136522596.cms",
+      "published": "2026-12-08T01:53:00+05:30",
+      "sentiment": 0.18333333333333335
+    },
+    {
+      "title": "20-year-old skips university to build six-figure dog-walking business",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-20-year-old-british-woman-skipped-university-and-turned-dog-walking-into-a-six-figure-business-a-hobby-she-started-at-16-grew-into-a-company-with-expansion-plans/articleshow/136517697.cms",
+      "published": "2026-12-08T01:50:00+05:30",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Texas lottery winner hid $760,000 payout, allowing uncle to withdraw $380,000; wife gets 79.67% of assets",
+      "link": "https://timesofindia.indiatimes.com/world/us/texas-man-won-1-million-in-the-lottery-hid-the-760000-payout-in-a-separate-bank-account-and-let-his-uncle-withdraw-380000-a-divorce-court-awarded-his-wife-79-67-of-their-marital-assets/articleshow/136540883.cms",
+      "published": "2026-12-08T01:06:06+05:30",
+      "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "From fewer than 30 to over 400: Rare Vancouver Island marmots found in another new colony",
+      "link": "https://timesofindia.indiatimes.com/science/wildlife/in-2003-fewer-than-30-vancouver-island-marmots-remained-in-the-wild-conservation-efforts-have-helped-their-numbers-recover-to-hundreds-and-researchers-have-now-reported-another-unexpected-colony/articleshow/136523044.cms",
+      "published": "2026-12-08T01:09:51+05:30",
+      "sentiment": 0.1555871212121212
+    },
+    {
+      "title": "In 2023, Oregon college bought a vacant post office dating back to 1917; new $1 million grant",
+      "link": "https://timesofindia.indiatimes.com/world/us/in-2023-an-oregon-college-bought-a-vacant-post-office-dating-back-to-1917-a-new-1-million-grant-will-help-turn-the-historic-building-into-37-affordable-housing-units-for-students-and-their-families/articleshow/136519685.cms",
+      "published": "2026-12-08T01:09:46+05:30",
+      "sentiment": -0.052727272727272734
+    },
+    {
+      "title": "Nasa's Curiosity rover crushes a rock, revealing Mars' first pure sulphur crystals",
+      "link": "https://timesofindia.indiatimes.com/science/space/nasas-curiosity-rover-accidentally-crushed-a-rock-on-mars-and-uncovered-pure-sulphur-crystals-never-detected-on-the-planet-before-leaving-scientists-puzzled/articleshow/136520048.cms",
+      "published": "2026-12-08T01:05:42+05:30",
+      "sentiment": 0.15476190476190477
+    },
+    {
+      "title": "Quote of the day by Liam Neeson: \"It's funny, but you get to a time in your life when you think you have all the friends you will ever have\"",
+      "link": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-liam-neeson-its-funny-but-you-get-to-a-time-in-your-life-when-you-think-you-have-all-the-friends-you-will-ever-have-a-lesson-on-friendship-ageing-and-keeping-doors-open/articleshow/136537498.cms",
+      "published": "2026-12-08T00:01:00+05:30",
+      "sentiment": 0.10143097643097643
+    },
+    {
+      "title": "Pennsylvania neighbour loses claim to grass beyond fence after decades-long property dispute",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-fence-stood-10-feet-inside-the-boundary-of-a-pennsylvania-estate-prompting-a-neighbour-to-claim-ownership-of-the-grass-beyond-it-decades-of-property-and-lawn-mowing-history-helped-judges-reject-his-claim/articleshow/136540365.cms",
+      "published": "2026-12-08T00:44:36+05:30",
+      "sentiment": 0.013541666666666664
+    },
+    {
+      "title": "NRI visiting Mumbai from US shocked by food, property prices; says never imagined cost of living would become a major concern for Indians planning to move back",
+      "link": "https://timesofindia.indiatimes.com/world/us/nri-visiting-mumbai-from-us-shocked-by-food-property-prices-says-never-imagined-cost-of-living-would-become-a-major-concern-for-indians-planning-to-move-back/articleshow/136540575.cms",
+      "published": "2026-12-08T00:39:52+05:30",
+      "sentiment": -0.159375
+    },
+    {
+      "title": "All three Indians accused of stabbing another Indian in London get conditional bail",
+      "link": "https://timesofindia.indiatimes.com/world/uk/all-three-indians-accused-of-stabbing-another-indian-in-london-get-conditional-bail/articleshow/136540565.cms",
+      "published": "2026-12-08T00:33:11+05:30",
+      "sentiment": -0.21785714285714283
+    },
+    {
+      "title": "Michigan man wins fresh hearing over $150,000 he gave woman during their divorces",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-man-gave-a-woman-140000-in-five-weeks-while-both-were-going-through-divorces-she-said-the-money-was-a-gift-he-claimed-it-was-a-loan-and-judges-later-revived-his-case-over-150000-in-payments/articleshow/136540249.cms",
+      "published": "2026-12-08T00:18:03+05:30",
+      "sentiment": 0.19
+    },
+    {
       "title": "Stonehenge to host legal weddings for first time, with couples paying nearly £15,000",
       "link": "https://timesofindia.indiatimes.com/world/uk/britains-prehistoric-stonehenge-monument-has-received-a-licence-for-legal-weddings-for-the-first-time-with-couples-able-to-marry-inside-the-stone-circle-from-may-2027-at-a-cost-of-nearly-15000/articleshow/136537690.cms",
       "published": "2026-12-08T00:08:43+05:30",
@@ -41,84 +119,6 @@
       "link": "https://timesofindia.indiatimes.com/world/us/in-2023-a-vermont-couple-bought-a-farm-to-retire-there-a-neighbour-demanded-payment-to-let-them-use-a-private-road-to-reach-their-home-but-the-states-top-court-ruled-he-had-no-right-to-enforce-the-restriction/articleshow/136536157.cms",
       "published": "2026-12-07T22:42:36+05:30",
       "sentiment": 0.159375
-    },
-    {
-      "title": "New York publisher to refund seniors billed $49.68 for books advertised as free",
-      "link": "https://timesofindia.indiatimes.com/world/us/new-york-seniors-who-thought-they-were-receiving-free-books-faced-bills-of-49-68-and-demands-for-late-payments-a-state-settlement-requires-the-publisher-to-issue-eligible-refunds-and-pay-a-23500-penalty/articleshow/136537471.cms",
-      "published": "2026-12-07T22:50:18+05:30",
-      "sentiment": 0.1447811447811448
-    },
-    {
-      "title": "On November 30, 1876, Heinrich Schliemann unearthed a gold funerary mask at Mycenae",
-      "link": "https://timesofindia.indiatimes.com/science/archaeology/on-november-30-1876-heinrich-schliemann-unearthed-a-gold-funerary-mask-at-mycenae-that-became-associated-with-king-agamemnon-150-years-later-experts-date-it-to-centuries-before-the-trojan-war/articleshow/136507328.cms",
-      "published": "2026-12-07T23:05:09+05:30",
-      "sentiment": 0.17272727272727273
-    },
-    {
-      "title": "Palm Beach County voters backed a $12.7 million land purchase in 1996",
-      "link": "https://timesofindia.indiatimes.com/science/nature/palm-beach-county-voters-backed-a-12-7-million-land-purchase-in-1996-30-years-later-an-anonymous-donor-has-helped-secure-additional-permanent-legal-protection-for-12086-acres-of-wetlands-and-wildlife-habitat/articleshow/136515816.cms",
-      "published": "2026-12-07T23:05:00+05:30",
-      "sentiment": 0.24000000000000005
-    },
-    {
-      "title": "What is 'Canadian Covid': Nickname of new variant draws backlash as experts say misleading label could fuel fear",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/what-is-canadian-covid-nickname-of-new-variant-draws-backlash-as-experts-say-misleading-label-could-fuel-fear/articleshow/136537702.cms",
-      "published": "2026-12-07T22:56:55+05:30",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Quote of the day by Liam Neeson: \"It's funny, but you get to a time in your life when you think you have all the friends you will ever have\"",
-      "link": "https://timesofindia.indiatimes.com/world/us/quote-of-the-day-by-liam-neeson-its-funny-but-you-get-to-a-time-in-your-life-when-you-think-you-have-all-the-friends-you-will-ever-have-a-lesson-on-friendship-ageing-and-keeping-doors-open/articleshow/136537498.cms",
-      "published": "2026-12-08T00:01:00+05:30",
-      "sentiment": 0.10143097643097643
-    },
-    {
-      "title": "Tanker with 23 Indian nationals struck off UAE's Khor Fakkan",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/tanker-with-23-indian-nationals-struck-off-uaes-khor-fakkan-all-safe/articleshow/136537397.cms",
-      "published": "2026-12-07T22:46:59+05:30",
-      "sentiment": -0.2333333333333333
-    },
-    {
-      "title": "British table football world champion detained by ICE in US; family accuses UK govt of lack of support",
-      "link": "https://timesofindia.indiatimes.com/world/uk/british-table-football-world-champion-detained-by-ice-in-us-family-accuses-uk-govt-of-lack-of-support/articleshow/136537638.cms",
-      "published": "2026-12-07T22:56:45+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Australian bank held $47,300 for two years; ombudsman orders $3,000 compensation",
-      "link": "https://timesofindia.indiatimes.com/world/australia/australian-bank-held-nearly-47300-in-customer-funds-for-almost-two-years-ombudsman-orders-3000-compensation/articleshow/136528362.cms",
-      "published": "2026-12-07T22:30:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Kentucky court rejects mother's plea to cancel $13,153 child support arrears despite shared custody",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-kentucky-mother-stopped-paying-1879-a-month-in-child-support-as-shared-parenting-resumed-an-appeals-court-has-upheld-a-13153-arrears-order-because-she-did-not-formally-seek-to-end-the-payments-in-time/articleshow/136536584.cms",
-      "published": "2026-12-07T22:21:58+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "North Dakota man loses appeal to redirect late sister's inheritance to his own children",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-north-dakota-mother-left-her-estate-equally-to-her-son-and-daughter-after-his-sister-died-the-son-sought-to-redirect-her-share-to-his-own-children-but-the-states-top-court-dismissed-his-appeal/articleshow/136535292.cms",
-      "published": "2026-12-07T21:59:58+05:30",
-      "sentiment": -0.019999999999999997
-    },
-    {
-      "title": "Kentucky man who quit $120,000 job to raise kids faces fresh review of $19m divorce split",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-kentucky-man-quit-his-120000-a-year-job-to-raise-his-children-while-his-wife-rose-to-a-top-finance-role-judges-have-ordered-a-fresh-review-of-their-19-million-divorce-estate-and-his-15000-monthly-support/articleshow/136534905.cms",
-      "published": "2026-12-07T21:21:48+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "London landlord Harbhajan Singh Sangha fined £175,697 for renting out garden shack at £750 a month",
-      "link": "https://timesofindia.indiatimes.com/world/uk/london-landlord-harbhajan-singh-sangha-ordered-to-pay-175697-for-renting-out-garden-shack-at-750-a-month-despite-council-order-to-stop-court-warns-he-could-be-jailed-if-he-fails-to-pay/articleshow/136535742.cms",
-      "published": "2026-12-07T21:53:47+05:30",
-      "sentiment": -0.0125
-    },
-    {
-      "title": "‘Where’s my money?’: Mother tried to protect daughter's inheritance, but estate plan tore family apart",
-      "link": "https://timesofindia.indiatimes.com/world/us/wheres-my-money-mother-wanted-to-protect-daughters-inheritance-but-her-estate-plan-led-to-family-fallout-son-reveals-how-a-dispute-over-the-house-and-annuities-estranged-him-from-sister/articleshow/136534363.cms",
-      "published": "2026-12-07T20:54:00+05:30",
-      "sentiment": -0.03333333333333333
     }
   ]
 }
