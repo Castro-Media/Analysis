@@ -1,16 +1,22 @@
 {
   "entries": [
     {
+      "title": "Technology Is Enabling an Always-On Economy",
+      "link": "https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 13:30:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+      "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 13:29:00 GMT",
+      "sentiment": -0.20833333333333334
+    },
+    {
       "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 12:41:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "SpaceX, Tesla Call Off Talks Toward Largest Merger in History",
-      "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 12:40:00 GMT",
-      "sentiment": -0.20833333333333334
     },
     {
       "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 11:00:00 GMT",
       "sentiment": -0.125
-    },
-    {
-      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
-      "link": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 10:58:00 GMT",
-      "sentiment": -0.025
     },
     {
       "title": "Warburg Pincus Withdraws $1.5 Billion Offer for Australia’s Ingenia",
@@ -193,6 +193,12 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:56:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Glencore Lifts Earnings View for Trading Unit on Boost From Volatile Energy Market",
       "link": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 12:32:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 08:45:00 GMT",
       "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 06:51:00 GMT",
-      "sentiment": 0.13333333333333333
     },
     {
       "title": "Energy & Utilities Roundup: Market Talk",
@@ -433,6 +433,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "Nvidia Raised Doubts but Bayer Shows Flat Structures Work",
+      "link": "https://www.wsj.com/business/nvidia-raised-doubts-but-bayer-shows-flat-structures-work-b9003f38?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 10:58:00 GMT",
+      "sentiment": -0.025
+    },
+    {
       "title": "Buffett Set the Model for Billionaire Giving. A Growing Wealth Gap Is Testing It.",
       "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=pls_whats_news_us_business_f",
       "published": "Sun, 06 Dec 2026 16:00:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
-      "link": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 05 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
       "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 01:00:00 GMT",
@@ -481,16 +481,16 @@
       "sentiment": -0.171875
     },
     {
+      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
+      "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:19:00 GMT",
+      "sentiment": -0.06666666666666667
+    },
+    {
       "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow",
       "link": "https://www.wsj.com/lifestyle/travel/the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-ca86a527?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 20:00:00 GMT",
       "sentiment": -0.25056818181818186
-    },
-    {
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "link": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 16:59:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Best Small-Business Loans in December 2026",
