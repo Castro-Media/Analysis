@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+      "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+      "published": "Mon, 07 Dec 2026 05:01:16 +0000",
+      "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "India’s Quota for Women in Parliament to Test History of Inequality",
+      "link": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+      "published": "Mon, 07 Dec 2026 05:44:18 +0000",
+      "sentiment": 0.1590909090909091
+    },
+    {
+      "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
+      "link": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+      "published": "Mon, 07 Dec 2026 05:01:07 +0000",
+      "sentiment": 0.06666666666666667
+    },
+    {
+      "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
+      "link": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+      "published": "Mon, 07 Dec 2026 05:04:36 +0000",
+      "sentiment": -0.049999999999999996
+    },
+    {
       "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
       "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
       "published": "Sun, 06 Dec 2026 23:34:57 +0000",
@@ -59,54 +83,6 @@
       "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
       "published": "Sat, 05 Dec 2026 09:55:43 +0000",
       "sentiment": 0.2
-    },
-    {
-      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
-      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-      "published": "Sat, 05 Dec 2026 22:08:11 +0000",
-      "sentiment": -0.12222222222222223
-    },
-    {
-      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
-      "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-      "published": "Sat, 05 Dec 2026 05:01:19 +0000",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
-      "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-      "published": "Sat, 05 Dec 2026 15:10:29 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
-      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
-      "published": "Sat, 05 Dec 2026 00:49:20 +0000",
-      "sentiment": -0.024999999999999994
-    },
-    {
-      "title": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-      "published": "Mon, 07 Dec 2026 05:04:36 +0000",
-      "sentiment": -0.049999999999999996
-    },
-    {
-      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
-      "published": "Mon, 07 Dec 2026 05:01:16 +0000",
-      "sentiment": 0.13333333333333333
-    },
-    {
-      "title": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
-      "published": "Mon, 07 Dec 2026 05:01:07 +0000",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "India’s Quota for Women in Parliament to Test History of Inequality",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-      "published": "Mon, 07 Dec 2026 05:44:18 +0000",
-      "sentiment": 0.1590909090909091
     },
     {
       "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
@@ -175,6 +151,24 @@
       "sentiment": 0.18452380952380956
     },
     {
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "link": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "published": "Sat, 05 Dec 2026 05:01:19 +0000",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "link": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+      "published": "Sat, 05 Dec 2026 15:10:29 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "published": "Sat, 05 Dec 2026 22:08:11 +0000",
+      "sentiment": -0.12222222222222223
+    },
+    {
       "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
       "link": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
       "published": "Sat, 05 Dec 2026 04:33:16 +0000",
@@ -191,6 +185,12 @@
       "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
       "published": "Fri, 04 Dec 2026 17:47:35 +0000",
       "sentiment": 0.05606060606060606
+    },
+    {
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "published": "Sat, 05 Dec 2026 00:49:20 +0000",
+      "sentiment": -0.024999999999999994
     },
     {
       "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
