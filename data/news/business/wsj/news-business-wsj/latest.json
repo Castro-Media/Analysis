@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "EEOC Scraps Company Race and Sex Reporting Rules",
+      "link": "https://www.wsj.com/business/eeoc-scraps-company-race-and-sex-reporting-rules-76d6e57f?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 21:52:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
       "link": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 19:57:00 GMT",
@@ -31,12 +37,6 @@
       "sentiment": 0.1
     },
     {
-      "title": "How CEOs Should Define Geopolitical Risk Now",
-      "link": "https://www.wsj.com/articles/how-ceos-should-define-geopolitical-risk-now-5730c611?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed",
       "link": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 15:23:00 GMT",
@@ -65,6 +65,12 @@
       "link": "https://www.wsj.com/business/energy-oil/core-main-to-acquire-harrington-process-solutions-for-2-05-billion-c524f35c?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 13:24:00 GMT",
       "sentiment": 0.4083333333333333
+    },
+    {
+      "title": "Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales",
+      "link": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 21:44:00 GMT",
+      "sentiment": 0.35
     },
     {
       "title": "Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities",
@@ -121,12 +127,6 @@
       "sentiment": -0.3
     },
     {
-      "title": "LG Energy Partly Resumes Production After Cyberattack",
-      "link": "https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 08:51:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "AI Data Centers Are Starving Carmakers of Chips",
       "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 01:00:00 GMT",
@@ -145,16 +145,16 @@
       "sentiment": 0.1
     },
     {
+      "title": "LG Energy Partly Resumes Production After Cyberattack",
+      "link": "https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 08:51:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
       "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 01:00:00 GMT",
       "sentiment": -0.05
-    },
-    {
-      "title": "Inside Ford’s Quest to Fix Its Terrible Quality Control Issues",
-      "link": "https://www.wsj.com/business/autos/ford-quality-control-6655bec8?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 05 Dec 2026 03:00:00 GMT",
-      "sentiment": -0.5
     },
     {
       "title": "Opinion | Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
@@ -433,6 +433,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "How CEOs Should Define Geopolitical Risk Now",
+      "link": "https://www.wsj.com/articles/how-ceos-should-define-geopolitical-risk-now-5730c611?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
       "link": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 03:24:00 GMT",
@@ -457,22 +463,16 @@
       "sentiment": -0.5
     },
     {
-      "title": "Without Tesla, SpaceX Is on Its Own Dime",
-      "link": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 18:13:00 GMT",
-      "sentiment": 0.033333333333333326
+      "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+      "link": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
       "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 13:57:00 GMT",
       "sentiment": -0.06666666666666667
-    },
-    {
-      "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
-      "link": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Why Shoppers Are Suddenly Flocking Back to Gap",
