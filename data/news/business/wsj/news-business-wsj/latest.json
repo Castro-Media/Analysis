@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+      "link": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 03:24:00 GMT",
+      "sentiment": 0.10625000000000001
+    },
+    {
+      "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
+      "link": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.19047619047619047
+    },
+    {
       "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
       "link": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 02:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 22:53:00 GMT",
       "sentiment": -0.20833333333333334
-    },
-    {
-      "title": "The Tesla-SpaceX Merger Is Put on Ice",
-      "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 22:30:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "AT&T Anticipates Customer Growth in Fourth Quarter",
-      "link": "https://www.wsj.com/business/telecom/at-t-anticipates-customer-growth-in-fourth-quarter-97a76a1d?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 22:28:00 GMT",
-      "sentiment": 0.225
     },
     {
       "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
@@ -97,6 +97,12 @@
       "sentiment": 0.13392857142857142
     },
     {
+      "title": "AT&T Anticipates Customer Growth in Fourth Quarter",
+      "link": "https://www.wsj.com/business/telecom/at-t-anticipates-customer-growth-in-fourth-quarter-97a76a1d?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 22:28:00 GMT",
+      "sentiment": 0.225
+    },
+    {
       "title": "LG Energy Partly Resumes Production After Cyberattack",
       "link": "https://www.wsj.com/business/lg-energy-solution-suspends-global-production-after-suspected-cyberattack-fa988b14?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 08:51:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 22:18:00 GMT",
       "sentiment": 0.18125
-    },
-    {
-      "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
-      "link": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 18:10:00 GMT",
-      "sentiment": -0.033333333333333326
     },
     {
       "title": "Energy Bill Divides Environmental and Industry Groups",
@@ -433,6 +433,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "The Tesla-SpaceX Merger Is Put on Ice",
+      "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 22:30:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "SpaceX-Tesla Merger Fails to Launch",
       "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 21:28:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/cio-journal/technology-is-enabling-an-always-on-economy-5b952069?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 13:30:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump’s Truce",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 12:41:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
