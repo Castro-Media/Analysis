@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Stage Tentative Rebound",
+      "title": "Stock Market Today: Tesla Extends Slide After Failed SpaceX Talks",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 09:48:43 GMT",
-      "sentiment": -0.05
+      "sentiment": -0.25
     },
     {
       "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
@@ -103,6 +103,18 @@
       "sentiment": 0.2
     },
     {
+      "title": "Natural Gas Bounces on Short Covering",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-bounces-on-short-covering-6e38c77d?mod=rss_markets_main",
+      "published": "Tue, 08 Dec 2026 15:27:00 GMT",
+      "sentiment": 0.03333333333333333
+    },
+    {
+      "title": "Stocks Stage Tentative Rebound",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+      "published": "Tue, 08 Dec 2026 14:57:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Fed Chairman Warsh’s Strategy of Saying Less",
       "link": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 11:26:00 GMT",
@@ -119,24 +131,6 @@
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 23:01:00 GMT",
       "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Health Care Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 22:05:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 22:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Nasdaq Futures Rise as AI Trade Steadies",
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 13:39:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "Nvidia Shares Rise as Investors Embrace Extended Trading",
@@ -161,6 +155,12 @@
       "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 06:43:00 GMT",
       "sentiment": 0.078125
+    },
+    {
+      "title": "Health Care Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-6d4eca81?mod=rss_markets_main",
+      "published": "Mon, 07 Dec 2026 22:05:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Opinion | The Trump Crypto Crash",
@@ -199,16 +199,16 @@
       "sentiment": 0.5583333333333333
     },
     {
+      "title": "Crude Oil Flat Amid New Middle East Fighting",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+      "published": "Tue, 08 Dec 2026 15:03:00 GMT",
+      "sentiment": -0.21087662337662336
+    },
+    {
       "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
       "link": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 14:05:00 GMT",
       "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 09:33:00 GMT",
-      "sentiment": -0.06999999999999999
     },
     {
       "title": "Gold Broadly Steady Ahead of Fed Meeting, Inflation Data",

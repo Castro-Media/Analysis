@@ -1,10 +1,46 @@
 {
   "entries": [
     {
-      "title": "Executives at Nvidia Customer Were in Contact With China’s Spy Agency",
+      "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "published": "Tue, 08 Dec 2026 16:46:23 +0000",
+      "sentiment": -0.10272727272727274
+    },
+    {
+      "title": "The challenge to Arizona’s law must grapple with a 2013 precedent.",
+      "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/the-challenge-to-arizonas-law-must-grapple-with-a-2013-precedent",
+      "published": "Tue, 08 Dec 2026 15:59:44 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Millions nationwide likely don’t have proof of citizenship readily available.",
+      "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/millions-nationwide-likely-dont-have-proof-of-citizenship-readily-available",
+      "published": "Tue, 08 Dec 2026 15:43:55 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Arizona has a long and complicated history with proof of citizenship.",
+      "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/arizona-history-amendment-proof-of-citizenship",
+      "published": "Tue, 08 Dec 2026 15:08:13 +0000",
+      "sentiment": -0.275
+    },
+    {
+      "title": "Who will argue the Arizona voting case?",
+      "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/who-will-argue-the-arizona-voting-case",
+      "published": "Tue, 08 Dec 2026 15:01:04 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+      "published": "Tue, 08 Dec 2026 14:59:04 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
       "published": "Tue, 08 Dec 2026 14:48:19 +0000",
-      "sentiment": -0.08333333333333333
+      "sentiment": -0.05555555555555555
     },
     {
       "title": "Melania Trump Goes for Gold at the Kennedy Center Honors",
@@ -33,25 +69,25 @@
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
-      "published": "Tue, 08 Dec 2026 14:47:34 +0000",
+      "published": "Tue, 08 Dec 2026 16:45:30 +0000",
       "sentiment": 0.5
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
-      "published": "Tue, 08 Dec 2026 14:34:51 +0000",
+      "published": "Tue, 08 Dec 2026 15:01:01 +0000",
       "sentiment": 0.35284090909090904
     },
     {
       "title": "The Secret Money Behind Trump’s D.C. Makeover",
       "link": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-      "published": "Tue, 08 Dec 2026 14:18:21 +0000",
+      "published": "Tue, 08 Dec 2026 14:18:22 +0000",
       "sentiment": -0.4
     },
     {
       "title": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-      "published": "Tue, 08 Dec 2026 10:03:35 +0000",
+      "published": "Tue, 08 Dec 2026 16:53:44 +0000",
       "sentiment": 0.0
     },
     {
@@ -87,7 +123,7 @@
     {
       "title": "Know How Trump Is Funding His Washington Projects? We Want to Hear From You.",
       "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-washington-makeover.html",
-      "published": "Tue, 08 Dec 2026 00:13:14 +0000",
+      "published": "Tue, 08 Dec 2026 00:13:15 +0000",
       "sentiment": 0.03333333333333333
     },
     {
@@ -99,7 +135,7 @@
     {
       "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
       "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "published": "Tue, 08 Dec 2026 13:06:49 +0000",
+      "published": "Tue, 08 Dec 2026 15:43:36 +0000",
       "sentiment": -0.039999999999999994
     },
     {
@@ -149,12 +185,6 @@
       "link": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
       "published": "Mon, 07 Dec 2026 21:47:37 +0000",
       "sentiment": -0.3
-    },
-    {
-      "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-      "published": "Mon, 07 Dec 2026 18:24:16 +0000",
-      "sentiment": 0.125
     }
   ]
 }
