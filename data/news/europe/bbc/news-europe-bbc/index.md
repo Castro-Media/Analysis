@@ -9,7 +9,7 @@ folder: news-europe-bbc
 url: http://feeds.bbci.co.uk/news/world/europe/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-08T00:56
+last_fetched: 2026-12-08T02:56
 description: BBC News Europe
 link: http://bbc.co.uk
 ---
