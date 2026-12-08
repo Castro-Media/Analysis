@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+      "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+      "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+      "published": "Tue, 08 Dec 2026 17:06:06 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-      "published": "Tue, 08 Dec 2026 16:46:23 +0000",
-      "sentiment": -0.10272727272727274
+      "published": "Tue, 08 Dec 2026 17:44:20 +0000",
+      "sentiment": -0.05000000000000001
     },
     {
       "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
@@ -25,9 +31,9 @@
       "sentiment": -0.4
     },
     {
-      "title": "A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch",
+      "title": "A Grown-Up Gift for Yourself This Season: Kids Meals With a Side of Merch",
       "link": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
-      "published": "Tue, 08 Dec 2026 15:28:19 +0000",
+      "published": "Tue, 08 Dec 2026 17:42:15 +0000",
       "sentiment": 0.3
     },
     {
@@ -293,12 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
       "published": "Mon, 07 Dec 2026 18:52:37 +0000",
       "sentiment": -0.17857142857142858
-    },
-    {
-      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-      "published": "Fri, 04 Dec 2026 13:55:06 +0000",
-      "sentiment": -0.025
     }
   ]
 }
