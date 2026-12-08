@@ -9,7 +9,7 @@ folder: news-us-missionlocal
 url: https://missionlocal.org/feed/
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-08T00:56
+last_fetched: 2026-12-08T02:56
 description: News from Mission Local
 link: https://missionlocal.org
 ---
