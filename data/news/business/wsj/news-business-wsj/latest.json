@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "The Morning Risk Report: Nvidia’s Top Lawyer Faces Congress",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 12:15:00 GMT",
+      "sentiment": 0.2125
+    },
+    {
       "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
       "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 11:01:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 02:00:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Carmakers Brace for Another Chip Shortage as AI Data Centers Soak Up Supply",
-      "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
@@ -67,6 +67,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "AutoZone Profit Fueled by DIY Business as Same-Store Sales Climb",
+      "link": "https://www.wsj.com/business/earnings/autozone-profit-fueled-by-diy-business-as-same-store-sales-climb-1a9d13d6?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 12:47:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "United Natural Foods Swings to Profit Despite Lower Sales",
+      "link": "https://www.wsj.com/business/earnings/united-natural-foods-swings-to-profit-despite-lower-sales-4571f87b?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 12:35:00 GMT",
+      "sentiment": 0.12250000000000001
+    },
+    {
+      "title": "Thor Industries Logs Lower Sales as RV Market Remains Pressured",
+      "link": "https://www.wsj.com/business/earnings/thor-industries-logs-lower-sales-as-rv-market-remains-pressured-c20e5c99?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 12:25:00 GMT",
+      "sentiment": -0.07777777777777778
+    },
+    {
       "title": "Buffett’s Investments Traced the Rise and Fall of American Brands",
       "link": "https://www.wsj.com/finance/investing/buffetts-investments-traced-the-rise-and-fall-of-american-brands-7298713d?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 10:30:00 GMT",
@@ -79,28 +97,22 @@
       "sentiment": -0.19375
     },
     {
+      "title": "AT&T Anticipates Customer Growth in Fourth Quarter",
+      "link": "https://www.wsj.com/business/telecom/at-t-anticipates-customer-growth-in-fourth-quarter-97a76a1d?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 22:28:00 GMT",
+      "sentiment": 0.225
+    },
+    {
       "title": "Toll Bros. Says Rising Rates Weighed Further on Housing Demand",
       "link": "https://www.wsj.com/business/earnings/toll-bros-says-rising-rates-weighed-further-on-housing-demand-0f083d55?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 21:57:00 GMT",
       "sentiment": 0.1875
     },
     {
-      "title": "Why Shoppers Are Suddenly Flocking Back to Gap",
-      "link": "https://www.wsj.com/business/retail/why-shoppers-are-suddenly-flocking-back-to-gap-041052a0?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 18:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
       "link": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 15:09:00 GMT",
       "sentiment": -0.3
-    },
-    {
-      "title": "AT&T Anticipates Customer Growth in Fourth Quarter",
-      "link": "https://www.wsj.com/business/telecom/at-t-anticipates-customer-growth-in-fourth-quarter-97a76a1d?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 22:28:00 GMT",
-      "sentiment": 0.225
     },
     {
       "title": "LG Energy Partly Resumes Production After Cyberattack",
@@ -115,16 +127,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Ulta Beauty Inks Partnership Deal with NFL",
-      "link": "https://www.wsj.com/business/earnings/ulta-beauty-lifts-full-year-outlook-on-strong-demand-1e83ed79?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 22:43:00 GMT",
-      "sentiment": 0.4666666666666667
-    },
-    {
-      "title": "Smith & Wesson Lifts Sales Outlook on Higher Orders, Savage Arms Deal",
-      "link": "https://www.wsj.com/business/retail/smith-wesson-lifts-sales-outlook-on-higher-orders-savage-arms-deal-aca7ef00?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 22:18:00 GMT",
-      "sentiment": 0.18125
+      "title": "AI Data Centers Are Starving Carmakers of Chips",
+      "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/ford-quality-control-6655bec8?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 03:00:00 GMT",
       "sentiment": -0.5
-    },
-    {
-      "title": "Small Importers Worry About Customs Crackdown",
-      "link": "https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 12:18:00 GMT",
-      "sentiment": -0.125
     },
     {
       "title": "Opinion | Making Netflix Bail Out the BBC",
@@ -253,6 +253,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "How Regulators and Rules Standard Bearers Are Navigating the AI Economy",
+      "link": "https://www.wsj.com/cfo-journal/how-regulators-and-rules-standard-bearers-are-navigating-the-ai-economy-cc3d7564?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 12:21:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Regulators and CEO Summits Kick Off With Eye Toward 2027",
       "link": "https://www.wsj.com/cfo-journal/regulators-and-ceo-summits-kick-off-with-eye-toward-2027-f3288f29?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 12:03:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/how-pascal-desroches-helped-reshape-at-t-and-regain-its-credibility-on-wall-street-0da61e8b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 12:19:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "CEOs Are Getting Older. Does it Matter?",
-      "link": "https://www.wsj.com/business/ceos-are-getting-older-does-it-matter-65338121?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 11:08:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -343,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "New Chip Shortage Looms Over Automakers",
+      "link": "https://www.wsj.com/logistics-report/new-chip-shortage-looms-over-automakers-6197e86a?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 11:59:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Ford’s Quality Problems Spur High Stakes Overhaul",
       "link": "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 12:15:00 GMT",
@@ -355,22 +361,16 @@
       "sentiment": -0.125
     },
     {
+      "title": "Small Importers Worry About Customs Crackdown",
+      "link": "https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 04 Dec 2026 12:18:00 GMT",
+      "sentiment": -0.125
+    },
+    {
       "title": "Customs Cracks Down at the Border, Rattling U.S. Importers",
       "link": "https://www.wsj.com/logistics-report/customs-cracks-down-at-the-border-rattling-u-s-importers-6b4ba5be?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 17:00:00 GMT",
       "sentiment": 0.08611111111111111
-    },
-    {
-      "title": "Exxon Dials Up Diesel Production",
-      "link": "https://www.wsj.com/logistics-report/exxon-dials-up-diesel-production-bdf4b053?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 11:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "UPS CEO Eyes Drug, Data Center Logistics as Next Growth Drivers",
-      "link": "https://www.wsj.com/business/logistics/ups-ceo-eyes-drug-data-center-logistics-as-next-growth-drivers-f52661e9?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 02 Dec 2026 17:26:00 GMT",
-      "sentiment": 0.025
     },
     {
       "title": "Verizon Strikes $8 Billion in Deals to Expand Broadband Reach, 5G Coverage",
@@ -457,10 +457,10 @@
       "sentiment": 0.033333333333333326
     },
     {
-      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
-      "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 13:57:00 GMT",
-      "sentiment": -0.06666666666666667
+      "title": "Why Shoppers Are Suddenly Flocking Back to Gap",
+      "link": "https://www.wsj.com/business/retail/why-shoppers-are-suddenly-flocking-back-to-gap-041052a0?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 18:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
