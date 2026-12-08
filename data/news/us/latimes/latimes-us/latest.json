@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "As waves shatter piers and seawalls, California revisits a novel buyout plan for retreating from the sea",
+      "link": "https://www.latimes.com/environment/story/2026-12-07/el-nino-sea-level-rise-buyout-rentback-new-bill-california-legislature",
+      "published": "Mon, 7 Dec 2026 23:56:46 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
       "link": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
       "published": "Mon, 7 Dec 2026 23:25:47 GMT",
@@ -31,7 +37,7 @@
       "sentiment": -0.013257575757575765
     },
     {
-      "title": "CHP officer in Northern California responds to a call that's \"for the birds\"",
+      "title": "CHP officer in Northern California responds to a call that's 'for the birds'",
       "link": "https://www.latimes.com/california/story/2026-12-07/chp-officer-in-northern-california-responds-to-call-thats-for-birds",
       "published": "Mon, 7 Dec 2026 21:39:34 GMT",
       "sentiment": 0.0
@@ -97,12 +103,6 @@
       "sentiment": 0.1090909090909091
     },
     {
-      "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-      "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.06666666666666667
-    },
-    {
       "title": "El Niño's fury is hitting California with full force as most severe forecasts come true",
       "link": "https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
@@ -113,6 +113,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
       "sentiment": 0.125
+    },
+    {
+      "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+      "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.06666666666666667
     },
     {
       "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
@@ -157,6 +163,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+      "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.0625
+    },
+    {
       "title": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
       "link": "https://www.latimes.com/california/story/2026-12-05/la-me-el-nino-deaths-ventura",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
@@ -167,12 +179,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": -0.03125
-    },
-    {
-      "title": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-      "link": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.0625
     },
     {
       "title": "Sea turtle spotted laying eggs on Torrance Beach in first for Los Angeles County",
@@ -247,16 +253,16 @@
       "sentiment": -0.24444444444444446
     },
     {
-      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
-      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
-      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.033333333333333326
-    },
-    {
       "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
       "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
       "published": "Fri, 4 Dec 2026 11:00:00 GMT",
       "sentiment": 0.04177489177489177
+    },
+    {
+      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
+      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
+      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.033333333333333326
     },
     {
       "title": "Plan to turn famous horse racetrack into park approved by state board",
@@ -361,6 +367,12 @@
       "sentiment": 0.05
     },
     {
+      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.19523809523809524
+    },
+    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -371,12 +383,6 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
-    },
-    {
-      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.19523809523809524
     },
     {
       "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
@@ -563,12 +569,6 @@
       "link": "https://www.latimes.com/environment/story/2026-12-01/california-water-agencies-delta-plan",
       "published": "Tue, 1 Dec 2026 11:00:00 GMT",
       "sentiment": 0.11212121212121212
-    },
-    {
-      "title": "Tensions mount between ICE and LAPD as immigration agents linger outside city jails",
-      "link": "https://www.latimes.com/california/story/2026-12-01/ice-lapd-tensions-jail-arrests",
-      "published": "Tue, 1 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "California tribes warn sacred sites are at risk in federal permitting overhaul",
