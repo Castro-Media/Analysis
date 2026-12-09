@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
+      "link": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
       "link": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 22:46:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 12:15:00 GMT",
       "sentiment": 0.2125
-    },
-    {
-      "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
-      "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 11:01:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Samsung to Buy Modexus Solutions",
@@ -193,6 +193,12 @@
       "sentiment": -0.125
     },
     {
+      "title": "Oil Flat; Middle East Flows Seem Resilient",
+      "link": "https://www.wsj.com/business/energy-oil/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 02:21:00 GMT",
+      "sentiment": 0.028333333333333332
+    },
+    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-024448a0?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 22:00:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-7d2b6e61?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 21:59:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 12:56:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Trump Administration Turns Up Heat on Contractor Behind Nationwide Ground Stop",
@@ -253,6 +253,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
+      "link": "https://www.wsj.com/finance/nvidias-auditor-pwc-now-holds-the-real-power-over-jensen-huang-2eb072e6?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "How Regulators and Rules Standard Bearers Are Navigating the AI Economy",
       "link": "https://www.wsj.com/cfo-journal/how-regulators-and-rules-standard-bearers-are-navigating-the-ai-economy-cc3d7564?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 12:21:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=pls_whats_news_us_business_f",
       "published": "Sun, 06 Dec 2026 10:30:00 GMT",
       "sentiment": -0.13333333333333333
-    },
-    {
-      "title": "Seven Favorite Leadership Quotes From Warren Buffett",
-      "link": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 04 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Starbucks Is Open to M&A to Expand Its Reach",
@@ -433,6 +433,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "Why Musk’s Tesla-SpaceX Tie-Up Unraveled—and Why It Could Still Happen",
+      "link": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 11:01:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "How CEOs Should Define Geopolitical Risk Now",
       "link": "https://www.wsj.com/articles/how-ceos-should-define-geopolitical-risk-now-5730c611?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 11:00:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 22:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "SpaceX-Tesla Merger Fails to Launch",
-      "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 21:28:00 GMT",
-      "sentiment": -0.5
     },
     {
       "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
