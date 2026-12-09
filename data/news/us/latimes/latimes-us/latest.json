@@ -103,12 +103,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
-      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
       "title": "$70 a day to park at LAX? As parking prices spike, here are the best deals at airports around L.A.",
       "link": "https://www.latimes.com/travel/story/2026-12-08/cheapest-parking-lots-lax-burbank-socal-airport",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
@@ -121,16 +115,22 @@
       "sentiment": 0.0
     },
     {
-      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
-      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
+      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
       "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
+      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
+      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
@@ -247,6 +247,12 @@
       "sentiment": 0.1090909090909091
     },
     {
+      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
+      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.03333333333333334
+    },
+    {
       "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
       "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
@@ -263,12 +269,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
-      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.03333333333333334
     },
     {
       "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
@@ -397,16 +397,16 @@
       "sentiment": -0.24444444444444446
     },
     {
-      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
-      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
-      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.033333333333333326
-    },
-    {
       "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
       "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
       "published": "Fri, 4 Dec 2026 11:00:00 GMT",
       "sentiment": 0.04177489177489177
+    },
+    {
+      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
+      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
+      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.033333333333333326
     },
     {
       "title": "Plan to turn famous horse racetrack into park approved by state board",
@@ -511,6 +511,12 @@
       "sentiment": 0.05
     },
     {
+      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
+      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
+      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.19523809523809524
+    },
+    {
       "title": "L.A. takes first step toward rent subsidy program for older and disabled tenants",
       "link": "https://www.latimes.com/california/story/2026-12-03/la-me-rent-program",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
@@ -521,12 +527,6 @@
       "link": "https://www.latimes.com/science/story/2026-12-03/southern-californias-great-sea-turtle-baby-boom-has-ended-for-now",
       "published": "Thu, 3 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31212121212121213
-    },
-    {
-      "title": "Over 3 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-      "link": "https://www.latimes.com/environment/story/2026-12-03/rainwater-captured-los-angeles-storm",
-      "published": "Thu, 3 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.19523809523809524
     },
     {
       "title": "Record-setting 'wettest day' brings L.A. region an average 23% of annual rainfall",
