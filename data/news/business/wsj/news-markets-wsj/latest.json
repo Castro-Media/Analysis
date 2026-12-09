@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 09:48:43 GMT",
-      "sentiment": -0.25
+      "title": "Stock Market Today: Tech Stocks Under Pressure Again Ahead of Fed Decision",
+      "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 10:11:52 GMT",
+      "sentiment": -0.1
     },
     {
       "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
@@ -103,6 +103,24 @@
       "sentiment": 0.2
     },
     {
+      "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.09166666666666667
+    },
+    {
+      "title": "Melrose Industries Gets $11.44 Billion Takeover Offer From Advent",
+      "link": "https://www.wsj.com/business/deals/melrose-industries-gets-11-44-billion-takeover-offer-from-advent-4ae9ae18?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 10:12:00 GMT",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Stock Futures Slide With Nvidia Filing, Fed in Focus",
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 09:56:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Gold Little Changed, With All Eyes on Fed Guidance",
       "link": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 09:27:00 GMT",
@@ -113,24 +131,6 @@
       "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 21:53:00 GMT",
       "sentiment": 0.075
-    },
-    {
-      "title": "Fed Chairman Warsh’s Strategy of Saying Less",
-      "link": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 11:26:00 GMT",
-      "sentiment": 0.4444444444444445
-    },
-    {
-      "title": "Will Warsh Backstop the Market?",
-      "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 10:52:00 GMT",
-      "sentiment": -0.05
-    },
-    {
-      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
-      "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "European Indexes Rise as AI Stocks Fall",
@@ -289,6 +289,18 @@
       "sentiment": -0.171875
     },
     {
+      "title": "Will Warsh Backstop the Market?",
+      "link": "https://www.wsj.com/finance/investing/will-warsh-backstop-the-market-5befacec?mod=rss_markets_main",
+      "published": "Tue, 08 Dec 2026 10:52:00 GMT",
+      "sentiment": -0.05
+    },
+    {
+      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+      "link": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+      "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "SpaceX-Tesla Merger Fails to Launch",
       "link": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 21:28:00 GMT",
@@ -305,18 +317,6 @@
       "link": "https://www.wsj.com/finance/warren-buffett-giving-philanthropy-aea83cb5?mod=rss_markets_main",
       "published": "Sun, 06 Dec 2026 16:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Stock Funds Are Up 7% as the Year Nears End",
-      "link": "https://www.wsj.com/finance/stock-funds-are-up-7-as-the-year-nears-end-b5558871?mod=rss_markets_main",
-      "published": "Sun, 06 Dec 2026 15:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Experienced Workers Are Winning in America’s AI Economy",
-      "link": "https://www.wsj.com/finance/investing/experienced-workers-are-winning-in-americas-ai-economy-5e977398?mod=rss_markets_main",
-      "published": "Sun, 06 Dec 2026 11:52:00 GMT",
-      "sentiment": 0.225
     },
     {
       "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
