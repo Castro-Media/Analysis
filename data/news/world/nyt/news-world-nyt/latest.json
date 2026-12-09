@@ -19,10 +19,22 @@
       "sentiment": 0.1
     },
     {
-      "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
       "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
       "published": "Wed, 09 Dec 2026 13:38:03 +0000",
-      "sentiment": 0.06818181818181818
+      "sentiment": 0.0
+    },
+    {
+      "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+      "published": "Wed, 09 Dec 2026 15:45:06 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+      "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+      "published": "Wed, 09 Dec 2026 14:54:21 +0000",
+      "sentiment": 0.2215909090909091
     },
     {
       "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
@@ -39,7 +51,7 @@
     {
       "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
       "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-      "published": "Wed, 09 Dec 2026 12:11:27 +0000",
+      "published": "Wed, 09 Dec 2026 16:46:34 +0000",
       "sentiment": -0.15555555555555556
     },
     {
@@ -51,7 +63,7 @@
     {
       "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
       "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-      "published": "Wed, 09 Dec 2026 14:26:59 +0000",
+      "published": "Wed, 09 Dec 2026 15:40:42 +0000",
       "sentiment": 0.5
     },
     {
@@ -73,16 +85,16 @@
       "sentiment": -0.07499999999999998
     },
     {
-      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-      "published": "Tue, 08 Dec 2026 11:24:12 +0000",
-      "sentiment": -0.3333333333333333
+      "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+      "link": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+      "published": "Wed, 09 Dec 2026 16:00:05 +0000",
+      "sentiment": -0.030000000000000006
     },
     {
-      "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
-      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
-      "published": "Tue, 08 Dec 2026 16:11:22 +0000",
-      "sentiment": 0.15892857142857142
+      "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
+      "link": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
+      "published": "Wed, 09 Dec 2026 15:56:47 +0000",
+      "sentiment": 0.22000000000000003
     },
     {
       "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
@@ -173,6 +185,18 @@
       "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
       "published": "Tue, 08 Dec 2026 13:40:50 +0000",
       "sentiment": 0.5
+    },
+    {
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "published": "Tue, 08 Dec 2026 11:24:12 +0000",
+      "sentiment": -0.3333333333333333
+    },
+    {
+      "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "published": "Tue, 08 Dec 2026 16:11:22 +0000",
+      "sentiment": 0.15892857142857142
     },
     {
       "title": "How A.I. Is Transforming Schools in China",
@@ -317,24 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html",
       "published": "Sun, 06 Dec 2026 21:15:58 +0000",
       "sentiment": 0.075
-    },
-    {
-      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-      "published": "Mon, 07 Dec 2026 16:31:24 +0000",
-      "sentiment": -0.12121212121212122
-    },
-    {
-      "title": "5 Things to Know About Gadi Eisenkot",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
-      "published": "Mon, 07 Dec 2026 11:28:14 +0000",
-      "sentiment": -0.075
-    },
-    {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-      "published": "Sun, 06 Dec 2026 21:06:36 +0000",
-      "sentiment": 0.5
     }
   ]
 }
