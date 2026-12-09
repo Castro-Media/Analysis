@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Watch Live: Warsh Speaks on Fed Rate Hike, Stocks Fall",
+      "title": "Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike",
       "link": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 10:11:52 GMT",
-      "sentiment": 0.06818181818181818
+      "sentiment": 0.0
     },
     {
       "title": "Apollo Elevates John Zito in CEO Succession Plan",
@@ -103,6 +103,18 @@
       "sentiment": 0.2
     },
     {
+      "title": "U.S. Treasury Yields Choppy After Fed Rate Hike",
+      "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-fall-ahead-of-anticipated-25-basis-point-fed-interest-rate-hike-ab2ac4f0?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 20:22:00 GMT",
+      "sentiment": 0.15999999999999998
+    },
+    {
+      "title": "Gold Dipped After Fed Decision",
+      "link": "https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 20:15:00 GMT",
+      "sentiment": -0.004761904761904763
+    },
+    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 17:29:00 GMT",
@@ -121,22 +133,10 @@
       "sentiment": 0.25
     },
     {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 17:25:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-      "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 14:52:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Stocks Slide After Fed Statement",
+      "title": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 19:31:00 GMT",
-      "sentiment": 0.0
+      "published": "Wed, 09 Dec 2026 20:26:00 GMT",
+      "sentiment": 0.03125
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -199,16 +199,16 @@
       "sentiment": 0.44999999999999996
     },
     {
-      "title": "Crude Oil Extends Trend Higher",
+      "title": "Crude Oil Settles Lower Following EIA Report",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 15:41:00 GMT",
-      "sentiment": -0.07999999999999999
+      "published": "Wed, 09 Dec 2026 20:27:00 GMT",
+      "sentiment": -0.38888888888888884
     },
     {
-      "title": "Natural Gas Higher Even With Weaker Fundamentals",
+      "title": "Analysts Forecast 30 Bcf Withdrawal in Nat Gas Storage",
       "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-higher-even-with-weaker-fundamentals-10a4bae9?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 15:18:00 GMT",
-      "sentiment": 0.08124999999999999
+      "published": "Wed, 09 Dec 2026 20:25:00 GMT",
+      "sentiment": 0.05
     },
     {
       "title": "Asian Stocks Fall as Markets Await Fed Rate Decision",
@@ -331,16 +331,16 @@
       "sentiment": -0.13333333333333333
     },
     {
-      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
-      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
-      "published": "Fri, 04 Dec 2026 19:24:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
       "link": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 16:04:00 GMT",
       "sentiment": -0.09166666666666667
+    },
+    {
+      "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+      "link": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+      "published": "Fri, 04 Dec 2026 19:24:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Millions of Parents Aren’t Claiming Their Kids’ Trump Accounts—and a Free $1,000",
