@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
+      "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 14:49:00 GMT",
+      "sentiment": -0.05
+    },
+    {
+      "title": "AI Has Put Tech on the Defensive",
+      "link": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 14:45:00 GMT",
+      "sentiment": 0.016666666666666666
+    },
+    {
+      "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+      "link": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 14:45:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "How Oracle’s Leadership Triumvirate Shares Power",
       "link": "https://www.wsj.com/business/how-oracles-leadership-triumvirate-shares-power-a2742914?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 11:03:00 GMT",
@@ -19,28 +37,16 @@
       "sentiment": 0.275
     },
     {
-      "title": "Rory McIlroy-Backed Golf-Course Operator Strikes Nearly $2 Billion Deal",
-      "link": "https://www.wsj.com/business/deals/rory-mcilroy-backed-golf-course-operator-strikes-nearly-2-billion-deal-8efc6744?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.09166666666666667
-    },
-    {
-      "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
-      "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
-      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.0875
-    },
-    {
-      "title": "Melrose Considering $11.44 Billion Takeover Proposal From Advent",
+      "title": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
       "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 12:20:00 GMT",
-      "sentiment": 0.6
+      "published": "Wed, 09 Dec 2026 14:52:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
+      "link": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 14:17:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Nscale Cans Planned Purchase of AI-Software Startup Anyscale",
@@ -58,12 +64,6 @@
       "title": "Samsung to Buy Modexus for $14.5 Billion in AI Infrastructure Push",
       "link": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 08:14:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed",
-      "link": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 15:23:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -193,16 +193,16 @@
       "sentiment": -0.125
     },
     {
+      "title": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
+      "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 14:47:00 GMT",
+      "sentiment": -0.09375
+    },
+    {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 12:05:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Oil Little Changed Amid Gulf Shipping Risks, Resilient Exports",
-      "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 10:06:00 GMT",
-      "sentiment": -0.0625
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -313,6 +313,12 @@
       "sentiment": 0.033333333333333326
     },
     {
+      "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
+      "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Why Jim Collins Says Business Leaders Are Asking the Wrong First Question on AI",
       "link": "https://www.wsj.com/cmo-today/why-jim-collins-says-business-leaders-are-asking-the-wrong-first-question-on-ai-6d9a2340?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 14:56:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/business/media/a24-valuation-film-studio-4efb868c?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 12:00:00 GMT",
       "sentiment": -0.13333333333333336
-    },
-    {
-      "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
-      "link": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 00:01:00 GMT",
-      "sentiment": 0.03409090909090909
     },
     {
       "title": "New Chip Shortage Looms Over Automakers",
@@ -433,6 +433,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.0875
+    },
+    {
       "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
       "link": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 22:46:00 GMT",
@@ -457,10 +463,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "How CEOs Should Define Geopolitical Risk Now",
-      "link": "https://www.wsj.com/articles/how-ceos-should-define-geopolitical-risk-now-5730c611?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
+      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.0875
     },
     {
       "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
@@ -469,28 +475,22 @@
       "sentiment": 0.5
     },
     {
-      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
-      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.0875
-    },
-    {
       "title": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
       "link": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 01:00:00 GMT",
       "sentiment": 0.1
     },
     {
-      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
-      "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 13:57:00 GMT",
-      "sentiment": -0.06666666666666667
-    },
-    {
       "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
       "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 03:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
+      "link": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 13:57:00 GMT",
+      "sentiment": -0.06666666666666667
     },
     {
       "title": "Best Small-Business Loans in December 2026",
