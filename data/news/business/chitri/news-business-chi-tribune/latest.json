@@ -1,10 +1,22 @@
 {
   "entries": [
     {
+      "title": "Des Plaines hires marketing group to promote city as tourist destination",
+      "link": "https://www.chicagotribune.com/2026/12/09/des-plaines-marketing-tourist-destination/",
+      "published": "Wed, 09 Dec 2026 19:09:39 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Skokie names nonprofit Will’s Place, which employs those with disabilities, Business of the Year",
       "link": "https://www.chicagotribune.com/2026/12/09/skokie-names-nonprofit-wills-place-which-employs-those-with-disabilities-business-of-the-year/",
       "published": "Wed, 09 Dec 2026 18:04:49 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
+      "link": "https://www.chicagotribune.com/2026/12/09/us-home-sales/",
+      "published": "Wed, 09 Dec 2026 17:48:49 +0000",
+      "sentiment": 0.5
     },
     {
       "title": "Lake Zurich to discontinue Flock license plate reader contract 2 years early",
@@ -25,10 +37,10 @@
       "sentiment": -0.1
     },
     {
-      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+      "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
       "link": "https://www.chicagotribune.com/2026/12/09/donald-trump-federal-reserve-meeting-interest-rates/",
       "published": "Wed, 09 Dec 2026 12:17:01 +0000",
-      "sentiment": 0.0
+      "sentiment": 0.25
     },
     {
       "title": "Chicago Media Report: CBS 2 Donlon’s buyout, Connor Onion’s roots and Fox Weather blows into town",
@@ -587,18 +599,6 @@
       "link": "https://www.chicagotribune.com/2026/12/01/illinois-veto-session-bears-data-centers-agenda/",
       "published": "Wed, 02 Dec 2026 01:01:00 +0000",
       "sentiment": 0.2
-    },
-    {
-      "title": "New policing, security plan for CTA, Metra and Pace takes a step forward",
-      "link": "https://www.chicagotribune.com/2026/12/01/new-policing-security-plan-takes-a-step-forward/",
-      "published": "Wed, 02 Dec 2026 00:09:41 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Hobart mayor touts ‘gold standard’ data center, but residents demand accountability",
-      "link": "https://www.chicagotribune.com/2026/12/01/hobart-mayor-touts-gold-standard-data-center-but-residents-demand-accountability/",
-      "published": "Tue, 01 Dec 2026 23:40:58 +0000",
-      "sentiment": -0.05
     }
   ]
 }
