@@ -9,7 +9,7 @@ folder: news-world-nypost
 url: https://nypost.com/world-news/feed/
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-09T02:54
+last_fetched: 2026-12-09T03:56
 description: World News from the New York Post
 link: https://nypost.com
 ---
