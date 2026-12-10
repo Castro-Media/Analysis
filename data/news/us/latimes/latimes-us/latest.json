@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Trump ends American Bar Assn. accrediting power, risking 'chaos' for California's law pipeline",
-      "link": "https://www.latimes.com/california/story/2026-12-10/trump-aba-law-school-accreditor-california",
-      "published": "Thu, 10 Dec 2026 20:33:27 GMT",
-      "sentiment": 0.16666666666666666
+      "title": "Death Valley's rare desert lake, once again, emerges from its prehistoric past",
+      "link": "https://www.latimes.com/california/story/2026-12-10/death-valleys-rare-desert-lake-once-again-emerges",
+      "published": "Thu, 10 Dec 2026 22:34:20 GMT",
+      "sentiment": 0.225
+    },
+    {
+      "title": "Parents sue AI chatbot developer alleging 9-year-old girl was exposed to sexually explicit chat",
+      "link": "https://www.latimes.com/california/story/2026-12-10/parents-sue-polybuzz-google-over-explicit-ai-chats-with-9-year-old",
+      "published": "Thu, 10 Dec 2026 22:29:08 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Child killed in dog attack in Riverside County, authorities say",
+      "link": "https://www.latimes.com/california/story/2026-12-10/child-killed-in-dog-attack-in-riverside-county-authorities-say",
+      "published": "Thu, 10 Dec 2026 21:16:11 GMT",
+      "sentiment": -0.2
     },
     {
       "title": "Newsom's former chief of staff sentenced to two years for stealing campaign funds, lying to FBI",
@@ -43,16 +55,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege",
-      "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.375
-    },
-    {
       "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
       "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": -0.2166666666666667
+    },
+    {
+      "title": "L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege",
+      "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
     },
     {
       "title": "Fire breaks out at Rick Caruso's Brentwood home",
@@ -241,12 +253,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
-      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
       "title": "$70 a day to park at LAX? As parking prices spike, here are the best deals at airports around L.A.",
       "link": "https://www.latimes.com/travel/story/2026-12-08/cheapest-parking-lots-lax-burbank-socal-airport",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
@@ -259,16 +265,22 @@
       "sentiment": 0.0
     },
     {
-      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
-      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
+      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
       "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
+      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
+      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
@@ -385,6 +397,12 @@
       "sentiment": 0.1090909090909091
     },
     {
+      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
+      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.03333333333333334
+    },
+    {
       "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
       "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
@@ -401,12 +419,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
-      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.03333333333333334
     },
     {
       "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
@@ -535,34 +547,16 @@
       "sentiment": -0.24444444444444446
     },
     {
-      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
-      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
-      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.033333333333333326
-    },
-    {
       "title": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
       "link": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
       "published": "Fri, 4 Dec 2026 11:00:00 GMT",
       "sentiment": 0.04177489177489177
     },
     {
-      "title": "Plan to turn famous horse racetrack into park approved by state board",
-      "link": "https://www.latimes.com/california/story/2026-12-03/plan-to-turn-famous-horse-racetrack-into-park-approved-by-state-board",
-      "published": "Fri, 4 Dec 2026 02:29:02 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Rare sea snake swims into Orange County waters thanks to El Niño conditions",
-      "link": "https://www.latimes.com/california/story/2026-12-03/rare-sea-snake-swims-into-orange-county-waters-thanks-to-el-nino-conditions",
-      "published": "Fri, 4 Dec 2026 01:03:06 GMT",
-      "sentiment": 0.125
-    },
-    {
-      "title": "Canadian streamer detained by ICE days after 'little ride down' L.A. River during storm",
-      "link": "https://www.latimes.com/california/story/2026-12-03/canadian-streamer-detained-by-ice-days-after-little-ride-down-la-river-during-storm",
-      "published": "Fri, 4 Dec 2026 00:48:17 GMT",
-      "sentiment": -0.06076388888888891
+      "title": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
+      "link": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
+      "published": "Fri, 4 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.033333333333333326
     }
   ]
 }
