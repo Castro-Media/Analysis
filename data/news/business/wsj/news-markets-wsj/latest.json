@@ -103,6 +103,24 @@
       "sentiment": 0.2
     },
     {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 12:11:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 12:07:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 11:55:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 11:46:00 GMT",
@@ -115,28 +133,16 @@
       "sentiment": 0.39999999999999997
     },
     {
-      "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
-      "link": "https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 08:43:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Eurozone Bond Yields Fall, Euro Retreats After Fed Rate Hike",
-      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 08:28:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-could-gain-up-to-20-next-year-industry-body-says-8590be4c?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 08:16:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
       "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 10:00:00 GMT",
       "sentiment": -0.1
+    },
+    {
+      "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
+      "link": "https://www.wsj.com/finance/stocks/u-a-e-combines-dubai-abu-dhabi-stock-indices-in-new-benchmark-47de48ba?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 08:43:00 GMT",
+      "sentiment": 0.13636363636363635
     },
     {
       "title": "European Indexes Fall as Tech, Bank Stocks Weaken",
@@ -145,22 +151,16 @@
       "sentiment": 0.14444444444444446
     },
     {
+      "title": "Eurozone Bond Yields Fall, Euro Retreats After Fed Rate Hike",
+      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 08:28:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Asian Stock Markets Rise Post-Fed as AI Gains",
       "link": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 06:03:00 GMT",
       "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 22:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
-      "link": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 21:52:00 GMT",
-      "sentiment": 0.18333333333333332
     },
     {
       "title": "Opinion | Closing the Racial Gap in Accredited Investing",
@@ -211,6 +211,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-could-gain-up-to-20-next-year-industry-body-says-8590be4c?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 08:16:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 02:03:00 GMT",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 21:53:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Crude Oil Settles Lower Following EIA Report",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-flat-middle-east-flows-seem-resilient-6b2bddab?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 20:27:00 GMT",
-      "sentiment": -0.38888888888888884
     },
     {
       "title": "Dollar Firms as Fed Hikes Rates, Signals Further Tightening",
