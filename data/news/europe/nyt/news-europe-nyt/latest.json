@@ -1,9 +1,33 @@
 {
   "entries": [
     {
+      "title": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+      "published": "Thu, 10 Dec 2026 14:42:49 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+      "published": "Thu, 10 Dec 2026 14:00:27 +0000",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Europe’s Richest Person Hails From Fast Fashion",
+      "link": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
+      "published": "Thu, 10 Dec 2026 13:44:15 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+      "published": "Thu, 10 Dec 2026 13:25:23 +0000",
+      "sentiment": -0.05
+    },
+    {
       "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-      "published": "Thu, 10 Dec 2026 10:02:08 +0000",
+      "published": "Thu, 10 Dec 2026 10:02:09 +0000",
       "sentiment": -0.1277777777777778
     },
     {
@@ -13,9 +37,9 @@
       "sentiment": 0.25
     },
     {
-      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "published": "Thu, 10 Dec 2026 11:36:39 +0000",
+      "published": "Thu, 10 Dec 2026 13:42:04 +0000",
       "sentiment": 0.0
     },
     {
@@ -95,30 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
       "published": "Tue, 08 Dec 2026 15:32:12 +0000",
       "sentiment": 0.22666666666666666
-    },
-    {
-      "title": "Why China’s Electric Cars Are So Popular in Europe",
-      "link": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
-      "published": "Tue, 08 Dec 2026 10:01:46 +0000",
-      "sentiment": 0.2583333333333333
-    },
-    {
-      "title": "The Real Value of Princess Diana’s Revenge Dress",
-      "link": "https://www.nytimes.com/2026/12/08/style/princess-diana-revenge-dress-auction.html",
-      "published": "Thu, 10 Dec 2026 02:34:07 +0000",
-      "sentiment": 0.3
-    },
-    {
-      "title": "Who is Ulrich Siegmund?",
-      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
-      "published": "Tue, 08 Dec 2026 08:29:38 +0000",
-      "sentiment": 0.65
-    },
-    {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
-      "published": "Tue, 08 Dec 2026 13:40:50 +0000",
-      "sentiment": 0.5
     }
   ]
 }
