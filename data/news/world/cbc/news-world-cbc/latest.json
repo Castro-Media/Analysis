@@ -1,16 +1,40 @@
 {
   "entries": [
     {
-      "title": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
-      "link": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss",
-      "published": "Wed, 09 Dec 2026 14:23:11 EST",
-      "sentiment": 0.09428571428571429
-    },
-    {
       "title": "Senior member of Trump administration doesn't anticipate Canada-U.S. trade deal before 2027",
       "link": "https://www.cbc.ca/news/world/canada-us-trade-deal-negotiations-progress-marco-rubio-december-2026-9.7454718?cmp=rss",
       "published": "Wed, 09 Dec 2026 15:50:00 EST",
       "sentiment": 0.0
+    },
+    {
+      "title": "Trump administration notifies WTO of plans to block Canadian businesses from selling to U.S. government",
+      "link": "https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798?cmp=rss",
+      "published": "Wed, 09 Dec 2026 16:50:00 EST",
+      "sentiment": 0.0
+    },
+    {
+      "title": "U.S. confirms FBI Director Kash Patel went to Russia in recent days — but shares little about why",
+      "link": "https://www.cbc.ca/news/world/kash-patel-russia-trip-9.7455024?cmp=rss",
+      "published": "Wed, 09 Dec 2026 18:09:54 EST",
+      "sentiment": -0.04791666666666666
+    },
+    {
+      "title": "Governor General criticized for saying war crime allegations against Israel are 'very credible'",
+      "link": "https://www.cbc.ca/news/politics/louise-arbour-israel-war-crimes-comments-9.7454780?cmp=rss",
+      "published": "Wed, 09 Dec 2026 16:56:44 EST",
+      "sentiment": 0.23800000000000004
+    },
+    {
+      "title": "Hundreds flee Haiti's Carrefour as police, forces step up push to oust gangs",
+      "link": "https://www.cbc.ca/news/world/haiti-carrefour-civilians-flee-carrefour-9.7454786?cmp=rss",
+      "published": "Wed, 09 Dec 2026 16:52:04 EST",
+      "sentiment": -0.2392857142857143
+    },
+    {
+      "title": "U.S. Federal Reserve lifts key interest rate despite Trump's pressure",
+      "link": "https://www.cbc.ca/news/business/federal-reserve-december-trump-9.7454613?cmp=rss",
+      "published": "Wed, 09 Dec 2026 14:23:11 EST",
+      "sentiment": 0.09428571428571429
     },
     {
       "title": "What to know for the Women's World Cup draw",
@@ -35,6 +59,12 @@
       "link": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788?cmp=rss",
       "published": "Wed, 09 Dec 2026 07:45:19 EST",
       "sentiment": 0.026666666666666672
+    },
+    {
+      "title": "Anger grows over Universal Harry Potter ad appearing to urge former fans to 'let go' of beef with J.K. Rowling",
+      "link": "https://www.cbc.ca/news/entertainment/harry-potter-universal-theme-park-ad-9.7454580?cmp=rss",
+      "published": "Wed, 09 Dec 2026 18:13:08 EST",
+      "sentiment": -0.13939393939393938
     },
     {
       "title": "How Chuck Schumer's exit could shape the future of the U.S. Democratic Party",
@@ -89,36 +119,6 @@
       "link": "https://www.cbc.ca/news/politics/u-s-canada-military-relations-history-9.7452451?cmp=rss",
       "published": "Tue, 08 Dec 2026 15:03:35 EST",
       "sentiment": -0.01018518518518519
-    },
-    {
-      "title": "Cuba demands federal government address incident where Canadian pilot flew over Havana",
-      "link": "https://www.cbc.ca/news/world/canadian-pilot-havana-cuba-government-responds-9.7452939?cmp=rss",
-      "published": "Tue, 08 Dec 2026 14:13:24 EST",
-      "sentiment": -0.145
-    },
-    {
-      "title": "MLB, players' union scheduled to resume talks, meet twice in days ahead",
-      "link": "https://www.cbc.ca/sports/baseball/mlb/mlb-mlbpa-negotiations-lockout-9.7453515?cmp=rss",
-      "published": "Tue, 08 Dec 2026 18:50:00 EST",
-      "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "She once prosecuted war crimes. Now, Canada's Governor General is speaking out on Gaza",
-      "link": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008?cmp=rss",
-      "published": "Tue, 08 Dec 2026 04:00:00 EST",
-      "sentiment": 0.03185185185185186
-    },
-    {
-      "title": "Princess Diana's 'revenge dress' to be sold at auction",
-      "link": "https://www.cbc.ca/news/entertainment/princess-diana-revenge-dress-auction-2026-sothebys-9.7453145?cmp=rss",
-      "published": "Tue, 08 Dec 2026 17:03:47 EST",
-      "sentiment": 0.04166666666666667
-    },
-    {
-      "title": "NATO spy suspect to remain behind bars pending trial after Belgian prosecutor appeal",
-      "link": "https://www.cbc.ca/news/canada/canadian-nato-intern-spy-suspect-remaining-in-custody-9.7452888?cmp=rss",
-      "published": "Tue, 08 Dec 2026 15:05:45 EST",
-      "sentiment": -0.1
     }
   ]
 }
