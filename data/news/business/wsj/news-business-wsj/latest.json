@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "How Lego Trounced the Rest of the Toy Industry",
+      "link": "https://www.wsj.com/business/retail/how-lego-trounced-the-rest-of-the-toy-industry-14cdb1af?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 17:50:00 GMT",
+      "sentiment": -0.5
+    },
+    {
+      "title": "The Long and Messy Quest to Make a Spoon That Mimics the Taste of Salt",
+      "link": "https://www.wsj.com/business/the-long-and-messy-quest-to-make-a-spoon-that-mimics-the-taste-of-salt-7671614a?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 16:30:00 GMT",
+      "sentiment": 0.09
+    },
+    {
       "title": "How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt",
       "link": "https://www.wsj.com/cmo-today/how-top-leaders-keep-corporate-strategy-from-becoming-just-a-t-shirt-6c6fbcce?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 14:30:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/why-dan-schulman-says-playing-to-win-is-more-than-a-slogan-16ef6333?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 10:58:00 GMT",
       "sentiment": 0.65
-    },
-    {
-      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
-      "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 05:40:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
-      "sentiment": 0.15284090909090908
     },
     {
       "title": "French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up",
@@ -67,16 +67,22 @@
       "sentiment": 0.0
     },
     {
+      "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
+      "link": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 17:44:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value",
+      "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 16:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
       "link": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 14:46:00 GMT",
       "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "Dollarama Lifts Full-Year Canadian Outlook as Profit, Sales Rise",
-      "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 12:43:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Vail Resorts Loss Widens as Management Hopes for Demand Resurgence",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 19:41:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Campbell’s Says Its Turnaround Is Starting to Take Hold",
-      "link": "https://www.wsj.com/business/retail/campbells-says-turnaround-is-taking-hold-despite-lower-sales-3d8af24b?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 13:45:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Munich Re Expects Net Profit to Fall Next Year",
@@ -121,10 +121,10 @@
       "sentiment": 0.22727272727272724
     },
     {
-      "title": "Chewy Sales Grow on Strength of Core Business, New Growth Areas",
-      "link": "https://www.wsj.com/business/retail/chewy-sales-grow-on-strength-of-core-business-new-growth-areas-b085927a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 12:50:00 GMT",
-      "sentiment": 0.04545454545454545
+      "title": "Campbell’s Says Its Turnaround Is Starting to Take Hold",
+      "link": "https://www.wsj.com/business/retail/campbells-says-turnaround-is-taking-hold-despite-lower-sales-3d8af24b?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 13:45:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Honda Motor Names New Chief",
@@ -433,6 +433,18 @@
       "sentiment": 0.05
     },
     {
+      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+      "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 05:40:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
+      "sentiment": 0.15284090909090908
+    },
+    {
       "title": "USDA Starts New Probe Into Two Brazilian Meatpackers",
       "link": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 01:56:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": 0.005681818181818177
     },
     {
-      "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
-      "link": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 14:57:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Investors Are Fleeing the Hottest AI Stocks—and the Selloff Is Getting Worse",
-      "link": "https://www.wsj.com/business/investors-are-fleeing-the-hottest-ai-stocksand-the-selloff-is-getting-worse-6ca1a19f?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 11:02:00 GMT",
-      "sentiment": -0.4
-    },
-    {
       "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
       "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 05:40:00 GMT",
@@ -475,22 +475,22 @@
       "sentiment": 0.15284090909090908
     },
     {
-      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
-      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.0875
-    },
-    {
       "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
       "link": "https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 02:00:00 GMT",
       "sentiment": 0.08
     },
     {
-      "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
-      "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.5
+      "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
+      "link": "https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.0875
+    },
+    {
+      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
+      "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 19:41:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Best Small-Business Loans in December 2026",

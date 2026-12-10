@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
+      "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 09:58:08 GMT",
-      "sentiment": -0.1
+      "sentiment": 0.5
+    },
+    {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:38:00 GMT",
+      "sentiment": 0.11111111111111112
     },
     {
       "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
@@ -13,19 +19,13 @@
       "sentiment": -0.02121212121212122
     },
     {
-      "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
-      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 14:54:00 GMT",
-      "sentiment": 0.11111111111111112
-    },
-    {
       "title": "A White Christmas Is the Last Thing Europe Needs",
       "link": "https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 14:09:00 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "’Tis the Season to Scoop Up Losing Stocks",
+      "title": "Time to Scoop Up Losing Stocks",
       "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 11:32:00 GMT",
       "sentiment": 0.0
@@ -103,34 +103,40 @@
       "sentiment": 0.5333333333333333
     },
     {
-      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
-      "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 15:50:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Treasury Yields Choppy Following Unsurprising U.S. Inflation Data",
-      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 14:03:00 GMT",
-      "sentiment": 0.016666666666666663
-    },
-    {
-      "title": "Bausch Health Submits Bid to Buy Vanda Pharmaceuticals",
-      "link": "https://www.wsj.com/finance/investing/bausch-health-submits-bid-to-buy-vanda-pharmaceuticals-3831f987?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 13:39:00 GMT",
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:32:00 GMT",
       "sentiment": 0.5
     },
     {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 12:11:00 GMT",
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:26:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:25:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 12:07:00 GMT",
+      "published": "Thu, 10 Dec 2026 17:24:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:24:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 16:25:00 GMT",
+      "sentiment": 0.09999999999999998
     },
     {
       "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 22:33:00 GMT",
       "sentiment": 0.140625
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 22:00:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Opinion | Closing the Racial Gap in Accredited Investing",
@@ -199,22 +199,16 @@
       "sentiment": 0.44999999999999996
     },
     {
-      "title": "Natural Gas Jumps to Nearly $4/mmBtu",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 15:20:00 GMT",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Gold Turns Lower Following Cooler CPI",
+      "title": "Gold Falls on Fed Rate-Hike Outlook After U.S. Inflation Data",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 14:34:00 GMT",
-      "sentiment": 0.0
+      "published": "Thu, 10 Dec 2026 16:44:00 GMT",
+      "sentiment": 0.16666666666666666
     },
     {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 11:46:00 GMT",
-      "sentiment": 0.25
+      "title": "EIA Reports 23 Bcf Draw of Natural Gas for Week Ended Dec. 4",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 16:05:00 GMT",
+      "sentiment": 0.10000000000000002
     },
     {
       "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
@@ -227,6 +221,12 @@
       "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 02:03:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 21:53:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",

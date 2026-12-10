@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+      "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-resesrve.html",
+      "published": "Thu, 10 Dec 2026 17:44:48 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
+      "link": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
+      "published": "Thu, 10 Dec 2026 17:11:23 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/latest",
+      "published": "Thu, 10 Dec 2026 16:22:50 +0000",
+      "sentiment": 0.5
+    },
+    {
       "title": "Europe’s Richest Person Hails From Fast Fashion",
       "link": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
       "published": "Thu, 10 Dec 2026 13:44:15 +0000",
@@ -9,7 +27,7 @@
     {
       "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
       "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
-      "published": "Thu, 10 Dec 2026 14:49:24 +0000",
+      "published": "Thu, 10 Dec 2026 17:27:47 +0000",
       "sentiment": 0.3055555555555556
     },
     {
@@ -25,10 +43,10 @@
       "sentiment": 0.31212121212121213
     },
     {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/heres-the-latest",
-      "published": "Thu, 10 Dec 2026 14:21:36 +0000",
-      "sentiment": 0.5
+      "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
+      "published": "Thu, 10 Dec 2026 17:36:51 +0000",
+      "sentiment": -0.14027777777777778
     },
     {
       "title": "Do High Interest Rates Actually Bring Down Prices?",
@@ -45,7 +63,7 @@
     {
       "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
       "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "published": "Thu, 10 Dec 2026 14:11:42 +0000",
+      "published": "Thu, 10 Dec 2026 16:44:48 +0000",
       "sentiment": -0.15
     },
     {
@@ -57,7 +75,7 @@
     {
       "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
       "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
-      "published": "Thu, 10 Dec 2026 14:34:50 +0000",
+      "published": "Thu, 10 Dec 2026 14:34:51 +0000",
       "sentiment": 0.0
     },
     {
@@ -281,24 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
       "published": "Tue, 08 Dec 2026 01:06:58 +0000",
       "sentiment": -0.1
-    },
-    {
-      "title": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
-      "link": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-      "published": "Mon, 07 Dec 2026 23:32:11 +0000",
-      "sentiment": 0.05000000000000002
-    },
-    {
-      "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-      "published": "Tue, 08 Dec 2026 16:03:50 +0000",
-      "sentiment": 0.125
-    },
-    {
-      "title": "A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million",
-      "link": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
-      "published": "Mon, 07 Dec 2026 16:12:31 +0000",
-      "sentiment": -0.07590909090909093
     }
   ]
 }
