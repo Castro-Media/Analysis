@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+      "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 05:40:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
       "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 02:20:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 23:02:00 GMT",
       "sentiment": 0.005681818181818177
-    },
-    {
-      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
-      "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 19:41:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Apollo Elevates John Zito in CEO Succession Plan",
@@ -73,6 +73,12 @@
       "sentiment": 0.2125
     },
     {
+      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
+      "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 19:41:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Campbell’s Says Its Turnaround Is Starting to Take Hold",
       "link": "https://www.wsj.com/business/retail/campbells-says-turnaround-is-taking-hold-despite-lower-sales-3d8af24b?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 13:45:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/business/retail/chewy-sales-grow-on-strength-of-core-business-new-growth-areas-b085927a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 12:50:00 GMT",
       "sentiment": 0.04545454545454545
-    },
-    {
-      "title": "Wing Delays Drag on Boeing’s 737 Max Output",
-      "link": "https://www.wsj.com/logistics-report/wing-delays-drag-on-boeings-737-max-output-4281b84f?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 11:54:00 GMT",
-      "sentiment": -0.2
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -343,6 +343,12 @@
       "sentiment": 0.2265151515151515
     },
     {
+      "title": "Wing Delays Drag on Boeing’s 737 Max Output",
+      "link": "https://www.wsj.com/logistics-report/wing-delays-drag-on-boeings-737-max-output-4281b84f?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 11:54:00 GMT",
+      "sentiment": -0.2
+    },
+    {
       "title": "New Chip Shortage Looms Over Automakers",
       "link": "https://www.wsj.com/logistics-report/new-chip-shortage-looms-over-automakers-6197e86a?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 11:59:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/small-importers-worry-about-customs-crackdown-d65a6771?mod=pls_whats_news_us_business_f",
       "published": "Fri, 04 Dec 2026 12:18:00 GMT",
       "sentiment": -0.125
-    },
-    {
-      "title": "Customs Cracks Down at the Border, Rattling U.S. Importers",
-      "link": "https://www.wsj.com/logistics-report/customs-cracks-down-at-the-border-rattling-u-s-importers-6b4ba5be?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 17:00:00 GMT",
-      "sentiment": 0.08611111111111111
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -415,6 +415,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Customs Cracks Down at the Border, Rattling U.S. Importers",
+      "link": "https://www.wsj.com/logistics-report/customs-cracks-down-at-the-border-rattling-u-s-importers-6b4ba5be?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 03 Dec 2026 17:00:00 GMT",
+      "sentiment": 0.08611111111111111
+    },
+    {
       "title": "Cyber Startup Method Raises $140 Million  to Secure Critical Services",
       "link": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:03:00 GMT",
@@ -425,12 +431,6 @@
       "link": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:00:00 GMT",
       "sentiment": 0.05
-    },
-    {
-      "title": "The Collapse of a French Wine-Barrel Dealer Is Shaking Napa Valley",
-      "link": "https://www.wsj.com/business/the-collapse-of-a-french-wine-barrel-dealer-is-shaking-napa-valley-d1ecdf86?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "sentiment": -0.13333333333333333
     },
     {
       "title": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
