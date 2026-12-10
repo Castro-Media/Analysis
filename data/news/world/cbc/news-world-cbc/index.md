@@ -9,7 +9,7 @@ folder: news-world-cbc
 url: https://www.cbc.ca/webfeed/rss/rss-world
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-10T03:56
+last_fetched: 2026-12-10T04:56
 description: CBC | World News
 link: https://cbc.ca
 ---
