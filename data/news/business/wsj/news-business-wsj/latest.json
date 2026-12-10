@@ -205,12 +205,6 @@
       "sentiment": -0.09464285714285714
     },
     {
-      "title": "European TTF Gas Rises But LNG Supply Concerns Ease",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 08:34:00 GMT",
-      "sentiment": 0.19999999999999998
-    },
-    {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 21:56:00 GMT",
@@ -221,6 +215,12 @@
       "link": "https://www.wsj.com/business/energy-oil/oil-little-changed-amid-gulf-shipping-risks-resilient-exports-72af0849?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 17:59:00 GMT",
       "sentiment": -0.012499999999999997
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-024448a0?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 08 Dec 2026 22:00:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
@@ -355,12 +355,6 @@
       "sentiment": -0.2
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-024448a0?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 22:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "New Chip Shortage Looms Over Automakers",
       "link": "https://www.wsj.com/logistics-report/new-chip-shortage-looms-over-automakers-6197e86a?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 11:59:00 GMT",
@@ -371,6 +365,12 @@
       "link": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 03:00:00 GMT",
       "sentiment": 0.19047619047619047
+    },
+    {
+      "title": "Ford’s Quality Problems Spur High Stakes Overhaul",
+      "link": "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 07 Dec 2026 12:15:00 GMT",
+      "sentiment": 0.04693602693602694
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -463,16 +463,16 @@
       "sentiment": -0.4
     },
     {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
-      "sentiment": 0.15284090909090908
-    },
-    {
       "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
       "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 05:40:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
+      "sentiment": 0.15284090909090908
     },
     {
       "title": "Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.",
@@ -487,9 +487,9 @@
       "sentiment": 0.08
     },
     {
-      "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
-      "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
+      "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
+      "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
       "sentiment": 0.5
     },
     {

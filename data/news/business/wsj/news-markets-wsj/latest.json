@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Dow Drops at Open After November Inflation Remains High",
+      "title": "Stock Market Today: Stocks Slide After November Inflation Cements Expectations of Fed Hikes",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 09:58:08 GMT",
-      "sentiment": 0.08
+      "sentiment": -0.1
+    },
+    {
+      "title": "See JPMorgan’s Proposed Pyramid-Shaped London Skyscraper",
+      "link": "https://www.wsj.com/finance/banking/see-the-designs-for-jpmorgans-pyramid-shaped-london-skyscraper-1ae8baf9?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 15:29:00 GMT",
+      "sentiment": -0.02121212121212122
+    },
+    {
+      "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 14:54:00 GMT",
+      "sentiment": 0.11111111111111112
     },
     {
       "title": "A White Christmas Is the Last Thing Europe Needs",
@@ -29,18 +41,6 @@
       "link": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-      "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.26666666666666666
-    },
-    {
-      "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
-      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 22:38:00 GMT",
-      "sentiment": -0.20277777777777778
     },
     {
       "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
@@ -73,6 +73,12 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+      "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.26666666666666666
+    },
+    {
       "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
       "link": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 16:04:00 GMT",
@@ -97,10 +103,10 @@
       "sentiment": 0.5333333333333333
     },
     {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
-      "published": "Thu, 03 Dec 2026 21:53:00 GMT",
-      "sentiment": 0.2
+      "title": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+      "link": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 15:50:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Treasury Yields Choppy Following Unsurprising U.S. Inflation Data",
@@ -125,12 +131,6 @@
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 12:07:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 11:55:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
@@ -199,6 +199,12 @@
       "sentiment": 0.44999999999999996
     },
     {
+      "title": "Natural Gas Jumps to Nearly $4/mmBtu",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 15:20:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Gold Turns Lower Following Cooler CPI",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 14:34:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 11:46:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "European TTF Gas Rises But LNG Supply Concerns Ease",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 08:34:00 GMT",
-      "sentiment": 0.19999999999999998
     },
     {
       "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
@@ -229,10 +229,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Dollar Struggles For Direction After U.S. Inflation Data",
+      "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
       "link": "https://www.wsj.com/finance/currencies/too-early-to-bet-against-the-dollar-a585c677?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 14:01:00 GMT",
-      "sentiment": 0.0
+      "published": "Thu, 10 Dec 2026 15:11:00 GMT",
+      "sentiment": 0.23
+    },
+    {
+      "title": "The WSJ Dollar Index Falls 0.10% to 99.33",
+      "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 22:38:00 GMT",
+      "sentiment": -0.20277777777777778
     },
     {
       "title": "The WSJ Dollar Index Rises 0.09% to 99.43",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 14:05:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-      "link": "https://www.wsj.com/finance/currencies/bitcoins-backers-race-to-shore-up-defenses-amid-fears-of-ai-powered-attack-43086f9f?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.015000000000000003
     },
     {
       "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
