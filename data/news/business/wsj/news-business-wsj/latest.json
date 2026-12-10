@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
+      "sentiment": 0.15284090909090908
+    },
+    {
+      "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
+      "link": "https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.08
+    },
+    {
+      "title": "USDA Starts New Probe Into Two Brazilian Meatpackers",
+      "link": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 01:56:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "Cesar Chavez Accused of Sexual Misconduct Involving Children",
       "link": "https://www.wsj.com/us-news/law/cesar-chavez-accused-of-sexual-misconduct-involving-children-4ca43fd4?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 00:30:00 GMT",
@@ -13,28 +31,10 @@
       "sentiment": 0.005681818181818177
     },
     {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 22:18:00 GMT",
-      "sentiment": -0.0625
-    },
-    {
-      "title": "USDA Starts New Probe Into Two Brazilian Meatpackers",
-      "link": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 20:15:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
       "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
       "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 19:41:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
-      "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Apollo Elevates John Zito in CEO Succession Plan",
@@ -127,6 +127,12 @@
       "sentiment": 0.16565656565656567
     },
     {
+      "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
+      "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Spare Tires Are Disappearing From Cars. Too Bad Drivers Don’t Know It.",
       "link": "https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 10:30:00 GMT",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c?mod=pls_whats_news_us_business_f",
       "published": "Tue, 08 Dec 2026 02:00:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "AI Data Centers Are Starving Carmakers of Chips",
-      "link": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 08 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "Opinion | Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
@@ -469,10 +469,10 @@
       "sentiment": 0.0875
     },
     {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1, Gives Retention Bonuses to Other Executives",
+      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
       "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 22:18:00 GMT",
-      "sentiment": -0.0625
+      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
+      "sentiment": 0.15284090909090908
     },
     {
       "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
