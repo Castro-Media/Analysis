@@ -1,9 +1,21 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+      "title": "Stock Market Today: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
       "link": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 09:58:08 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Wall Street Fears Market Rally Will Be Collateral Damage in Fed’s Inflation Fight",
+      "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+      "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:21:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -29,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/tis-the-season-to-scoop-up-losing-stocks-368e1d70?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 11:32:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
-      "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 11:01:00 GMT",
-      "sentiment": 0.06818181818181818
     },
     {
       "title": "AI Selloff Creates Opportunity in Uranium Stocks",
@@ -67,12 +73,6 @@
       "sentiment": 0.20625
     },
     {
-      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
-      "link": "https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?mod=rss_markets_main",
-      "published": "Sun, 06 Dec 2026 10:30:00 GMT",
-      "sentiment": -0.13333333333333333
-    },
-    {
       "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
       "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 02:00:00 GMT",
@@ -103,33 +103,33 @@
       "sentiment": 0.5333333333333333
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:32:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:26:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:25:00 GMT",
-      "sentiment": 0.25
+      "title": "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears",
+      "link": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 22:45:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-ac0398a4?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:24:00 GMT",
+      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:57:00 GMT",
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-958754c2?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:56:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
       "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:24:00 GMT",
+      "published": "Thu, 10 Dec 2026 21:54:00 GMT",
       "sentiment": 0.5
     },
     {
@@ -137,6 +137,12 @@
       "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 16:25:00 GMT",
       "sentiment": 0.09999999999999998
+    },
+    {
+      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+      "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 11:01:00 GMT",
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "U.A.E. Combines Dubai, Abu Dhabi Stock Indices in New Benchmark",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 06:03:00 GMT",
       "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
-      "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 22:33:00 GMT",
-      "sentiment": 0.140625
     },
     {
       "title": "Opinion | Closing the Racial Gap in Accredited Investing",
@@ -199,6 +199,12 @@
       "sentiment": 0.44999999999999996
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8bf1a19a?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:52:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Focus on January Weather Lifts Natural Gas",
       "link": "https://www.wsj.com/finance/commodities-futures/european-ttf-gas-rises-but-lng-supply-concerns-ease-ded71900?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 20:37:00 GMT",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/gold-could-gain-up-to-20-next-year-industry-body-says-8590be4c?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 08:16:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 21:53:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Dollar Rises to 21-Month High on Rate-Rise Prospects",
@@ -289,6 +289,12 @@
       "sentiment": -0.171875
     },
     {
+      "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+      "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
+      "published": "Wed, 09 Dec 2026 22:33:00 GMT",
+      "sentiment": 0.140625
+    },
+    {
       "title": "Fed Hikes Rates",
       "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 21:20:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 00:00:00 GMT",
       "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "Markets Waver As Fed Decision Looms",
-      "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 21:37:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
