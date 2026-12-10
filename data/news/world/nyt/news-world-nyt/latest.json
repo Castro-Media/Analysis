@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "published": "Thu, 10 Dec 2026 05:01:10 +0000",
+      "sentiment": 0.19999999999999998
+    },
+    {
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+      "published": "Thu, 10 Dec 2026 05:01:07 +0000",
+      "sentiment": -0.09861111111111114
+    },
+    {
+      "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+      "published": "Thu, 10 Dec 2026 05:45:50 +0000",
+      "sentiment": -0.041666666666666664
+    },
+    {
       "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
       "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
       "published": "Wed, 09 Dec 2026 19:28:17 +0000",
@@ -67,42 +85,6 @@
       "sentiment": 0.5
     },
     {
-      "title": "Kenyan High Court Voids Health Deal With U.S.",
-      "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
-      "published": "Tue, 08 Dec 2026 22:09:16 +0000",
-      "sentiment": 0.16
-    },
-    {
-      "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
-      "link": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
-      "published": "Wed, 09 Dec 2026 08:23:30 +0000",
-      "sentiment": 0.125
-    },
-    {
-      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
-      "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
-      "published": "Tue, 08 Dec 2026 10:02:32 +0000",
-      "sentiment": -0.07499999999999998
-    },
-    {
-      "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
-      "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
-      "published": "Thu, 10 Dec 2026 05:45:49 +0000",
-      "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-      "published": "Thu, 10 Dec 2026 05:01:10 +0000",
-      "sentiment": 0.19999999999999998
-    },
-    {
-      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-      "published": "Thu, 10 Dec 2026 05:01:06 +0000",
-      "sentiment": -0.09861111111111114
-    },
-    {
       "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
       "link": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
       "published": "Thu, 10 Dec 2026 00:35:17 +0000",
@@ -117,7 +99,7 @@
     {
       "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
       "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
-      "published": "Thu, 10 Dec 2026 03:05:39 +0000",
+      "published": "Thu, 10 Dec 2026 08:24:59 +0000",
       "sentiment": -0.2
     },
     {
@@ -169,6 +151,12 @@
       "sentiment": -0.09090909090909091
     },
     {
+      "title": "Kenyan High Court Voids Health Deal With U.S.",
+      "link": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "published": "Tue, 08 Dec 2026 22:09:16 +0000",
+      "sentiment": 0.16
+    },
+    {
       "title": "Sustainable Shopping Tips",
       "link": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
       "published": "Tue, 08 Dec 2026 19:54:36 +0000",
@@ -191,6 +179,12 @@
       "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
       "published": "Wed, 09 Dec 2026 13:54:25 +0000",
       "sentiment": -0.05000000000000001
+    },
+    {
+      "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+      "published": "Wed, 09 Dec 2026 08:23:30 +0000",
+      "sentiment": 0.125
     },
     {
       "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
@@ -227,6 +221,12 @@
       "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
       "published": "Tue, 08 Dec 2026 20:59:21 +0000",
       "sentiment": -0.04
+    },
+    {
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "published": "Tue, 08 Dec 2026 10:02:32 +0000",
+      "sentiment": -0.07499999999999998
     },
     {
       "title": "Who is Ulrich Siegmund?",
@@ -329,12 +329,6 @@
       "link": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
       "published": "Tue, 08 Dec 2026 17:43:56 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Deadly Business of Fishing in Yemen",
-      "link": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-      "published": "Tue, 08 Dec 2026 16:17:42 +0000",
-      "sentiment": 0.15
     }
   ]
 }
