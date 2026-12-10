@@ -1,9 +1,33 @@
 {
   "entries": [
     {
+      "title": "Europe’s Richest Person Hails From Fast Fashion",
+      "link": "https://www.nytimes.com/2026/12/10/style/amancio-ortega-bernard-arnault-richest-person-europe.html",
+      "published": "Thu, 10 Dec 2026 13:44:15 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+      "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+      "published": "Thu, 10 Dec 2026 14:49:24 +0000",
+      "sentiment": 0.3055555555555556
+    },
+    {
+      "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
+      "link": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
+      "published": "Thu, 10 Dec 2026 13:16:53 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Kevin Warsh’s New Challenge at the Fed",
+      "link": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
+      "published": "Thu, 10 Dec 2026 13:00:38 +0000",
+      "sentiment": 0.31212121212121213
+    },
+    {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/heres-the-latest",
-      "published": "Thu, 10 Dec 2026 10:43:46 +0000",
+      "published": "Thu, 10 Dec 2026 14:21:36 +0000",
       "sentiment": 0.5
     },
     {
@@ -21,7 +45,7 @@
     {
       "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
       "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "published": "Thu, 10 Dec 2026 12:41:32 +0000",
+      "published": "Thu, 10 Dec 2026 14:11:42 +0000",
       "sentiment": -0.15
     },
     {
@@ -33,7 +57,7 @@
     {
       "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
       "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
-      "published": "Thu, 10 Dec 2026 10:02:14 +0000",
+      "published": "Thu, 10 Dec 2026 14:34:50 +0000",
       "sentiment": 0.0
     },
     {
@@ -45,7 +69,7 @@
     {
       "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
       "link": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
-      "published": "Thu, 10 Dec 2026 05:25:22 +0000",
+      "published": "Thu, 10 Dec 2026 13:44:23 +0000",
       "sentiment": -0.2
     },
     {
@@ -110,7 +134,7 @@
     },
     {
       "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-      "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+      "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
       "published": "Thu, 10 Dec 2026 00:44:30 +0000",
       "sentiment": 0.22083333333333335
     },
@@ -275,30 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/07/business/dealbook/a24-400-million-fundraising.html",
       "published": "Mon, 07 Dec 2026 16:12:31 +0000",
       "sentiment": -0.07590909090909093
-    },
-    {
-      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-      "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
-      "published": "Mon, 07 Dec 2026 15:18:30 +0000",
-      "sentiment": 0.3
-    },
-    {
-      "title": "‘The Odyssey’ Leads Golden Globe Nominations",
-      "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
-      "published": "Mon, 07 Dec 2026 15:06:46 +0000",
-      "sentiment": 0.3
-    },
-    {
-      "title": "New York Times Co. to Buy Letterboxd for $330 Million",
-      "link": "https://www.nytimes.com/2026/12/07/business/media/new-york-times-letterboxd-330-million.html",
-      "published": "Mon, 07 Dec 2026 14:26:45 +0000",
-      "sentiment": 0.2681818181818182
-    },
-    {
-      "title": "Gaming Out the Fates of SpaceX and Tesla",
-      "link": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
-      "published": "Mon, 07 Dec 2026 12:57:15 +0000",
-      "sentiment": 0.037500000000000006
     }
   ]
 }

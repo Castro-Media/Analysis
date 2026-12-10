@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "published": "Thu, 10 Dec 2026 11:36:39 +0000",
+      "published": "Thu, 10 Dec 2026 13:42:04 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+      "published": "Thu, 10 Dec 2026 13:25:23 +0000",
+      "sentiment": -0.05
     },
     {
       "title": "China Secretly Tried U.S. Seismologist Before Trump-Xi Meeting, Wife Says",
@@ -13,16 +19,28 @@
       "sentiment": -0.2
     },
     {
+      "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+      "published": "Thu, 10 Dec 2026 14:00:27 +0000",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Nobel Peace Laureate Condemns U.S. Sanctions on International Court",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+      "published": "Thu, 10 Dec 2026 14:42:49 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
       "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-      "published": "Thu, 10 Dec 2026 10:02:08 +0000",
+      "published": "Thu, 10 Dec 2026 10:02:09 +0000",
       "sentiment": -0.1277777777777778
     },
     {
-      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+      "title": "How the U.S. Economic War Broke Iran’s Once-Praised Health System",
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
-      "published": "Thu, 10 Dec 2026 05:01:10 +0000",
-      "sentiment": 0.19999999999999998
+      "published": "Thu, 10 Dec 2026 14:47:58 +0000",
+      "sentiment": 0.09166666666666667
     },
     {
       "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
@@ -67,33 +85,21 @@
       "sentiment": 0.0
     },
     {
-      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
-      "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
-      "published": "Wed, 09 Dec 2026 21:14:57 +0000",
-      "sentiment": 0.2215909090909091
-    },
-    {
-      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-      "published": "Wed, 09 Dec 2026 19:20:32 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
-      "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-      "published": "Wed, 09 Dec 2026 19:52:30 +0000",
-      "sentiment": -0.13101851851851853
+      "title": "Eisenkot compromises on ultra-Orthodox military service in coalition deal.",
+      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+      "published": "Thu, 10 Dec 2026 13:40:46 +0000",
+      "sentiment": -0.1
     },
     {
       "title": "Eisenkot faces the daunting challenge of repairing ties with the United States.",
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
-      "published": "Thu, 10 Dec 2026 12:34:28 +0000",
+      "published": "Thu, 10 Dec 2026 13:54:42 +0000",
       "sentiment": 0.0
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-      "published": "Thu, 10 Dec 2026 12:00:26 +0000",
+      "published": "Thu, 10 Dec 2026 14:14:11 +0000",
       "sentiment": 0.5
     },
     {
@@ -105,7 +111,7 @@
     {
       "title": "Is Javier Milei Making Argentina Great Again?",
       "link": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
-      "published": "Thu, 10 Dec 2026 10:01:37 +0000",
+      "published": "Thu, 10 Dec 2026 13:50:24 +0000",
       "sentiment": 0.39999999999999997
     },
     {
@@ -163,16 +169,34 @@
       "sentiment": 0.22000000000000003
     },
     {
+      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+      "link": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+      "published": "Wed, 09 Dec 2026 21:14:57 +0000",
+      "sentiment": 0.2215909090909091
+    },
+    {
       "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
       "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
       "published": "Wed, 09 Dec 2026 16:46:34 +0000",
       "sentiment": -0.15555555555555556
     },
     {
+      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+      "published": "Wed, 09 Dec 2026 19:20:32 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
       "link": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
       "published": "Wed, 09 Dec 2026 10:05:19 +0000",
       "sentiment": 0.03
+    },
+    {
+      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+      "link": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+      "published": "Wed, 09 Dec 2026 19:52:30 +0000",
+      "sentiment": -0.13101851851851853
     },
     {
       "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
@@ -311,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
       "published": "Tue, 08 Dec 2026 22:20:37 +0000",
       "sentiment": 0.125
-    },
-    {
-      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-      "published": "Tue, 08 Dec 2026 14:57:26 +0000",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
-      "link": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
-      "published": "Tue, 08 Dec 2026 00:52:05 +0000",
-      "sentiment": 0.1590909090909091
     }
   ]
 }
