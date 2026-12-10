@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/10/business/inflation-cpi-report-november/heres-the-latest",
+      "published": "Thu, 10 Dec 2026 10:43:46 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Do High Interest Rates Actually Bring Down Prices?",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+      "published": "Thu, 10 Dec 2026 10:43:20 +0000",
+      "sentiment": 0.1542222222222222
+    },
+    {
+      "title": "Tools to Measure the Economy Are Getting an Upgrade",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+      "published": "Thu, 10 Dec 2026 10:04:24 +0000",
+      "sentiment": 0.28727272727272724
+    },
+    {
+      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "published": "Thu, 10 Dec 2026 10:03:31 +0000",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Must-See Items From the NBC Archives: ‘Seinfeld’ Costumes, ‘Friends’ Props and More",
+      "link": "https://www.nytimes.com/2026/12/10/style/nbc-archives-100th-anniversary.html",
+      "published": "Thu, 10 Dec 2026 10:03:08 +0000",
+      "sentiment": 0.4285714285714286
+    },
+    {
+      "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+      "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+      "published": "Thu, 10 Dec 2026 10:02:14 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The DoorDash and Instacart Delivery Hustle",
+      "link": "https://www.nytimes.com/2026/12/10/business/doordash-instacart-delivery-workers-holidays.html",
+      "published": "Thu, 10 Dec 2026 10:01:59 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
       "link": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
       "published": "Thu, 10 Dec 2026 05:25:22 +0000",
@@ -21,7 +63,7 @@
     {
       "title": "House Votes to Ban Sales of Chinese Cars in the U.S.",
       "link": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
-      "published": "Thu, 10 Dec 2026 02:38:18 +0000",
+      "published": "Thu, 10 Dec 2026 09:40:33 +0000",
       "sentiment": 0.0
     },
     {
@@ -257,48 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html",
       "published": "Mon, 07 Dec 2026 12:57:15 +0000",
       "sentiment": 0.037500000000000006
-    },
-    {
-      "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-      "published": "Mon, 07 Dec 2026 23:32:55 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-      "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html",
-      "published": "Mon, 07 Dec 2026 10:03:02 +0000",
-      "sentiment": -0.10833333333333334
-    },
-    {
-      "title": "Food Banks Need Protein, Too. Will a Herd of Bison Help?",
-      "link": "https://www.nytimes.com/2026/12/07/dining/food-banks-protein-bison-donations.html",
-      "published": "Mon, 07 Dec 2026 18:47:10 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
-      "link": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
-      "published": "Mon, 07 Dec 2026 20:50:18 +0000",
-      "sentiment": -0.22000000000000003
-    },
-    {
-      "title": "These Classic Cars Also Have a Secret Weapon",
-      "link": "https://www.nytimes.com/2026/12/07/business/classic-cars-evs-restomods.html",
-      "published": "Mon, 07 Dec 2026 19:06:03 +0000",
-      "sentiment": -0.03232323232323234
-    },
-    {
-      "title": "A.I. Toys Remain Easy to Buy Despite Efforts to Keep Them From Children",
-      "link": "https://www.nytimes.com/2026/12/06/technology/toys-ai-amazon-ebay.html",
-      "published": "Sun, 06 Dec 2026 14:47:28 +0000",
-      "sentiment": -0.055555555555555546
-    },
-    {
-      "title": "My Boss Is Telling Me When to Use My P.T.O.",
-      "link": "https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html",
-      "published": "Sun, 06 Dec 2026 10:02:18 +0000",
-      "sentiment": 0.0
     }
   ]
 }

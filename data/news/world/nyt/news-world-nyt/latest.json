@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "published": "Thu, 10 Dec 2026 09:57:41 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "U.S. Seismologist",
+      "link": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+      "published": "Thu, 10 Dec 2026 10:16:56 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "published": "Thu, 10 Dec 2026 10:02:08 +0000",
+      "sentiment": -0.1277777777777778
+    },
+    {
       "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
       "published": "Thu, 10 Dec 2026 05:01:10 +0000",
@@ -67,22 +85,16 @@
       "sentiment": -0.13101851851851853
     },
     {
-      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-      "published": "Wed, 09 Dec 2026 16:46:34 +0000",
-      "sentiment": -0.15555555555555556
+      "title": "Is Javier Milei Making Argentina Great Again?",
+      "link": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
+      "published": "Thu, 10 Dec 2026 10:01:37 +0000",
+      "sentiment": 0.39999999999999997
     },
     {
-      "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
-      "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
-      "published": "Wed, 09 Dec 2026 03:38:56 +0000",
-      "sentiment": 0.0625
-    },
-    {
-      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-      "published": "Wed, 09 Dec 2026 19:27:05 +0000",
-      "sentiment": 0.5
+      "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
+      "published": "Thu, 10 Dec 2026 10:00:19 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
@@ -117,7 +129,7 @@
     {
       "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
       "link": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
-      "published": "Wed, 09 Dec 2026 22:20:39 +0000",
+      "published": "Thu, 10 Dec 2026 09:17:36 +0000",
       "sentiment": 0.0
     },
     {
@@ -133,10 +145,22 @@
       "sentiment": 0.22000000000000003
     },
     {
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "published": "Wed, 09 Dec 2026 16:46:34 +0000",
+      "sentiment": -0.15555555555555556
+    },
+    {
       "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
       "link": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
       "published": "Wed, 09 Dec 2026 10:05:19 +0000",
       "sentiment": 0.03
+    },
+    {
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "published": "Wed, 09 Dec 2026 19:27:05 +0000",
+      "sentiment": 0.5
     },
     {
       "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
@@ -167,6 +191,12 @@
       "link": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
       "published": "Tue, 08 Dec 2026 20:40:23 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "published": "Wed, 09 Dec 2026 03:38:56 +0000",
+      "sentiment": 0.0625
     },
     {
       "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
@@ -287,48 +317,6 @@
       "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
       "published": "Tue, 08 Dec 2026 05:43:52 +0000",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Migrants Deported to Third Countries Report Abuse and Trauma, Study Finds",
-      "link": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html",
-      "published": "Tue, 08 Dec 2026 18:45:08 +0000",
-      "sentiment": 0.0375
-    },
-    {
-      "title": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
-      "link": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
-      "published": "Wed, 09 Dec 2026 02:26:45 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Hottest Destination Wedding of 2027: Stonehenge",
-      "link": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
-      "published": "Mon, 07 Dec 2026 14:40:07 +0000",
-      "sentiment": 0.1125
-    },
-    {
-      "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-      "published": "Mon, 07 Dec 2026 14:52:34 +0000",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "El Niño Is Here, and It’s Brutal",
-      "link": "https://www.nytimes.com/2026/12/07/podcasts/the-daily/el-nino-weather-peru-carlifornia.html",
-      "published": "Mon, 07 Dec 2026 11:00:11 +0000",
-      "sentiment": -0.875
-    },
-    {
-      "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-      "published": "Mon, 07 Dec 2026 16:01:51 +0000",
-      "sentiment": 0.14727272727272728
-    },
-    {
-      "title": "Is There Life Beyond Earth?",
-      "link": "https://www.nytimes.com/2026/12/07/science/evolution-life-planets.html",
-      "published": "Tue, 08 Dec 2026 17:43:56 +0000",
-      "sentiment": 0.0
     }
   ]
 }
