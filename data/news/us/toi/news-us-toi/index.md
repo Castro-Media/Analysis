@@ -9,7 +9,7 @@ folder: news-us-toi
 url: https://timesofindia.indiatimes.com/rssfeeds_us/72258322.cms
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-09T23:54
+last_fetched: 2026-12-10T01:07
 description: US News from the Times of India
 link: https://timesofindia.indiatimes.com
 ---
