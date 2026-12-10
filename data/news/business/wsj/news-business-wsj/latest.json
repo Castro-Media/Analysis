@@ -1,13 +1,25 @@
 {
   "entries": [
     {
+      "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
+      "link": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 18:45:00 GMT",
+      "sentiment": 0.21428571428571427
+    },
+    {
+      "title": "Law Firm Cahill Gordon to Merge With Hogan Lovells Cadwalader",
+      "link": "https://www.wsj.com/us-news/law/law-firm-cahill-gordon-to-merge-with-hogan-lovells-cadwalader-59dcbb9a?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 18:32:00 GMT",
+      "sentiment": -0.01060606060606061
+    },
+    {
       "title": "How Lego Trounced the Rest of the Toy Industry",
       "link": "https://www.wsj.com/business/retail/how-lego-trounced-the-rest-of-the-toy-industry-14cdb1af?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 17:50:00 GMT",
       "sentiment": -0.5
     },
     {
-      "title": "The Long and Messy Quest to Make a Spoon That Mimics the Taste of Salt",
+      "title": "The Long and Messy Quest to Make an Electric Spoon That Tastes Like Salt",
       "link": "https://www.wsj.com/business/the-long-and-messy-quest-to-make-a-spoon-that-mimics-the-taste-of-salt-7671614a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 16:30:00 GMT",
       "sentiment": 0.09
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 12:32:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
-      "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 11:01:00 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Why Dan Schulman Says Playing to Win Is More Than a Slogan",
-      "link": "https://www.wsj.com/business/why-dan-schulman-says-playing-to-win-is-more-than-a-slogan-16ef6333?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 10:58:00 GMT",
-      "sentiment": 0.65
     },
     {
       "title": "French Broadcasters TF1, M6 Shares Climb on Plan to Revive Tie-Up",
@@ -433,6 +433,18 @@
       "sentiment": 0.05
     },
     {
+      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+      "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 11:01:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "Why Dan Schulman Says Playing to Win Is More Than a Slogan",
+      "link": "https://www.wsj.com/business/why-dan-schulman-says-playing-to-win-is-more-than-a-slogan-16ef6333?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 10:58:00 GMT",
+      "sentiment": 0.65
+    },
+    {
       "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
       "link": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 05:40:00 GMT",
@@ -449,18 +461,6 @@
       "link": "https://www.wsj.com/business/usda-starts-new-probe-into-two-brazilian-meatpackers-0cd0e568?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 01:56:00 GMT",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Cesar Chavez Accused of Sexual Misconduct Involving Children",
-      "link": "https://www.wsj.com/us-news/law/cesar-chavez-accused-of-sexual-misconduct-involving-children-4ca43fd4?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 00:30:00 GMT",
-      "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
-      "link": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 23:02:00 GMT",
-      "sentiment": 0.005681818181818177
     },
     {
       "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
@@ -487,10 +487,10 @@
       "sentiment": 0.0875
     },
     {
-      "title": "PepsiCo Tried to Put Chips and Soda on the Same Delivery Trucks. It Didn’t Work.",
-      "link": "https://www.wsj.com/business/retail/pepsico-tried-to-put-chips-and-soda-on-the-same-delivery-trucks-it-didnt-work-feeecf45?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 19:41:00 GMT",
-      "sentiment": 0.25
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+      "link": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 06:20:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Best Small-Business Loans in December 2026",
