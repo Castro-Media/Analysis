@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Fire Injures Three in Beleaguered Manhattan Tower",
+      "link": "https://www.wsj.com/us-news/fire-injures-three-in-beleaguered-manhattan-tower-eeb7af66?mod=rss_usnews",
+      "published": "Thu, 10 Dec 2026 17:50:00 GMT",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Trump Calls for Tougher Sentences for Juveniles After Fatal NYC Subway Attack",
+      "link": "https://www.wsj.com/us-news/trump-calls-for-tougher-sentences-for-juveniles-after-fatal-nyc-subway-attack-e3e8f33a?mod=rss_usnews",
+      "published": "Thu, 10 Dec 2026 17:29:00 GMT",
+      "sentiment": 0.35714285714285715
+    },
+    {
       "title": "Luigi Mangione Can Face State Murder Trial for UnitedHealthcare CEO’s Killing",
       "link": "https://www.wsj.com/us-news/law/luigi-mangione-can-face-state-murder-trial-for-unitedhealthcare-ceos-killing-9504802a?mod=rss_usnews",
       "published": "Thu, 10 Dec 2026 15:49:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/us-news/law/cesar-chavez-accused-of-sexual-misconduct-involving-children-4ca43fd4?mod=rss_usnews",
       "published": "Thu, 10 Dec 2026 00:30:00 GMT",
       "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
-      "link": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=rss_usnews",
-      "published": "Wed, 09 Dec 2026 23:02:00 GMT",
-      "sentiment": 0.005681818181818177
-    },
-    {
-      "title": "Attorney General Blasts Mamdani Over Response to Fatal Subway Attack",
-      "link": "https://www.wsj.com/us-news/attorney-general-blasts-mamdani-over-response-to-fatal-subway-attack-f8a35e89?mod=rss_usnews",
-      "published": "Wed, 09 Dec 2026 22:43:00 GMT",
-      "sentiment": 0.09318181818181819
     },
     {
       "title": "A University Cut Ties With Greek Life. The Frats Went Rogue.",
@@ -163,6 +163,18 @@
       "sentiment": -0.15
     },
     {
+      "title": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
+      "link": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=rss_usnews",
+      "published": "Wed, 09 Dec 2026 23:02:00 GMT",
+      "sentiment": 0.005681818181818177
+    },
+    {
+      "title": "Attorney General Blasts Mamdani Over Response to Fatal Subway Attack",
+      "link": "https://www.wsj.com/us-news/attorney-general-blasts-mamdani-over-response-to-fatal-subway-attack-f8a35e89?mod=rss_usnews",
+      "published": "Wed, 09 Dec 2026 22:43:00 GMT",
+      "sentiment": 0.09318181818181819
+    },
+    {
       "title": "Mamdani Tackles Street Homelessness After Complaints Over Encampments",
       "link": "https://www.wsj.com/us-news/mamdani-tackles-street-homelessness-after-complaints-over-encampments-4ccacd3c?mod=rss_usnews",
       "published": "Wed, 09 Dec 2026 18:47:00 GMT",
@@ -179,18 +191,6 @@
       "link": "https://www.wsj.com/us-news/mamdani-seeks-tax-hikes-on-wealthy-new-yorkers-and-businesses-53d6cf84?mod=rss_usnews",
       "published": "Wed, 09 Dec 2026 01:47:00 GMT",
       "sentiment": 0.3840909090909091
-    },
-    {
-      "title": "Trump to Spend 23 Days in Florida, Longest Stretch of His Presidency",
-      "link": "https://www.wsj.com/politics/policy/trump-to-spend-23-days-in-florida-longest-stretch-of-his-presidency-daa2220d?mod=rss_usnews",
-      "published": "Tue, 08 Dec 2026 19:01:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nearly Two Million Fewer Children Are on Food Stamps",
-      "link": "https://www.wsj.com/politics/policy/nearly-two-million-fewer-children-are-on-food-stamps-1a46e3f5?mod=rss_usnews",
-      "published": "Tue, 08 Dec 2026 16:10:00 GMT",
-      "sentiment": 0.05
     },
     {
       "title": "American Bar Association Stripped of Ability to Accredit Law Schools",
