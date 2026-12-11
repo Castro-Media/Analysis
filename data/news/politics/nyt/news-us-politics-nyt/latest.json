@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
+      "published": "Fri, 11 Dec 2026 02:26:29 +0000",
+      "sentiment": 0.6
+    },
+    {
+      "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "published": "Fri, 11 Dec 2026 02:32:20 +0000",
+      "sentiment": -0.022916666666666658
+    },
+    {
       "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
       "link": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
       "published": "Fri, 11 Dec 2026 01:00:16 +0000",
@@ -19,9 +31,9 @@
       "sentiment": 0.0
     },
     {
-      "title": "Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
       "link": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
-      "published": "Thu, 10 Dec 2026 23:14:57 +0000",
+      "published": "Thu, 10 Dec 2026 23:14:58 +0000",
       "sentiment": 0.0625
     },
     {
@@ -119,12 +131,6 @@
       "link": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
       "published": "Thu, 10 Dec 2026 19:32:00 +0000",
       "sentiment": 0.0590909090909091
-    },
-    {
-      "title": "House Passes Bill Limiting Stock Trades Across the Government",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
-      "published": "Thu, 10 Dec 2026 01:23:00 +0000",
-      "sentiment": 0.03125
     }
   ]
 }
