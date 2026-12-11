@@ -9,7 +9,7 @@ folder: news-politics-bbc
 url: https://feeds.bbci.co.uk/news/politics/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-11T21:55
+last_fetched: 2026-12-11T23:54
 description: BBC News Politics
 link: http://bbc.co.uk
 ---
