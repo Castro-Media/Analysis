@@ -1,16 +1,52 @@
 {
   "entries": [
     {
-      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-      "published": "Fri, 11 Dec 2026 14:32:03 +0000",
-      "sentiment": -0.05
+      "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
+      "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
+      "published": "Fri, 11 Dec 2026 16:29:23 +0000",
+      "sentiment": -0.04090909090909091
+    },
+    {
+      "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+      "link": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
+      "published": "Fri, 11 Dec 2026 16:36:21 +0000",
+      "sentiment": 0.10714285714285714
+    },
+    {
+      "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+      "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+      "published": "Fri, 11 Dec 2026 16:05:50 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Carnival Agrees to Pay $10.1 Million for Wastewater Violations",
+      "link": "https://www.nytimes.com/2026/12/11/travel/carnival-cruise-line-water-violations.html",
+      "published": "Fri, 11 Dec 2026 15:55:49 +0000",
+      "sentiment": 0.175
+    },
+    {
+      "title": "Ireland’s Rapid Economy Growth Exposes Affordable Housing Gap",
+      "link": "https://www.nytimes.com/2026/12/11/business/ireland-economy-growth-tax-housing.html",
+      "published": "Fri, 11 Dec 2026 15:53:44 +0000",
+      "sentiment": 0.037500000000000006
+    },
+    {
+      "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "published": "Fri, 11 Dec 2026 15:27:08 +0000",
+      "sentiment": 0.19545454545454544
     },
     {
       "title": "Oil Prices Drop to Lowest Level in Months",
       "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-      "published": "Fri, 11 Dec 2026 14:30:54 +0000",
+      "published": "Fri, 11 Dec 2026 15:04:25 +0000",
       "sentiment": -0.05185185185185185
+    },
+    {
+      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+      "published": "Fri, 11 Dec 2026 14:32:03 +0000",
+      "sentiment": -0.05
     },
     {
       "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
@@ -27,7 +63,7 @@
     {
       "title": "What to Know About the U.S. Blockade of Cuba",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-      "published": "Fri, 11 Dec 2026 14:31:36 +0000",
+      "published": "Fri, 11 Dec 2026 15:39:36 +0000",
       "sentiment": 0.1
     },
     {
@@ -39,7 +75,7 @@
     {
       "title": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
       "link": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
-      "published": "Fri, 11 Dec 2026 10:00:59 +0000",
+      "published": "Fri, 11 Dec 2026 15:06:53 +0000",
       "sentiment": -0.10750000000000001
     },
     {
@@ -263,42 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
       "published": "Wed, 09 Dec 2026 18:32:24 +0000",
       "sentiment": -0.05
-    },
-    {
-      "title": "These Documents Are Missing From the Epstein Files",
-      "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-      "published": "Wed, 09 Dec 2026 19:34:56 +0000",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Are You Thinking About Retiring? We Want to Hear From You.",
-      "link": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
-      "published": "Wed, 09 Dec 2026 10:02:16 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-      "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-      "published": "Fri, 11 Dec 2026 14:53:34 +0000",
-      "sentiment": 0.075
-    },
-    {
-      "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
-      "link": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
-      "published": "Wed, 09 Dec 2026 19:45:08 +0000",
-      "sentiment": 0.04545454545454545
-    },
-    {
-      "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-      "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
-      "published": "Wed, 09 Dec 2026 19:35:29 +0000",
-      "sentiment": 0.375
-    },
-    {
-      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
-      "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
-      "published": "Wed, 09 Dec 2026 14:25:50 +0000",
-      "sentiment": 0.16666666666666666
     }
   ]
 }

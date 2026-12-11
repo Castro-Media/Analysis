@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "title": "New York or Nowhere creator dishes on his new NYC store, Knicks bonanza and his next collab",
+      "link": "https://nypost.com/2026/12/11/lifestyle/new-york-or-nowhere-founder-quincy-moore-opens-second-nyc-store/",
+      "published": "Fri, 11 Dec 2026 11:54:24 -0500",
+      "sentiment": 0.10227272727272727
+    },
+    {
+      "title": "Masked Pokémon card thieves lead California cops on terrifying wrong-way chase after brazen heist",
+      "link": "https://nypost.com/2026/12/11/us-news/anaheim-pokemon-card-theft-suspects-lead-police-on-wrong-way-freeway-chase/",
+      "published": "Fri, 11 Dec 2026 11:37:13 -0500",
+      "sentiment": -0.5518518518518518
+    },
+    {
+      "title": "Cops send urgent holiday warning after robbers dressed as Amazon drivers tie up NJ teen in home invasion",
+      "link": "https://nypost.com/2026/12/11/us-news/cops-send-urgent-holiday-warning-after-robbers-dressed-as-amazon-drivers-tie-up-teen-in-home-invasion/",
+      "published": "Fri, 11 Dec 2026 11:37:06 -0500",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "Angry Elon Musk in NYC court with baby mama Ashley St. Clair over nasty custody battle",
+      "link": "https://nypost.com/2026/12/11/us-news/angry-elon-musk-in-nyc-court-with-baby-mama-ashley-st-clair-over-nasty-custody-battle/",
+      "published": "Fri, 11 Dec 2026 11:30:05 -0500",
+      "sentiment": -0.625
+    },
+    {
+      "title": "NYC Santas spend $2K on red suits — and battle Grinch-y muggers — to keep holiday magic alive",
+      "link": "https://nypost.com/2026/12/11/lifestyle/veteran-nyc-santa-glen-heroy-reveals-what-it-takes-to-play-the-big-man-in-2026/",
+      "published": "Fri, 11 Dec 2026 11:18:38 -0500",
+      "sentiment": 0.24727272727272726
+    },
+    {
+      "title": "LA man opens fire on burglars trying to break into his Hollywood Hills home — as his mother calls 911",
+      "link": "https://nypost.com/2026/12/11/us-news/hollywood-hills-man-opens-fire-on-would-be-burglars-as-mother-calls-911/",
+      "published": "Fri, 11 Dec 2026 10:45:46 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Incoming Florida first lady calls ‘parental empowerment’ the ‘new normal’ after DeSantis’ education reforms",
+      "link": "https://nypost.com/2026/12/11/us-news/incoming-florida-first-lady-says-parental-empowerment-is-the-new-normal-after-desantis-reforms/",
+      "published": "Fri, 11 Dec 2026 10:21:03 -0500",
+      "sentiment": 0.15324675324675324
+    },
+    {
+      "title": "John Bolton could be sent to higher-security prison amid fears Iran will target ex-Trump adviser behind bars",
+      "link": "https://nypost.com/2026/12/11/us-news/john-bolton-could-be-sent-to-higher-security-prison-amid-fears-iran-will-target-ex-trump-adviser-behind-bars/",
+      "published": "Fri, 11 Dec 2026 10:14:37 -0500",
+      "sentiment": -0.3192857142857143
+    },
+    {
+      "title": "‘Making a Murderer’ subject Brendan Dassey asks to be released early from life sentence after serving 20 years",
+      "link": "https://nypost.com/2026/12/11/us-news/making-a-murderer-subject-brendan-dassey-asks-to-be-released-early-from-life-prison-sentence/",
+      "published": "Fri, 11 Dec 2026 10:05:51 -0500",
+      "sentiment": -0.05555555555555555
+    },
+    {
+      "title": "NY AG Tish James makes decision on running for Chuck Schumer’s Senate seat in 2028",
+      "link": "https://nypost.com/2026/12/11/us-news/ny-ag-letitia-james-makes-decision-on-running-for-chuck-schumers-senate-seat-in-2028/",
+      "published": "Fri, 11 Dec 2026 10:05:47 -0500",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Shocking texts show how JPMorgan ‘sex slave’ accuser coached sister to lie for his lurid lawsuit: doc",
+      "link": "https://nypost.com/2026/12/11/us-news/shocking-texts-show-how-jpmorgan-sex-slave-accuser-coached-sister-to-lie-for-lawsuit-doc/",
+      "published": "Fri, 11 Dec 2026 10:00:00 -0500",
+      "sentiment": -0.13333333333333333
+    },
+    {
+      "title": "LA group wants to kill free street parking and jack up meter fees",
+      "link": "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
+      "published": "Fri, 11 Dec 2026 10:00:00 -0500",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Twisted trans Muslim protester arrested for alleged vile threats against kids at Christmas tree event: cops",
+      "link": "https://nypost.com/2026/12/11/us-news/twisted-trans-muslim-protester-busted-for-vile-threats-against-kids-at-christmas-tree-event-cops/",
+      "published": "Fri, 11 Dec 2026 09:58:51 -0500",
+      "sentiment": -0.19999999999999998
+    },
+    {
       "title": "Mamdani embarrassingly botches Hanukkah tribute, blames speechwriter: ‘It’s not me’",
       "link": "https://nypost.com/2026/12/11/us-news/mayor-zohran-mamdani-blames-speechwriter-for-hanukkah-gaffe/",
       "published": "Fri, 11 Dec 2026 09:38:41 -0500",
@@ -35,84 +113,6 @@
       "link": "https://nypost.com/2026/12/11/us-news/rand-paul-eyes-2028-white-house-bid-to-take-on-gop-over-forever-wars-spending-and-tariffs/",
       "published": "Fri, 11 Dec 2026 07:02:47 -0500",
       "sentiment": -0.3499999999999999
-    },
-    {
-      "title": "11 FDNY firefighters hurt, 4 seriously injured, after two firetrucks collided in Brooklyn",
-      "link": "https://nypost.com/2026/12/11/us-news/11-fdny-firefighters-hurt-4-seriously-injured-after-two-firetrucks-collided-in-brooklyn/",
-      "published": "Fri, 11 Dec 2026 07:00:29 -0500",
-      "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "NY Medicaid middlemen are getting fat paychecks — despite losing billions to fraud each year",
-      "link": "https://nypost.com/2026/12/11/us-news/ny-medicaid-middlemen-are-getting-fat-paychecks-despite-losing-billions-to-fraud-each-year/",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0500",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Pricey controversial sculptures rescued from NYC’s East River after barge crash knocks them into depths",
-      "link": "https://nypost.com/2026/12/11/us-news/controversial-sculptures-rescued-from-nycs-east-river-after-barge-crash/",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0500",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Hamas-loving Turkish charity poured $75M into nonprofit behind swanky NYC dorm",
-      "link": "https://nypost.com/2026/12/11/us-news/hamas-loving-turkish-charity-poured-75m-into-nonprofit-behind-swanky-nyc-dorm/",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0500",
-      "sentiment": -0.4
-    },
-    {
-      "title": "Locals fight to save Brooklyn’s ‘Eiffel Tower’ from demolition after landmark status snub",
-      "link": "https://nypost.com/2026/12/11/us-news/locals-fight-to-save-brooklyns-eiffel-tower-from-demolition-after-landmark-status-snub/",
-      "published": "Fri, 11 Dec 2026 07:00:00 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Post’s 225 icons: Madonna’s sustained longevity shows why she is the Queen of Pop",
-      "link": "https://nypost.com/2026/12/11/us-news/the-posts-225-icons-madonnas-sustained-longevity-shows-why-she-is-the-queen-of-pop/",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0500",
-      "sentiment": 0.375
-    },
-    {
-      "title": "13-year-old accused of brutally murdering Jacky Liang on NYC subway delivers first words from juvie lockup",
-      "link": "https://nypost.com/2026/12/11/us-news/first-words-of-13-year-old-accused-of-brutally-murdering-jacky-liang-on-nyc-subway/",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0500",
-      "sentiment": -0.20833333333333334
-    },
-    {
-      "title": "Nine injured, including two firefighters, in Bronx apartment building blaze",
-      "link": "https://nypost.com/2026/12/11/us-news/nyc-apartment-fire-leaves-nine-injured/",
-      "published": "Fri, 11 Dec 2026 05:47:08 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Wicked grandmother bizarrely claims granddaughter, who was found in a ‘skeletal state’ is to blame for starving to death",
-      "link": "https://nypost.com/2026/12/11/us-news/west-virginia-grandmother-donna-stone-blames-granddaughter-kyneddi-miller-for-starving-to-death/",
-      "published": "Fri, 11 Dec 2026 03:37:29 -0500",
-      "sentiment": 0.24000000000000005
-    },
-    {
-      "title": "Honduran illegal migrant allegedly kills Florida dad while trying to evade ICE capture: feds",
-      "link": "https://nypost.com/2026/12/11/us-news/honduran-illegal-migrant-allegedly-kills-florida-driver-while-trying-to-evade-ice-capture-feds/",
-      "published": "Fri, 11 Dec 2026 03:12:39 -0500",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Florida carries out last scheduled execution of year, putting 80-year-old convicted killer to death",
-      "link": "https://nypost.com/2026/12/11/us-news/florida-carries-out-last-scheduled-execution-of-year-putting-80-year-old-convicted-killer-to-death/",
-      "published": "Fri, 11 Dec 2026 02:57:31 -0500",
-      "sentiment": -0.06666666666666667
-    },
-    {
-      "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
-      "link": "https://nypost.com/2026/12/11/us-news/mexican-fugitive-mother-and-daughter-arrested-by-ice-in-nebraska-over-100m-fraud-scheme/",
-      "published": "Fri, 11 Dec 2026 02:11:09 -0500",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Salman Rushdie’s would-be killer praises Hezbollah before getting an extra 10 years in prison",
-      "link": "https://nypost.com/2026/12/11/us-news/salman-rushdie-attacker-hadi-matar-praised-hezbollah-before-ny-federal-prison-sentencing/",
-      "published": "Fri, 11 Dec 2026 01:32:38 -0500",
-      "sentiment": 0.16666666666666666
     }
   ]
 }

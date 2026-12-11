@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Stabilize After Thursday's Freakout",
+      "title": "Stock Market Today: Stocks Rise After Thursday’s Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:06:26 GMT",
-      "sentiment": 0.0
+      "sentiment": -0.375
     },
     {
       "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
@@ -133,12 +133,6 @@
       "sentiment": 0.75
     },
     {
-      "title": "Stock Futures Steady as Investors Catch Breath After Thursday Selloff",
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 13:23:00 GMT",
-      "sentiment": 0.02083333333333333
-    },
-    {
       "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
       "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 08:22:00 GMT",
@@ -161,6 +155,12 @@
       "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 21:57:00 GMT",
       "sentiment": 0.3333333333333333
+    },
+    {
+      "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
+      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 16:25:00 GMT",
+      "sentiment": 0.09999999999999998
     },
     {
       "title": "Opinion | Closing the Racial Gap in Accredited Investing",
@@ -199,6 +199,12 @@
       "sentiment": 0.44999999999999996
     },
     {
+      "title": "Natural Gas Pushes Over $4/mmBtu Ahead of January",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 15:13:00 GMT",
+      "sentiment": 0.07
+    },
+    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 12:21:00 GMT",
@@ -223,16 +229,16 @@
       "sentiment": 0.010000000000000009
     },
     {
-      "title": "Crude Oil Prices Expected to Ease in 2027",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 20:07:00 GMT",
-      "sentiment": -0.335
+      "title": "Tokenization Takes Center Stage in Abu Dhabi Amid Crypto Turmoil",
+      "link": "https://www.wsj.com/finance/currencies/tokenization-takes-center-stage-in-abu-dhabi-amid-crypto-turmoil-306e96a4?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 15:41:00 GMT",
+      "sentiment": -0.03333333333333333
     },
     {
-      "title": "Dollar’s Strength Looks Stretched, Upcoming Fed Remarks Are Key",
+      "title": "Sterling Could Fall if BOE Refrains From Rate Hike",
       "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 13:19:00 GMT",
-      "sentiment": -0.025
+      "published": "Fri, 11 Dec 2026 15:19:00 GMT",
+      "sentiment": -0.21875
     },
     {
       "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 22:38:00 GMT",
       "sentiment": -0.20277777777777778
-    },
-    {
-      "title": "The WSJ Dollar Index Rises 0.09% to 99.43",
-      "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
-      "published": "Tue, 08 Dec 2026 22:57:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
