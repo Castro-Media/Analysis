@@ -9,7 +9,7 @@ folder: news-world-dw
 url: https://rss.dw.com/rdf/rss-en-world
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-10T23:54
+last_fetched: 2026-12-11T01:06
 description: World News from Deutsche Welle
 link: https://www.dw.com
 ---
