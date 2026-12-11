@@ -9,7 +9,7 @@ folder: news-business-bbc
 url: https://feeds.bbci.co.uk/news/business/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-10T23:54
+last_fetched: 2026-12-11T01:06
 description: BBC News Business
 link: http://bbc.co.uk
 ---
