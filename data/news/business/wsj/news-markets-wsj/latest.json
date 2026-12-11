@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Rises After Thursday’s Freakout",
+      "title": "Stock Market Today: Nasdaq Rises, but Stocks Finish Lower for the Week",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:06:26 GMT",
       "sentiment": -0.375
+    },
+    {
+      "title": "Stocks Stabilize After Big Drop",
+      "link": "https://www.wsj.com/finance/stocks/stocks-stabilize-after-big-drop-3bda7056?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 21:37:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:30:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 00:03:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "AI Selloff Creates Opportunity in Uranium Stocks",
@@ -103,34 +103,34 @@
       "sentiment": 0.05555555555555555
     },
     {
-      "title": "Treasury, Eurozone Bond Yields Bounce Back Up as Stocks Recover",
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 21:53:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 21:53:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Treasury Yields Bounce Back Up as Stocks Recover",
       "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 20:19:00 GMT",
+      "published": "Fri, 11 Dec 2026 21:40:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 21:31:00 GMT",
+      "sentiment": 0.0125
     },
     {
       "title": "Health Care Roundup: Market Talk",
       "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 17:29:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 17:27:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 17:23:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "IBM Offers Investors a Business Case for Quantum Computing",
-      "link": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 12:00:00 GMT",
-      "sentiment": -0.06666666666666667
     },
     {
       "title": "Alarm Bells are Ringing in the AI Ecosystem",
@@ -289,6 +289,12 @@
       "sentiment": 0.3
     },
     {
+      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 00:03:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
       "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 21:21:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/world/the-feds-new-headache-cooling-a-boom-without-triggering-a-bust-b16b5633?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 11:01:00 GMT",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
-      "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 22:33:00 GMT",
-      "sentiment": 0.140625
     },
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
