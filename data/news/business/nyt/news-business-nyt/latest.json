@@ -1,9 +1,33 @@
 {
   "entries": [
     {
+      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+      "published": "Fri, 11 Dec 2026 14:32:03 +0000",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Oil Prices Drop to Lowest Level in Months",
+      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+      "published": "Fri, 11 Dec 2026 14:30:54 +0000",
+      "sentiment": -0.05185185185185185
+    },
+    {
+      "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
+      "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
+      "published": "Fri, 11 Dec 2026 14:00:05 +0000",
+      "sentiment": -0.12121212121212122
+    },
+    {
+      "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
+      "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
+      "published": "Fri, 11 Dec 2026 13:06:36 +0000",
+      "sentiment": -0.1
+    },
+    {
       "title": "What to Know About the U.S. Blockade of Cuba",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-      "published": "Fri, 11 Dec 2026 11:45:56 +0000",
+      "published": "Fri, 11 Dec 2026 14:31:36 +0000",
       "sentiment": 0.1
     },
     {
@@ -39,7 +63,7 @@
     {
       "title": "Top Executive of Utility Linked to the Eaton Fire Will Retire",
       "link": "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html",
-      "published": "Thu, 10 Dec 2026 21:07:53 +0000",
+      "published": "Fri, 11 Dec 2026 14:51:51 +0000",
       "sentiment": 0.16666666666666666
     },
     {
@@ -255,7 +279,7 @@
     {
       "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
       "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-      "published": "Wed, 09 Dec 2026 14:59:42 +0000",
+      "published": "Fri, 11 Dec 2026 14:53:34 +0000",
       "sentiment": 0.075
     },
     {
@@ -275,30 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
       "published": "Wed, 09 Dec 2026 14:25:50 +0000",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Labor Department Finalizes Rule Allowing Riskier Investments in 401(k)s",
-      "link": "https://www.nytimes.com/2026/12/08/business/401k-private-credit-crypto.html",
-      "published": "Thu, 10 Dec 2026 18:57:10 +0000",
-      "sentiment": -0.0625
-    },
-    {
-      "title": "Sustainable Shopping Tips",
-      "link": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
-      "published": "Tue, 08 Dec 2026 19:54:36 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
-      "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
-      "published": "Tue, 08 Dec 2026 17:06:07 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-      "published": "Fri, 11 Dec 2026 02:56:53 +0000",
-      "sentiment": -0.05000000000000001
     }
   ]
 }

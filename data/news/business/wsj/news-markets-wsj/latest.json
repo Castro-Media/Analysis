@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
+      "title": "Stock Market Today: Stocks Stabilize After Thursday's Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:06:26 GMT",
-      "sentiment": -0.25
+      "sentiment": 0.0
+    },
+    {
+      "title": "A Fraudster Used Insurance Agents to Sell a $50 Million Ponzi Scheme",
+      "link": "https://www.wsj.com/finance/investing/a-fraudster-used-insurance-agents-to-sell-a-50-million-ponzi-scheme-cb032801?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 14:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "The CEO Is a Total Dork. That’s Good.",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 21:21:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
-      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 17:38:00 GMT",
-      "sentiment": 0.11111111111111112
     },
     {
       "title": "AI Selloff Creates Opportunity in Uranium Stocks",
@@ -133,10 +133,10 @@
       "sentiment": 0.75
     },
     {
-      "title": "Stock Market Selloff Seems Set to Continue",
+      "title": "Stock Futures Steady as Investors Catch Breath After Thursday Selloff",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 11:51:00 GMT",
-      "sentiment": 0.0
+      "published": "Fri, 11 Dec 2026 13:23:00 GMT",
+      "sentiment": 0.02083333333333333
     },
     {
       "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
@@ -229,10 +229,10 @@
       "sentiment": -0.335
     },
     {
-      "title": "Dollar’s Fortunes Could Abruptly Change Into Year End",
+      "title": "Dollar’s Strength Looks Stretched, Upcoming Fed Remarks Are Key",
       "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 11:15:00 GMT",
-      "sentiment": 0.037500000000000006
+      "published": "Fri, 11 Dec 2026 13:19:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
@@ -259,6 +259,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:38:00 GMT",
+      "sentiment": 0.11111111111111112
+    },
+    {
       "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
       "link": "https://www.wsj.com/politics/policy/wall-street-is-searching-for-allies-in-the-changing-mix-of-the-democratic-party-93430306?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 02:00:00 GMT",
@@ -281,12 +287,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main",
       "published": "Mon, 07 Dec 2026 12:41:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-      "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-      "published": "Sat, 05 Dec 2026 01:19:00 GMT",
-      "sentiment": -0.171875
     },
     {
       "title": "A White Christmas Is the Last Thing Europe Needs",

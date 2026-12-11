@@ -1,9 +1,15 @@
 {
   "entries": [
     {
+      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
+      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
+      "published": "Fri, 11 Dec 2026 14:32:03 +0000",
+      "sentiment": -0.05
+    },
+    {
       "title": "What to Know About the U.S. Blockade of Cuba",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-      "published": "Fri, 11 Dec 2026 11:45:56 +0000",
+      "published": "Fri, 11 Dec 2026 14:31:36 +0000",
       "sentiment": 0.1
     },
     {
@@ -15,7 +21,7 @@
     {
       "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-      "published": "Fri, 11 Dec 2026 10:00:16 +0000",
+      "published": "Fri, 11 Dec 2026 10:00:17 +0000",
       "sentiment": 0.0
     },
     {
@@ -113,12 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
       "published": "Sat, 05 Dec 2026 00:49:20 +0000",
       "sentiment": -0.024999999999999994
-    },
-    {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
-      "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-      "published": "Sat, 05 Dec 2026 03:03:13 +0000",
-      "sentiment": 0.55
     }
   ]
 }
