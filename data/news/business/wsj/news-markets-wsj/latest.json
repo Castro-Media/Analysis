@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Rise After Thursday’s Freakout",
+      "title": "Stock Market Today: Nasdaq Rises After Thursday’s Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:06:26 GMT",
       "sentiment": -0.375
+    },
+    {
+      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+      "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 19:35:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 00:03:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-      "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "AI Selloff Creates Opportunity in Uranium Stocks",
@@ -103,6 +103,12 @@
       "sentiment": 0.05555555555555555
     },
     {
+      "title": "Treasury, Eurozone Bond Yields Bounce Back Up as Stocks Recover",
+      "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 20:19:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Health Care Roundup: Market Talk",
       "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 17:29:00 GMT",
@@ -151,15 +157,9 @@
       "sentiment": 0.0
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:57:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
-      "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:21:00 GMT",
+      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
+      "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -199,6 +199,12 @@
       "sentiment": 0.44999999999999996
     },
     {
+      "title": "Natural Gas Finish Week Nearly 11% Higher",
+      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 20:28:00 GMT",
+      "sentiment": -0.029365079365079354
+    },
+    {
       "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
       "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 18:50:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 17:27:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Natural Gas Pushes Over $4/mmBtu Ahead of January",
-      "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 15:13:00 GMT",
-      "sentiment": 0.07
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
@@ -289,6 +289,12 @@
       "sentiment": 0.3
     },
     {
+      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
+      "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 21:21:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "A White Christmas Is the Last Thing Europe Needs",
       "link": "https://www.wsj.com/finance/commodities-futures/a-white-christmas-is-the-last-thing-europe-needs-29c2496d?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 14:09:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
       "published": "Wed, 09 Dec 2026 22:33:00 GMT",
       "sentiment": 0.140625
-    },
-    {
-      "title": "Fed Hikes Rates",
-      "link": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 21:20:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
