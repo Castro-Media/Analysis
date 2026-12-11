@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market News Today: Broad Selloff Reverberates Around the World",
+      "title": "Stock Market News Today: U.S. Stocks Seem to Find Footing After Thursday's Freakout",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 10:06:26 GMT",
-      "sentiment": 0.0625
+      "sentiment": -0.25
     },
     {
       "title": "The CEO Is a Total Dork. That’s Good.",
@@ -103,15 +103,39 @@
       "sentiment": 0.05555555555555555
     },
     {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 12:15:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 12:15:00 GMT",
+      "sentiment": -0.06666666666666665
+    },
+    {
+      "title": "Health Care Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 12:04:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "IBM Offers Investors a Business Case for Quantum Computing",
+      "link": "https://www.wsj.com/cio-journal/ibm-offers-investors-a-business-case-for-quantum-computing-6202f9ee?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.06666666666666667
+    },
+    {
       "title": "Alarm Bells are Ringing in the AI Ecosystem",
       "link": "https://www.wsj.com/finance/investing/alarm-bells-are-ringing-in-the-ai-ecosystem-d1746ce1?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 11:33:00 GMT",
       "sentiment": 0.75
     },
     {
-      "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
-      "link": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 09:39:00 GMT",
+      "title": "Stock Market Selloff Seems Set to Continue",
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 11:51:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -119,24 +143,6 @@
       "link": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 08:22:00 GMT",
       "sentiment": -0.03125
-    },
-    {
-      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
-      "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 08:16:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-      "link": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.3666666666666667
-    },
-    {
-      "title": "Stock Market Selloff Seems Set to Continue",
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-set-to-continue-4929e23b?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 11:51:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Asian Markets Slide as Tech Selloff, Fed Concerns Weigh",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/investing/auto-transport-roundup-market-talk-7dce3a0f?mod=rss_markets_main",
       "published": "Thu, 10 Dec 2026 21:57:00 GMT",
       "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Treasury Yield Curve Flattens as Markets Brace for Fed Hikes",
-      "link": "https://www.wsj.com/finance/treasury-yields-near-5-seen-compelling-6683dfaa?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 16:25:00 GMT",
-      "sentiment": 0.09999999999999998
     },
     {
       "title": "Opinion | Closing the Racial Gap in Accredited Investing",
@@ -199,6 +199,12 @@
       "sentiment": 0.44999999999999996
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-ee361b00?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 12:21:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Gold Headed for Weekly Loss on Hawkish Interest-Rate Outlook",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-on-further-rate-hike-expectations-898b57cd?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 09:03:00 GMT",
@@ -223,16 +229,16 @@
       "sentiment": -0.335
     },
     {
-      "title": "Comex Gold Settles 1.43% Lower at $3722.20",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-prices-fall-amid-inflation-concerns-4a6ffd3f?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 18:45:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Dollar’s Fortunes Could Abruptly Change Into Year End",
       "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 11:15:00 GMT",
       "sentiment": 0.037500000000000006
+    },
+    {
+      "title": "Bitcoin Below $47,000 as Fed Rate Hike Sends Risk Assets Tumbling",
+      "link": "https://www.wsj.com/finance/currencies/bitcoin-below-47-000-as-fed-rate-hike-sends-risk-assets-tumbling-282c01e9?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 08:16:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "The WSJ Dollar Index Rises 0.80% to 100.12",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
       "published": "Tue, 08 Dec 2026 22:57:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The WSJ Dollar Index Falls 0.17% to 99.34",
-      "link": "https://www.wsj.com/finance/currencies/dollars-further-gains-face-a-higher-bar-7c412904?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 23:22:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
