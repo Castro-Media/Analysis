@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "What Past CEO Scandals Say About Nvidia’s Future",
+      "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.125
+    },
+    {
       "title": "Is This America’s Worst Gig? $900 to Catch 40,000 Chickens a Week",
       "link": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 02:00:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
       "sentiment": 0.05909090909090909
-    },
-    {
-      "title": "Live Nation Rival AEG Hires Bankers to Explore IPO",
-      "link": "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 22:57:00 GMT",
-      "sentiment": 0.2556818181818182
     },
     {
       "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
@@ -195,8 +195,14 @@
     {
       "title": "Oil Tumbles Amid Broader Risk-off Mood, Supply Outlook",
       "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 08:50:00 GMT",
+      "published": "Fri, 11 Dec 2026 09:56:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "IEA Sees Smaller Oil Glut in 2027 as Supply Risks Mount",
+      "link": "https://www.wsj.com/business/energy-oil/iea-sees-smaller-oil-glut-in-2027-as-supply-risks-mount-aa3a83dd?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 09:11:00 GMT",
+      "sentiment": -0.08055555555555555
     },
     {
       "title": "Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-oil/oil-remains-in-tight-range-as-growing-supply-outweighs-escalating-mideast-attacks-cd4427e0?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 13:58:00 GMT",
       "sentiment": -0.09464285714285714
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 21:56:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
@@ -319,6 +319,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Live Nation Rival AEG Hires Bankers to Explore IPO",
+      "link": "https://www.wsj.com/business/live-nation-rival-aeg-hires-bankers-to-explore-ipo-88e588b5?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 22:57:00 GMT",
+      "sentiment": 0.2556818181818182
+    },
+    {
       "title": "How Top Leaders Keep Corporate Strategy From Becoming Just a T-Shirt",
       "link": "https://www.wsj.com/cmo-today/how-top-leaders-keep-corporate-strategy-from-becoming-just-a-t-shirt-6c6fbcce?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 14:30:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 14:45:00 GMT",
       "sentiment": 0.016666666666666666
-    },
-    {
-      "title": "The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts",
-      "link": "https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "New York Advances Bill to Regulate Amazon Deliveries",
