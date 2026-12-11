@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Oil Prices Drop to Lowest Level in Months",
+      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
+      "published": "Fri, 11 Dec 2026 14:30:54 +0000",
+      "sentiment": -0.05185185185185185
+    },
+    {
       "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
       "published": "Fri, 11 Dec 2026 11:34:31 +0000",
@@ -9,8 +15,8 @@
     {
       "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-      "published": "Fri, 11 Dec 2026 12:41:37 +0000",
-      "sentiment": 0.25
+      "published": "Fri, 11 Dec 2026 14:40:37 +0000",
+      "sentiment": 0.049999999999999996
     },
     {
       "title": "Anarchy in the U.K. … and Everywhere Else",
@@ -19,10 +25,10 @@
       "sentiment": -0.04999999999999999
     },
     {
-      "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
       "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.05284090909090909
+      "sentiment": 0.1515151515151515
     },
     {
       "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
@@ -251,12 +257,6 @@
       "link": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
       "published": "Sat, 05 Dec 2026 10:48:17 +0000",
       "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-      "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-      "published": "Fri, 04 Dec 2026 17:47:35 +0000",
-      "sentiment": 0.05606060606060606
     }
   ]
 }
