@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "The CEO Is a Total Dork. That’s Good.",
+      "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 11:35:00 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "The Art of ‘Scaling Good Judgment’",
+      "link": "https://www.wsj.com/articles/the-art-of-scaling-good-judgment-8c74c44c?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 10:53:00 GMT",
+      "sentiment": 0.7
+    },
+    {
       "title": "What Past CEO Scandals Say About Nvidia’s Future",
       "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 10:30:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 01:00:00 GMT",
       "sentiment": -0.2333333333333333
-    },
-    {
-      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 00:03:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt",
-      "link": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.05909090909090909
     },
     {
       "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
@@ -133,6 +133,12 @@
       "sentiment": -0.2
     },
     {
+      "title": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt",
+      "link": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "sentiment": 0.05909090909090909
+    },
+    {
       "title": "Honda Motor Names New Chief",
       "link": "https://www.wsj.com/business/autos/honda-motor-names-new-chief-eb625642?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 04:29:00 GMT",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 10:30:00 GMT",
       "sentiment": 0.275
-    },
-    {
-      "title": "Volkswagen Offers Cash Bonuses to Tempt Workers to Quit",
-      "link": "https://www.wsj.com/business/autos/volkswagen-offers-cash-bonuses-to-tempt-workers-to-quit-359ab892?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 09:21:00 GMT",
-      "sentiment": 0.13333333333333333
     },
     {
       "title": "Opinion | Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
@@ -313,6 +313,12 @@
       "sentiment": 0.033333333333333326
     },
     {
+      "title": "The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads",
+      "link": "https://www.wsj.com/cmo-today/the-newest-social-media-side-hustle-attacking-big-brands-in-undisclosed-ads-29359bfd?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
       "link": "https://www.wsj.com/arts-culture/television/timberlake-revisits-pop-star-drama-as-music-documentaries-boom-55932c26?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 02:00:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 15:46:00 GMT",
       "sentiment": 0.0625
-    },
-    {
-      "title": "AI Has Put Tech on the Defensive",
-      "link": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 14:45:00 GMT",
-      "sentiment": 0.016666666666666666
     },
     {
       "title": "New York Advances Bill to Regulate Amazon Deliveries",
@@ -403,6 +403,12 @@
       "sentiment": -0.020000000000000007
     },
     {
+      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
+      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 00:03:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Could Meeting With a Death Doula Make Shutting Down a Company Less Painful?",
       "link": "https://www.wsj.com/lifestyle/careers/the-business-coaches-who-help-startups-go-bust-with-dignity-e039f335?mod=pls_whats_news_us_business_f",
       "published": "Sat, 05 Dec 2026 00:00:00 GMT",
@@ -425,12 +431,6 @@
       "link": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?mod=pls_whats_news_us_business_f",
       "published": "Thu, 03 Dec 2026 14:03:00 GMT",
       "sentiment": 0.2
-    },
-    {
-      "title": "A Wave-Powered Data Center Will Soon Be Bobbing Around in the Pacific Ocean",
-      "link": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "sentiment": 0.05
     },
     {
       "title": "Nvidia Overhauls Overseas Business in Response to Alice Huang Scandal",
@@ -487,10 +487,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 02:20:00 GMT",
-      "sentiment": 0.15284090909090908
+      "title": "Is This America’s Worst Gig? $900 to Catch 40,000 Chickens a Week",
+      "link": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.8
     },
     {
       "title": "Best Small-Business Loans in December 2026",
