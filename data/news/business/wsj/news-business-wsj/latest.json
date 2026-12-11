@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
+      "link": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 21:02:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt",
       "link": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 20:02:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidia-reworks-overseas-business-after-scandal-bb9254e8?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 12:22:00 GMT",
       "sentiment": -0.0625
-    },
-    {
-      "title": "New York’s Challenge to Amazon May Serve as a Model for Other Cities",
-      "link": "https://www.wsj.com/logistics-report/new-yorks-challenge-to-amazon-may-serve-as-a-model-for-other-cities-4456c622?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 12:05:00 GMT",
-      "sentiment": -0.1962121212121212
     },
     {
       "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "New York’s Challenge to Amazon May Serve as a Model for Other Cities",
+      "link": "https://www.wsj.com/logistics-report/new-yorks-challenge-to-amazon-may-serve-as-a-model-for-other-cities-4456c622?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 12:05:00 GMT",
+      "sentiment": -0.1962121212121212
+    },
+    {
       "title": "Birkenstock’s CEO Said the Shoe-Maker Is Too Popular. Its Shares Tanked 20%.",
       "link": "https://www.wsj.com/business/retail/everyones-wearing-birkenstocks-so-why-have-its-shares-plunged-23-414eed8e?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 22:10:00 GMT",
@@ -91,12 +97,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value",
-      "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 16:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-4cbf6413?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 17:22:00 GMT",
@@ -109,6 +109,12 @@
       "sentiment": 0.3333333333333333
     },
     {
+      "title": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value",
+      "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 16:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
       "link": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 14:46:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/earnings/munich-re-expects-net-profit-to-fall-next-year-c1843e42?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 07:01:00 GMT",
       "sentiment": -0.02
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 22:00:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Stellantis Scraps Sale of Canada Plant After Striking Deal With Government",
@@ -145,16 +145,22 @@
       "sentiment": 0.06818181818181818
     },
     {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 09 Dec 2026 22:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
       "link": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 16:00:00 GMT",
       "sentiment": 0.5
     },
     {
-      "title": "Spare Tires Are Disappearing From Cars. Too Bad Drivers Don’t Know It.",
-      "link": "https://www.wsj.com/business/autos/spare-tires-are-disappearing-from-cars-too-bad-drivers-dont-know-it-76340ef8?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.275
+      "title": "Opinion | California Proves Port Emission Controls Work",
+      "link": "https://www.wsj.com/opinion/california-proves-port-emission-controls-work-a2b56272?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 20:54:00 GMT",
+      "sentiment": 0.3
     },
     {
       "title": "Opinion | Why Do CEOs Keep Lining Up for Congress’s Dunk Tank?",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/opinion/making-netflix-bail-out-the-bbc-2feb4e49?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 22:38:00 GMT",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Opinion | Don’t Mistake an Oil Shock for an Overheated Economy",
-      "link": "https://www.wsj.com/opinion/dont-mistake-an-oil-shock-for-an-overheated-economy-a144652a?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 21:59:00 GMT",
-      "sentiment": -0.125
     },
     {
       "title": "Crude Oil Closes Lower as Rig Count Trends Above Average",
