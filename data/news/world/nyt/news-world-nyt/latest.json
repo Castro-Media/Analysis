@@ -1,33 +1,45 @@
 {
   "entries": [
     {
-      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
-      "published": "Fri, 11 Dec 2026 10:14:19 +0000",
-      "sentiment": 0.2125
-    },
-    {
       "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine’s Capital",
       "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
       "published": "Fri, 11 Dec 2026 13:05:37 +0000",
       "sentiment": 0.15757575757575756
     },
     {
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "published": "Fri, 11 Dec 2026 16:44:00 +0000",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-      "published": "Fri, 11 Dec 2026 14:40:37 +0000",
+      "published": "Fri, 11 Dec 2026 16:57:32 +0000",
       "sentiment": 0.009090909090909087
+    },
+    {
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "published": "Fri, 11 Dec 2026 10:14:19 +0000",
+      "sentiment": 0.2125
+    },
+    {
+      "title": "India’s Prime Minister to Visit Canada and the U.S.",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "published": "Fri, 11 Dec 2026 17:52:02 +0000",
+      "sentiment": 0.10000000000000002
     },
     {
       "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
       "published": "Fri, 11 Dec 2026 11:34:31 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
-      "published": "Fri, 11 Dec 2026 10:34:23 +0000",
       "sentiment": 0.0
     },
     {
@@ -73,15 +85,15 @@
       "sentiment": 0.18333333333333335
     },
     {
-      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
-      "published": "Thu, 10 Dec 2026 22:42:00 +0000",
-      "sentiment": 0.0
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "published": "Fri, 11 Dec 2026 18:37:36 +0000",
+      "sentiment": 0.5
     },
     {
-      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
-      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-      "published": "Thu, 10 Dec 2026 20:40:48 +0000",
+      "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "published": "Fri, 11 Dec 2026 10:34:23 +0000",
       "sentiment": 0.0
     },
     {
@@ -93,7 +105,7 @@
     {
       "title": "Anarchy in the U.K. … and Everywhere Else",
       "link": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
-      "published": "Fri, 11 Dec 2026 12:22:27 +0000",
+      "published": "Fri, 11 Dec 2026 12:22:28 +0000",
       "sentiment": -0.04999999999999999
     },
     {
@@ -117,7 +129,7 @@
     {
       "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
-      "published": "Fri, 11 Dec 2026 16:16:45 +0000",
+      "published": "Fri, 11 Dec 2026 18:39:47 +0000",
       "sentiment": 0.13636363636363635
     },
     {
@@ -131,6 +143,12 @@
       "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
       "published": "Thu, 10 Dec 2026 23:00:05 +0000",
       "sentiment": 0.17714285714285713
+    },
+    {
+      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+      "published": "Thu, 10 Dec 2026 22:42:00 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
@@ -271,6 +289,12 @@
       "sentiment": 0.25
     },
     {
+      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "published": "Thu, 10 Dec 2026 20:40:48 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
       "link": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
       "published": "Thu, 10 Dec 2026 05:45:50 +0000",
@@ -305,24 +329,6 @@
       "link": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
       "published": "Thu, 10 Dec 2026 08:24:59 +0000",
       "sentiment": -0.2
-    },
-    {
-      "title": "Is World War III Closer Than We Think?",
-      "link": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
-      "published": "Thu, 10 Dec 2026 06:40:58 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
-      "published": "Wed, 09 Dec 2026 19:35:10 +0000",
-      "sentiment": 0.18068181818181817
-    },
-    {
-      "title": "52 Years After Grandma Made a Christmas Pudding, Her Family Finally Eats It",
-      "link": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
-      "published": "Thu, 10 Dec 2026 16:25:24 +0000",
-      "sentiment": 0.0
     }
   ]
 }

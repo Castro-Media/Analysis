@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Lawyers for Lisa Cook, Fed Governor Targeted by Trump, Raise Fears of an ‘Ambush’",
+      "link": "https://www.nytimes.com/2026/12/11/business/justice-department-lisa-cook-hearing.html",
+      "published": "Fri, 11 Dec 2026 18:14:15 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Netflix Is Said to Pay More Than $3.5 Billion for U.S. World Cup Rights",
+      "link": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+      "published": "Fri, 11 Dec 2026 17:56:02 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "published": "Fri, 11 Dec 2026 18:37:36 +0000",
+      "sentiment": 0.5
+    },
+    {
       "title": "Former New York Public Radio C.E.O. Sues, Alleging Discrimination",
       "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner.html",
       "published": "Fri, 11 Dec 2026 16:29:23 +0000",
@@ -8,14 +32,14 @@
     },
     {
       "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-      "link": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
-      "published": "Fri, 11 Dec 2026 16:36:21 +0000",
+      "link": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+      "published": "Fri, 11 Dec 2026 16:36:22 +0000",
       "sentiment": 0.10714285714285714
     },
     {
       "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
       "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
-      "published": "Fri, 11 Dec 2026 16:05:50 +0000",
+      "published": "Fri, 11 Dec 2026 18:29:47 +0000",
       "sentiment": 0.0
     },
     {
@@ -39,7 +63,7 @@
     {
       "title": "Oil Prices Drop to Lowest Level in Months",
       "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-      "published": "Fri, 11 Dec 2026 15:04:25 +0000",
+      "published": "Fri, 11 Dec 2026 17:32:15 +0000",
       "sentiment": -0.05185185185185185
     },
     {
@@ -57,7 +81,7 @@
     {
       "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
       "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-      "published": "Fri, 11 Dec 2026 13:06:36 +0000",
+      "published": "Fri, 11 Dec 2026 17:56:09 +0000",
       "sentiment": -0.1
     },
     {
@@ -269,36 +293,6 @@
       "link": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
       "published": "Thu, 10 Dec 2026 00:44:30 +0000",
       "sentiment": 0.22083333333333335
-    },
-    {
-      "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
-      "link": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
-      "published": "Wed, 09 Dec 2026 16:08:11 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "China, Spies and A.I.",
-      "link": "https://www.nytimes.com/2026/12/09/business/dealbook/china-spies-and-ai.html",
-      "published": "Wed, 09 Dec 2026 12:49:44 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Defense Tech Start-Up Strikes Deal With Army to Re-Engineer Military Parts",
-      "link": "https://www.nytimes.com/2026/12/09/business/dealbook/defense-tech-amca-fundraise.html",
-      "published": "Wed, 09 Dec 2026 12:30:03 +0000",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Inside the Freakout Over Encryption",
-      "link": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
-      "published": "Wed, 09 Dec 2026 11:00:10 +0000",
-      "sentiment": -0.09999999999999999
-    },
-    {
-      "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
-      "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
-      "published": "Wed, 09 Dec 2026 18:32:24 +0000",
-      "sentiment": -0.05
     }
   ]
 }
