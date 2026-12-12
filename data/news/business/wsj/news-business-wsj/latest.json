@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "StubHub Rewrites the Rules for Customers Who Complain",
+      "link": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+      "sentiment": -0.2
+    },
+    {
       "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
       "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 10:30:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 20:02:00 GMT",
       "sentiment": 0.05909090909090909
-    },
-    {
-      "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
-      "link": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 17:18:00 GMT",
-      "sentiment": 0.2
     },
     {
       "title": "Leonardo Board Approves Potential Avio Stake Increase Amid Iceye Takeover Bid",
@@ -319,6 +319,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
+      "link": "https://www.wsj.com/business/media/disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-d3931e9b?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 17:18:00 GMT",
+      "sentiment": 0.2
+    },
+    {
       "title": "George Michael Rules Christmas. Don’t Forget He Also Ruled Pop.",
       "link": "https://www.wsj.com/arts-culture/music/george-michael-faith-tour-film-63ca8139?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 16:15:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/cmo-today/the-newest-social-media-side-hustle-attacking-big-brands-in-undisclosed-ads-29359bfd?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
-      "link": "https://www.wsj.com/arts-culture/television/timberlake-revisits-pop-star-drama-as-music-documentaries-boom-55932c26?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "New York Advances Bill to Regulate Amazon Deliveries",
@@ -469,16 +469,16 @@
       "sentiment": 0.03333333333333333
     },
     {
-      "title": "Is This America’s Worst Gig? $900 to Catch 40,000 Chickens a Week",
-      "link": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
-      "sentiment": -0.8
-    },
-    {
       "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
       "link": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 01:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Is This America’s Worst Gig? $900 to Catch 40,000 Chickens a Week",
+      "link": "https://www.wsj.com/business/chickens-poultry-workers-agriculture-abef6416?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 11 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.8
     },
     {
       "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs",
@@ -487,10 +487,10 @@
       "sentiment": 0.2
     },
     {
-      "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-      "link": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 21:02:00 GMT",
-      "sentiment": 0.0
+      "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.2333333333333333
     },
     {
       "title": "Best Small-Business Loans in December 2026",
