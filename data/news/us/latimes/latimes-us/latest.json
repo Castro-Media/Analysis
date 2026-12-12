@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "title": "L.A. County seeks injunction forcing State Farm to continue fire victim payments",
+      "link": "https://www.latimes.com/business/story/2026-12-11/la-county-seeks-injunction-forcing-state-farm-to-continue-payments-to-fire-victims",
+      "published": "Fri, 11 Dec 2026 23:19:00 GMT",
+      "sentiment": -0.07500000000000001
+    },
+    {
+      "title": "L.A. City Council calls for June 8 special election to fill Raman's seat",
+      "link": "https://www.latimes.com/california/story/2026-12-11/la-city-council-calls-for-june-8-special-election-to-fill-ramans-la-city-council-seat",
+      "published": "Fri, 11 Dec 2026 23:01:22 GMT",
+      "sentiment": 0.35714285714285715
+    },
+    {
+      "title": "He beat a trans man who flipped him off. Now an ex-L.A. County deputy is headed to prison",
+      "link": "https://www.latimes.com/california/story/2026-12-11/joseph-benza-la-county-deputy-sentenced-transgender-man-beating",
+      "published": "Fri, 11 Dec 2026 22:55:54 GMT",
+      "sentiment": -0.13333333333333333
+    },
+    {
+      "title": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
+      "link": "https://www.latimes.com/business/story/2026-12-11/edison-ceo-to-retire-amid-scrutiny-of-utilitys-role-in-deadly-eaton-fire",
+      "published": "Fri, 11 Dec 2026 22:40:49 GMT",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Senators poised to vote on bill to avert shutdown, pushing key decisions into next year",
+      "link": "https://www.latimes.com/politics/story/2026-12-11/senators-poised-to-vote-on-bill-to-avert-shutdown-pushing-key-decisions-into-next-year",
+      "published": "Fri, 11 Dec 2026 22:38:39 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Supreme Court to hear case challenging Trump's picks for top federal prosecutors",
       "link": "https://www.latimes.com/california/story/2026-12-11/supreme-court-trump-administration-us-attorneys-case",
       "published": "Fri, 11 Dec 2026 21:16:27 GMT",
@@ -37,28 +67,28 @@
       "sentiment": 0.45
     },
     {
-      "title": "On trial, USC is accused of misleading students with manipulated college rankings",
-      "link": "https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Elevated cases of blood cancer found near Aliso Canyon",
       "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1
     },
     {
-      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
-      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
       "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.21111111111111114
+    },
+    {
+      "title": "On trial, USC is accused of misleading students with manipulated college rankings",
+      "link": "https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
+      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Authorities give chase on I-10 after driver threatens passengers. 1 found dead in vehicle",
@@ -151,16 +181,16 @@
       "sentiment": 0.375
     },
     {
-      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
-      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
       "title": "Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak",
       "link": "https://www.latimes.com/california/story/2026-12-10/atty-gen-bonta-strikes-deal-with-la-over-probe-sparked-by-city-hall-audio-leak",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
@@ -379,16 +409,16 @@
       "sentiment": 0.16666666666666666
     },
     {
-      "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
-      "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
       "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
       "sentiment": -0.025
+    },
+    {
+      "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
+      "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
+      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
@@ -463,16 +493,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Historians baffled after Trump slaps John Wayne name on California landmarks",
-      "link": "https://www.latimes.com/california/story/2026-12-07/from-santiago-to-john-wayne-long-history-of-renaming-californias-landmarks",
-      "published": "Mon, 7 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "LA28 is funding $160 million in youth sports. What will happen after the Games?",
       "link": "https://www.latimes.com/california/story/2026-12-07/is-olympics-backed-playla-doing-enough-for-l-a-s-kids",
       "published": "Mon, 7 Dec 2026 11:00:00 GMT",
       "sentiment": 0.19999999999999998
+    },
+    {
+      "title": "Historians baffled after Trump slaps John Wayne name on California landmarks",
+      "link": "https://www.latimes.com/california/story/2026-12-07/from-santiago-to-john-wayne-long-history-of-renaming-californias-landmarks",
+      "published": "Mon, 7 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Batten down the holiday decorations. Santa Ana winds bringing strong gusts to SoCal",
@@ -505,18 +535,6 @@
       "sentiment": 0.1090909090909091
     },
     {
-      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
-      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.03333333333333334
-    },
-    {
-      "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-      "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
-      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.06666666666666667
-    },
-    {
       "title": "El Niño's fury is hitting California with full force as most severe forecasts come true",
       "link": "https://www.latimes.com/california/story/2026-12-06/el-ninos-fury-is-hitting-california-with-full-force-as-most-severe-forecasts-come-true",
       "published": "Sun, 6 Dec 2026 11:00:00 GMT",
@@ -529,28 +547,16 @@
       "sentiment": 0.125
     },
     {
-      "title": "Roscoe's House of Chicken 'n Waffles shutting down, chain announces",
-      "link": "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces",
-      "published": "Sun, 6 Dec 2026 01:22:34 GMT",
-      "sentiment": -0.20222222222222222
+      "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+      "link": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.06666666666666667
     },
     {
-      "title": "Video shows San Bernardino County firefighters rescuing horse trapped in septic pit during storm",
-      "link": "https://www.latimes.com/california/story/2026-12-05/watch-san-bernardino-firefighters-rescue-horse-trapped-in-storm",
-      "published": "Sun, 6 Dec 2026 00:31:50 GMT",
-      "sentiment": -0.2
-    },
-    {
-      "title": "Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters",
-      "link": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
-      "published": "Sat, 5 Dec 2026 20:40:40 GMT",
-      "sentiment": -0.06000000000000001
-    },
-    {
-      "title": "Huntington Park city manager put on paid leave after arrests in $24-million aquatic center corruption probe",
-      "link": "https://www.latimes.com/california/story/2026-12-05/huntington-park-city-manager-put-on-paid-leave-after-arrests-in-24-million-aquatic-center-corruption-probe",
-      "published": "Sat, 5 Dec 2026 18:17:14 GMT",
-      "sentiment": 0.12857142857142856
+      "title": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
+      "link": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
+      "published": "Sun, 6 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.03333333333333334
     }
   ]
 }

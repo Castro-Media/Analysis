@@ -1,6 +1,84 @@
 {
   "entries": [
     {
+      "title": "LA convenience store losing thousands a year to shoplifters deploys AI to catch thieves in the act",
+      "link": "https://nypost.com/2026/12/11/us-news/la-convenience-store-deploys-ai-to-catch-shoplifters-in-the-act/",
+      "published": "Fri, 11 Dec 2026 18:49:27 -0500",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Teen accused of beating homeless man in NYC subway cries as judge calls him ‘high risk’ and orders him jailed",
+      "link": "https://nypost.com/2026/12/11/us-news/teen-accused-of-beating-homeless-man-in-nyc-subway-station-cries-i-cant-do-this-as-judge-remands-him/",
+      "published": "Fri, 11 Dec 2026 18:46:56 -0500",
+      "sentiment": 0.1366666666666667
+    },
+    {
+      "title": "Judge weighs releasing 15-year-old girl charged in Jacky Liang’s subway beatdown death",
+      "link": "https://nypost.com/2026/12/11/us-news/judge-weighs-releasing-15-year-old-girl-charged-in-jacky-liangs-subway-beatdown-death/",
+      "published": "Fri, 11 Dec 2026 18:37:10 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "NYC’s restaurant community mourns brutal slaying of chef Jacky Liang, raises funds for family",
+      "link": "https://nypost.com/2026/12/11/business/nycs-restaurant-community-mourns-brutal-slaying-of-chef-jacky-liang-raises-funds-for-family/",
+      "published": "Fri, 11 Dec 2026 18:29:25 -0500",
+      "sentiment": -0.27121212121212124
+    },
+    {
+      "title": "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over ‘illegal orders’ video: ‘Sedition is sedition’",
+      "link": "https://nypost.com/2026/12/11/us-news/hegseth-vows-to-appeal-decision-blocking-pentagon-from-punishing-mark-kelly-over-illegal-orders-video-sedition-is-sedition/",
+      "published": "Fri, 11 Dec 2026 18:26:45 -0500",
+      "sentiment": -0.5
+    },
+    {
+      "title": "NY Medicaid spending explodes to $135B — and experts warn some is ‘undeniable’ fraud",
+      "link": "https://nypost.com/2026/12/11/us-news/ny-medicaid-spending-explodes-to-135b-and-experts-warn-some-is-undeniable-fraud/",
+      "published": "Fri, 11 Dec 2026 18:17:03 -0500",
+      "sentiment": 0.3606060606060606
+    },
+    {
+      "title": "Teen in Barnard student Tessa Majors’ 2019 murder racked up infractions in prison — but was released anyway",
+      "link": "https://nypost.com/2026/12/11/us-news/teen-in-tessa-majors-fatal-stabbing-racked-up-infractions-before-release/",
+      "published": "Fri, 11 Dec 2026 18:06:31 -0500",
+      "sentiment": -0.4
+    },
+    {
+      "title": "Milwaukee mosque shooter, 19, ID’d — wore swastika-marked ballistic armor in deadly, ‘targeted’ attack: police",
+      "link": "https://nypost.com/2026/12/11/us-news/crazed-shooter-19-in-swastika-marked-ballistic-armor-guns-down-1-outside-milwaukee-mosque-authorities/",
+      "published": "Fri, 11 Dec 2026 18:05:16 -0500",
+      "sentiment": -0.125
+    },
+    {
+      "title": "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report",
+      "link": "https://nypost.com/2026/12/11/us-news/lutnick-calling-gop-senators-to-accuse-bessent-of-letting-china-get-ai-chips-report/",
+      "published": "Fri, 11 Dec 2026 17:47:04 -0500",
+      "sentiment": 0.09166666666666667
+    },
+    {
+      "title": "Cruise video reveals final moments before firefighter plunged overboard — but Royal Caribbean won’t let widow see it: report",
+      "link": "https://nypost.com/2026/12/11/us-news/video-shows-moments-before-georgia-firefighter-went-overboard-but-royal-caribbean-wont-let-widow-see-it-report/",
+      "published": "Fri, 11 Dec 2026 17:30:56 -0500",
+      "sentiment": -0.175
+    },
+    {
+      "title": "Orange County official launches Hail Mary bid to save John Wayne Airport",
+      "link": "https://nypost.com/2026/12/11/us-news/john-wayne-airport-rename-faces-pushback-ahead-of-vote/",
+      "published": "Fri, 11 Dec 2026 17:23:08 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Tessa Majors’ image-obsessed killer shows no remorse on 7th anniversary of Barnard student’s stabbing death",
+      "link": "https://nypost.com/2026/12/11/us-news/rashaun-weaver-who-fatally-knifed-tessa-majors-shows-no-remorse/",
+      "published": "Fri, 11 Dec 2026 16:59:16 -0500",
+      "sentiment": -0.39999999999999997
+    },
+    {
+      "title": "MTA’s money-saving plan to remove subway conductors gets pushback from union, rider advocates",
+      "link": "https://nypost.com/2026/12/11/us-news/union-riders-group-push-back-on-mta-plan-to-remove-subway-conductors/",
+      "published": "Fri, 11 Dec 2026 16:56:24 -0500",
+      "sentiment": 0.0
+    },
+    {
       "title": "Youngest suspect in fatal beating of Jacky Liang staying in group home with cushy perks, called ‘model resident’ by NYC judge",
       "link": "https://nypost.com/2026/12/11/us-news/youngest-suspect-in-fatal-beating-of-jacky-liang-staying-in-group-home-with-cushy-perks-called-model-resident-by-nyc-judge/",
       "published": "Fri, 11 Dec 2026 16:48:18 -0500",
@@ -13,7 +91,7 @@
       "sentiment": -0.05428571428571429
     },
     {
-      "title": "NYC tax revenues beat Mamdani’s estimates by $7.5B — but he’s still pleading to ‘tax the rich’",
+      "title": "AI boom, Wall St. help NYC tax revenues beat estimates by $7.5B — but Mamdani still pleads to ‘tax the rich’",
       "link": "https://nypost.com/2026/12/11/us-news/ai-boom-wall-st-boost-nyc-tax-revenue-by-7-5b-more-than-mamdani-estimates-as-he-pleads-to-tax-the-rich/",
       "published": "Fri, 11 Dec 2026 16:43:13 -0500",
       "sentiment": 0.10454545454545454
@@ -41,84 +119,6 @@
       "link": "https://nypost.com/2026/12/11/us-news/ex-bay-area-transit-official-charged-in-2-4m-fraud-scheme/",
       "published": "Fri, 11 Dec 2026 15:45:00 -0500",
       "sentiment": 0.03
-    },
-    {
-      "title": "NYC kids are not ‘tawking’ with an accent anymore, survey finds: ‘They’ve lost the flow’",
-      "link": "https://nypost.com/2026/12/11/us-news/nyc-kids-are-not-talking-with-iconic-accent-survey-finds/",
-      "published": "Fri, 11 Dec 2026 15:25:58 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Crazed shooter in military fatigues guns down 1 outside Milwaukee mosque before being taken out by security guard",
-      "link": "https://nypost.com/2026/12/11/us-news/multiple-victims-in-shooting-at-milwaukee-islamic-center/",
-      "published": "Fri, 11 Dec 2026 15:25:22 -0500",
-      "sentiment": -0.0711111111111111
-    },
-    {
-      "title": "Obama blasted for silence on fatal subway beating of Jacky Liang",
-      "link": "https://nypost.com/2026/12/11/us-news/obama-blasted-for-silence-on-fatal-subway-beating-of-jacky-liang/",
-      "published": "Fri, 11 Dec 2026 15:20:45 -0500",
-      "sentiment": -0.14166666666666666
-    },
-    {
-      "title": "Nithya Raman reveals all-women leadership team",
-      "link": "https://nypost.com/2026/12/11/us-news/nithya-ramans-city-hall-shakeup-taps-karen-bass-era-appointees/",
-      "published": "Fri, 11 Dec 2026 15:16:21 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Dozens of desserts sold in California recalled over deadly bacteria contamination",
-      "link": "https://nypost.com/2026/12/11/us-news/dozens-of-california-desserts-recalled-over-deadly-contamination/",
-      "published": "Fri, 11 Dec 2026 15:08:27 -0500",
-      "sentiment": -0.2
-    },
-    {
-      "title": "Hero cops save Brooklyn baby who stopped breathing from seizure — thanks to good luck and training",
-      "link": "https://nypost.com/2026/12/11/us-news/hero-nypd-cops-miraculously-save-brooklyn-baby-who-stopped-breathing-from-seizure/",
-      "published": "Fri, 11 Dec 2026 15:06:42 -0500",
-      "sentiment": -0.0666666666666667
-    },
-    {
-      "title": "California woman miraculously finds brother missing for over a year after taking wrong turn",
-      "link": "https://nypost.com/2026/12/11/us-news/california-woman-finds-missing-brother-after-taking-wrong-turn-in-long-beach/",
-      "published": "Fri, 11 Dec 2026 14:44:24 -0500",
-      "sentiment": -0.3125
-    },
-    {
-      "title": "Median rents in Manhattan, Brooklyn soar to eye-popping numbers during Mamdani’s 1st year in office",
-      "link": "https://nypost.com/2026/12/11/us-news/median-nyc-soar-to-eye-popping-numbers-during-mamdanis-1st-year-in-office/",
-      "published": "Fri, 11 Dec 2026 14:39:08 -0500",
-      "sentiment": -0.03333333333333334
-    },
-    {
-      "title": "City offering free trashy tats to bizarrely celebrate controversial Empire Bins",
-      "link": "https://nypost.com/2026/12/11/us-news/city-offering-free-trashy-tats-to-celebrate-empire-bins/",
-      "published": "Fri, 11 Dec 2026 14:30:43 -0500",
-      "sentiment": 0.45
-    },
-    {
-      "title": "Ex-Trump press secretary Katie Zacharia blames her eating habits for disastrous ‘Hannity’ interview",
-      "link": "https://nypost.com/2026/12/11/us-news/ex-trump-press-secretary-katie-zacharia-blames-her-eating-habits-for-disastrous-hannity-interview/",
-      "published": "Fri, 11 Dec 2026 14:26:03 -0500",
-      "sentiment": -0.03749999999999999
-    },
-    {
-      "title": "How a small-town NY blog ignited a Hanukkah firestorm — from restaurant reviews to anti-Israel activism",
-      "link": "https://nypost.com/2026/12/11/us-news/how-a-small-town-ny-blog-ignited-a-hanukkah-firestorm/",
-      "published": "Fri, 11 Dec 2026 14:24:08 -0500",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Chilling court video shows teen admitting LSU student Madison Brooks was about to be attacked: ‘They finna rape this b–ch’",
-      "link": "https://nypost.com/2026/12/11/us-news/chilling-court-video-shows-teen-admitting-lsu-student-madison-brooks-was-about-to-be-attacked-they-finna-rape-this-bch/",
-      "published": "Fri, 11 Dec 2026 14:07:42 -0500",
-      "sentiment": -0.31666666666666665
-    },
-    {
-      "title": "Husband accused of killing socialite wife used his ‘expertise and imagination’ to help with serial killer book",
-      "link": "https://nypost.com/2026/12/11/us-news/husband-accused-of-killing-socialite-wife-used-his-expertise-and-imagination-to-help-with-serial-killer-book/",
-      "published": "Fri, 11 Dec 2026 14:05:07 -0500",
-      "sentiment": 0.0
     }
   ]
 }
