@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
+    },
+    {
+      "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
+      "link": "https://www.latimes.com/politics/story/2026-12-12/she-nearly-died-in-ice-detention-after-taking-unknown-pill-her-family-wants-answers",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
+      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1125
+    },
+    {
+      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
+      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.125
+    },
+    {
+      "title": "The flu is sickening, and killing, Californians earlier this year. Here's what you can do",
+      "link": "https://www.latimes.com/california/story/2026-12-12/california-flu-cases-early",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.209375
+    },
+    {
       "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
       "link": "https://www.latimes.com/california/story/2026-12-11/pasadena-police-will-use-ai-to-audit-body-cam-footage-after-officer-on-officer-horseplay-shooting",
       "published": "Sat, 12 Dec 2026 04:09:25 GMT",
@@ -103,26 +133,26 @@
       "sentiment": 0.45
     },
     {
-      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
-      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.21111111111111114
-    },
-    {
       "title": "Elevated cases of blood cancer found near Aliso Canyon",
       "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1
     },
     {
-      "title": "On trial, USC is accused of misleading students with manipulated college rankings",
-      "link": "https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings",
+      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
+      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
+      "sentiment": 0.21111111111111114
     },
     {
       "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
       "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "On trial, USC is accused of misleading students with manipulated college rankings",
+      "link": "https://www.latimes.com/california/story/2026-12-11/on-trial-usc-is-accused-of-misleading-students-with-manipulated-college-rankings",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
     },
@@ -205,6 +235,12 @@
       "sentiment": 0.09943181818181818
     },
     {
+      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
       "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -215,12 +251,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.375
-    },
-    {
-      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
-      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak",
@@ -427,6 +457,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
+      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "$70 a day to park at LAX? As parking prices spike, here are the best deals at airports around L.A.",
       "link": "https://www.latimes.com/travel/story/2026-12-08/cheapest-parking-lots-lax-burbank-socal-airport",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
@@ -439,22 +475,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
-      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
+      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
+      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
+      "sentiment": -0.025
     },
     {
       "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
       "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
-      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
     },
     {
       "title": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
@@ -532,30 +562,6 @@
       "title": "Historians baffled after Trump slaps John Wayne name on California landmarks",
       "link": "https://www.latimes.com/california/story/2026-12-07/from-santiago-to-john-wayne-long-history-of-renaming-californias-landmarks",
       "published": "Mon, 7 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "LA28 is funding $160 million in youth sports. What will happen after the Games?",
-      "link": "https://www.latimes.com/california/story/2026-12-07/is-olympics-backed-playla-doing-enough-for-l-a-s-kids",
-      "published": "Mon, 7 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.19999999999999998
-    },
-    {
-      "title": "Batten down the holiday decorations. Santa Ana winds bringing strong gusts to SoCal",
-      "link": "https://www.latimes.com/california/story/2026-12-06/secure-holiday-decor-santa-ana-winds-bring-strong-gusts-to-socal",
-      "published": "Mon, 7 Dec 2026 05:10:12 GMT",
-      "sentiment": 0.044444444444444446
-    },
-    {
-      "title": "At Bass sendoff, a heartfelt ode to decades of service and nods to L.A.'s enduring problems",
-      "link": "https://www.latimes.com/california/story/2026-12-06/at-bass-sendoff-ode-to-decades-of-service-nods-to-l-a-s-problems",
-      "published": "Mon, 7 Dec 2026 05:08:13 GMT",
-      "sentiment": -0.10000000000000002
-    },
-    {
-      "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
-      "link": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast",
-      "published": "Mon, 7 Dec 2026 03:46:59 GMT",
       "sentiment": 0.0
     }
   ]
