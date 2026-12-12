@@ -19,10 +19,10 @@
       "sentiment": -0.15555555555555556
     },
     {
-      "title": "Fast food restaurants are targeted by L.A. City Council in new 'Fair Work Week' law",
+      "title": "Fast-food restaurants are targeted by L.A. City Council in new 'Fair Work Week' law",
       "link": "https://www.latimes.com/california/story/2026-12-11/fast-food-restaurants-targeted-by-la-city-council-in-new-fair-work-week-law",
       "published": "Fri, 11 Dec 2026 23:57:59 GMT",
-      "sentiment": 0.34545454545454546
+      "sentiment": 0.41818181818181815
     },
     {
       "title": "State deal keeps Los Angeles seniors from losing assisted living coverage",
@@ -55,7 +55,7 @@
       "sentiment": -0.1
     },
     {
-      "title": "Senators poised to vote on bill to avert shutdown, pushing key decisions into next year",
+      "title": "Senate OKs bill to avert shutdown, pushing key decisions into next year",
       "link": "https://www.latimes.com/politics/story/2026-12-11/senators-poised-to-vote-on-bill-to-avert-shutdown-pushing-key-decisions-into-next-year",
       "published": "Fri, 11 Dec 2026 22:38:39 GMT",
       "sentiment": 0.0
@@ -199,6 +199,12 @@
       "sentiment": 0.09943181818181818
     },
     {
+      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
       "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -217,22 +223,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
-      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
+      "link": "https://www.latimes.com/california/story/2026-12-10/our-snoopy-look-alike-arrived-3-years-ago-nothing-has-been-same",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
+      "sentiment": 0.0
     },
     {
       "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
       "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.033333333333333326
-    },
-    {
-      "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
-      "link": "https://www.latimes.com/california/story/2026-12-10/our-snoopy-look-alike-arrived-3-years-ago-nothing-has-been-same",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Fire breaks out at Rick Caruso's Brentwood home",
@@ -421,6 +421,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
+      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "$70 a day to park at LAX? As parking prices spike, here are the best deals at airports around L.A.",
       "link": "https://www.latimes.com/travel/story/2026-12-08/cheapest-parking-lots-lax-burbank-socal-airport",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
@@ -431,12 +437,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-08/john-wayne-airport-renaming-democrats",
       "published": "Tue, 8 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
-      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
@@ -523,16 +523,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "LA28 is funding $160 million in youth sports. What will happen after the Games?",
-      "link": "https://www.latimes.com/california/story/2026-12-07/is-olympics-backed-playla-doing-enough-for-l-a-s-kids",
-      "published": "Mon, 7 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.19999999999999998
-    },
-    {
       "title": "Historians baffled after Trump slaps John Wayne name on California landmarks",
       "link": "https://www.latimes.com/california/story/2026-12-07/from-santiago-to-john-wayne-long-history-of-renaming-californias-landmarks",
       "published": "Mon, 7 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "LA28 is funding $160 million in youth sports. What will happen after the Games?",
+      "link": "https://www.latimes.com/california/story/2026-12-07/is-olympics-backed-playla-doing-enough-for-l-a-s-kids",
+      "published": "Mon, 7 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.19999999999999998
     },
     {
       "title": "Batten down the holiday decorations. Santa Ana winds bringing strong gusts to SoCal",
