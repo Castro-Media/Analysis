@@ -1,16 +1,16 @@
 {
   "entries": [
     {
-      "title": "In AI's promised land, California Catholics wrestle with the pope's call to resist",
-      "link": "https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.4
-    },
-    {
       "title": "Uber accused of inflating driver insurance costs in class-action lawsuit",
       "link": "https://www.latimes.com/business/story/2026-12-12/uber-accused-of-inflating-driver-insurance-costs-in-class-action-lawsuit",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": 0.3
+    },
+    {
+      "title": "In AI's promised land, California Catholics wrestle with the pope's call to resist",
+      "link": "https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.4
     },
     {
       "title": "State deal keeps Los Angeles seniors from losing assisted living coverage",
@@ -85,6 +85,18 @@
       "sentiment": -0.31249999999999994
     },
     {
+      "title": "Foster Farms, a major Fresno employer, to close poultry plant and lay off about 1,000 workers",
+      "link": "https://www.latimes.com/business/story/2026-12-10/major-fresno-employer-to-close-poultry-plant-lay-off-about-1000",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.109375
+    },
+    {
+      "title": "Hiltzik: With Democrats in control, Congress could finally pass this nifty fix for Social Security",
+      "link": "https://www.latimes.com/business/story/2026-12-10/with-democrats-in-control-congress-could-finally-pass-this-most-effective-fix-for-social-security",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14166666666666666
+    },
+    {
       "title": "AI boom expected to boost California and U.S. economies next year, but uncertainty looms",
       "link": "https://www.latimes.com/business/story/2026-12-10/california-economic-forecasts-2027-ucla-chapman-ai-jobs-hollywood",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -95,18 +107,6 @@
       "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.033333333333333326
-    },
-    {
-      "title": "Hiltzik: With Democrats in control, Congress could finally pass this nifty fix for Social Security",
-      "link": "https://www.latimes.com/business/story/2026-12-10/with-democrats-in-control-congress-could-finally-pass-this-most-effective-fix-for-social-security",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14166666666666666
-    },
-    {
-      "title": "Foster Farms, a major Fresno employer, to close poultry plant and lay off about 1,000 workers",
-      "link": "https://www.latimes.com/business/story/2026-12-10/major-fresno-employer-to-close-poultry-plant-lay-off-about-1000",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.109375
     },
     {
       "title": "Spotify lays off 5% of its workforce",
@@ -187,16 +187,16 @@
       "sentiment": 0.15454545454545454
     },
     {
-      "title": "Beyond tailpipes: California eyes performance tests for electric trucks",
-      "link": "https://www.latimes.com/environment/story/2026-12-05/california-eyes-lab-tests-for-subsidized-electric-trucks-buses",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
       "link": "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": -0.041666666666666664
+    },
+    {
+      "title": "Beyond tailpipes: California eyes performance tests for electric trucks",
+      "link": "https://www.latimes.com/environment/story/2026-12-05/california-eyes-lab-tests-for-subsidized-electric-trucks-buses",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "California attorney general wins settlement over alleged kickback scheme",
@@ -337,16 +337,16 @@
       "sentiment": -0.20416666666666666
     },
     {
-      "title": "Walmart delivery drones are set to touch down in Los Angeles",
-      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
-      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.014814814814814817
-    },
-    {
       "title": "Californians pay taxes for the rest of the country. You're welcome",
       "link": "https://www.latimes.com/business/story/2026-11-26/california-pays-taxes-for-rest-of-country-youre-welcome",
       "published": "Thu, 26 Nov 2026 11:00:00 GMT",
       "sentiment": 0.29583333333333334
+    },
+    {
+      "title": "Walmart delivery drones are set to touch down in Los Angeles",
+      "link": "https://www.latimes.com/business/story/2026-11-26/walmart-delivery-drones-are-set-to-touch-down-in-los-angeles",
+      "published": "Thu, 26 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.014814814814814817
     },
     {
       "title": "SpaceX gets approval for 1 million data center satellites",
@@ -367,6 +367,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Shein to pay $100 million to settle claims it deceived U.S. shoppers",
+      "link": "https://www.latimes.com/business/story/2026-11-25/shein-to-pay-100-million-to-settle-claims-it-deceived-u-s-shoppers",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Nvidia's stock soared on Monday, dipped on Tuesday. How long can the AI boom last?",
+      "link": "https://www.latimes.com/business/story/2026-11-25/nvidias-stock-soared-on-monday-dipped-on-tuesday-how-long-can-ai-boom-last",
+      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
+      "sentiment": -0.025
+    },
+    {
       "title": "A golf course could become L.A. County's latest data center",
       "link": "https://www.latimes.com/business/story/2026-11-25/how-one-developer-plans-to-build-big-data-center-in-la-county-where-nimbys-wont-notice",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
@@ -377,18 +389,6 @@
       "link": "https://www.latimes.com/business/story/2026-11-25/hiltzik-how-huangs-reinstatement-will-hobble-his-company-u-s",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
       "sentiment": -0.25
-    },
-    {
-      "title": "Nvidia's stock soared on Monday, dipped on Tuesday. How long can the AI boom last?",
-      "link": "https://www.latimes.com/business/story/2026-11-25/nvidias-stock-soared-on-monday-dipped-on-tuesday-how-long-can-ai-boom-last",
-      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
-      "title": "Shein to pay $100 million to settle claims it deceived U.S. shoppers",
-      "link": "https://www.latimes.com/business/story/2026-11-25/shein-to-pay-100-million-to-settle-claims-it-deceived-u-s-shoppers",
-      "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Trump's Nvidia intervention raises questions about corporate impunity",
@@ -409,10 +409,10 @@
       "sentiment": -0.1
     },
     {
-      "title": "Hiltzik: Who's to blame for tech outages? Clue: It's not AI or hackers",
-      "link": "https://www.latimes.com/business/story/2026-11-24/whos-to-blame-for-tech-outages-clue-its-not-ai-or-hackers",
+      "title": "Newsom's utilities commission moves to pass electricity rate hikes, other industry-friendly measures",
+      "link": "https://www.latimes.com/business/story/2026-11-24/newsoms-utilities-commission-pushes-to-pass-electricity-rate-hikes-other-industry-friendly-measures",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.0
+      "sentiment": -0.041666666666666664
     },
     {
       "title": "Nvidia's stunning U-turn: Why Jensen Huang is back and why critics are alarmed",
@@ -421,10 +421,10 @@
       "sentiment": 0.25
     },
     {
-      "title": "Newsom's utilities commission moves to pass electricity rate hikes, other industry-friendly measures",
-      "link": "https://www.latimes.com/business/story/2026-11-24/newsoms-utilities-commission-pushes-to-pass-electricity-rate-hikes-other-industry-friendly-measures",
+      "title": "Hiltzik: Who's to blame for tech outages? Clue: It's not AI or hackers",
+      "link": "https://www.latimes.com/business/story/2026-11-24/whos-to-blame-for-tech-outages-clue-its-not-ai-or-hackers",
       "published": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.041666666666666664
+      "sentiment": 0.0
     },
     {
       "title": "Huang's reinstatement, at Trump's urging, prompts national security concerns, outcry from lawmakers",
@@ -499,16 +499,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "With the new 'Hunger Games: Sunrise on the Reaping,' Lionsgate sees a rebound",
-      "link": "https://www.latimes.com/entertainment-arts/business/story/2026-11-20/lionsgate-hunger-games-sunrise-on-the-reaping-turnaround",
-      "published": "Fri, 20 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
       "title": "Anthropic's record IPO nets huge windfall for L.A. investors",
       "link": "https://www.latimes.com/business/story/2026-11-20/anthropics-record-ipo-nets-huge-windfall-for-la-investors",
       "published": "Fri, 20 Nov 2026 11:00:00 GMT",
       "sentiment": 0.39999999999999997
+    },
+    {
+      "title": "With the new 'Hunger Games: Sunrise on the Reaping,' Lionsgate sees a rebound",
+      "link": "https://www.latimes.com/entertainment-arts/business/story/2026-11-20/lionsgate-hunger-games-sunrise-on-the-reaping-turnaround",
+      "published": "Fri, 20 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.13636363636363635
     },
     {
       "title": "California subpoenas Nvidia as questions about CEO affair, AI chips mount",

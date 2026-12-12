@@ -7,15 +7,15 @@
       "sentiment": 0.0
     },
     {
-      "title": "Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant",
+      "title": "Live Updates: At Least 11 Killed in Blasts at Serbian Explosives Plant",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
-      "published": "Sat, 12 Dec 2026 13:53:22 +0000",
+      "published": "Sat, 12 Dec 2026 15:50:25 +0000",
       "sentiment": 0.02727272727272727
     },
     {
       "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
       "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-      "published": "Sat, 12 Dec 2026 05:55:30 +0000",
+      "published": "Sat, 12 Dec 2026 15:46:35 +0000",
       "sentiment": 0.18727272727272729
     },
     {
@@ -31,10 +31,10 @@
       "sentiment": 0.09642857142857142
     },
     {
-      "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
       "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-      "published": "Sat, 12 Dec 2026 13:07:34 +0000",
-      "sentiment": -0.06875
+      "published": "Sat, 12 Dec 2026 15:31:46 +0000",
+      "sentiment": 0.12083333333333333
     },
     {
       "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
@@ -85,16 +85,28 @@
       "sentiment": 0.0
     },
     {
+      "title": "Residents described scenes ‘straight out of an American movie’",
+      "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+      "published": "Sat, 12 Dec 2026 15:25:13 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+      "published": "Sat, 12 Dec 2026 15:32:22 +0000",
+      "sentiment": -0.03888888888888889
+    },
+    {
       "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
       "published": "Sat, 12 Dec 2026 13:38:58 +0000",
       "sentiment": -0.02
     },
     {
-      "title": "Weeks after an election, Serbia is still awaiting a new government.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/weeks-after-an-election-serbia-is-still-awaiting-a-new-government.html",
-      "published": "Sat, 12 Dec 2026 12:04:39 +0000",
-      "sentiment": 0.13636363636363635
+      "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+      "published": "Sat, 12 Dec 2026 14:18:43 +0000",
+      "sentiment": -0.02121212121212122
     },
     {
       "title": "Party Favor",
@@ -111,19 +123,19 @@
     {
       "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-      "published": "Sat, 12 Dec 2026 10:02:04 +0000",
+      "published": "Sat, 12 Dec 2026 10:02:05 +0000",
       "sentiment": 0.0875
     },
     {
       "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
       "published": "Sat, 12 Dec 2026 10:01:33 +0000",
       "sentiment": -0.175
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
-      "published": "Sat, 12 Dec 2026 13:03:49 +0000",
+      "published": "Sat, 12 Dec 2026 15:07:22 +0000",
       "sentiment": 0.5
     },
     {
@@ -323,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
       "published": "Thu, 10 Dec 2026 16:59:26 +0000",
       "sentiment": 0.05
-    },
-    {
-      "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
-      "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
-      "published": "Thu, 10 Dec 2026 20:36:03 +0000",
-      "sentiment": 0.0625
-    },
-    {
-      "title": "Yair Golan Replaces Itamar Ben-Gvir in Israel’s New Government",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-      "published": "Thu, 10 Dec 2026 21:41:00 +0000",
-      "sentiment": 0.13636363636363635
     }
   ]
 }
