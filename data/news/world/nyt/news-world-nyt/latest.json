@@ -1,21 +1,45 @@
 {
   "entries": [
     {
+      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "published": "Sun, 13 Dec 2026 10:01:04 +0000",
+      "sentiment": 0.0909090909090909
+    },
+    {
+      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "published": "Sun, 13 Dec 2026 07:06:34 +0000",
+      "sentiment": -0.018518518518518517
+    },
+    {
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "published": "Sat, 12 Dec 2026 23:22:38 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "published": "Sun, 13 Dec 2026 10:00:15 +0000",
+      "sentiment": 0.0625
+    },
+    {
       "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
       "published": "Sat, 12 Dec 2026 19:41:31 +0000",
       "sentiment": 0.059999999999999984
     },
     {
+      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+      "published": "Sun, 13 Dec 2026 07:05:42 +0000",
+      "sentiment": 0.265
+    },
+    {
       "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
       "published": "Sat, 12 Dec 2026 22:40:27 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Canada and India Reach Sweeping Trade Deal",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-      "published": "Sat, 12 Dec 2026 23:22:38 +0000",
       "sentiment": 0.0
     },
     {
@@ -55,52 +79,22 @@
       "sentiment": 0.12083333333333333
     },
     {
-      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-      "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-      "published": "Sat, 12 Dec 2026 10:01:38 +0000",
-      "sentiment": 0.13636363636363635
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "published": "Sun, 13 Dec 2026 10:01:00 +0000",
+      "sentiment": -0.05625
     },
     {
-      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-      "published": "Fri, 11 Dec 2026 21:05:26 +0000",
-      "sentiment": 0.21428571428571427
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "published": "Sun, 13 Dec 2026 10:00:41 +0000",
+      "sentiment": -0.033333333333333326
     },
     {
-      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "published": "Fri, 11 Dec 2026 18:52:53 +0000",
-      "sentiment": 0.19545454545454546
-    },
-    {
-      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-      "link": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
-      "published": "Fri, 11 Dec 2026 16:44:01 +0000",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-      "published": "Sun, 13 Dec 2026 07:06:34 +0000",
-      "sentiment": -0.018518518518518517
-    },
-    {
-      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-      "published": "Sun, 13 Dec 2026 07:05:42 +0000",
-      "sentiment": 0.265
-    },
-    {
-      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
-      "published": "Sun, 13 Dec 2026 04:28:18 +0000",
-      "sentiment": 0.06818181818181818
+      "title": "At Least 11 Killed in Serbia Explosions: What to Know",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+      "published": "Sun, 13 Dec 2026 09:56:21 +0000",
+      "sentiment": -0.25
     },
     {
       "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
@@ -145,6 +139,12 @@
       "sentiment": 0.0875
     },
     {
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "link": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "published": "Sat, 12 Dec 2026 10:01:38 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
       "published": "Sat, 12 Dec 2026 10:01:33 +0000",
@@ -181,6 +181,18 @@
       "sentiment": 0.1142857142857143
     },
     {
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "published": "Fri, 11 Dec 2026 21:05:26 +0000",
+      "sentiment": 0.21428571428571427
+    },
+    {
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
       "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
       "published": "Fri, 11 Dec 2026 20:48:57 +0000",
@@ -191,6 +203,12 @@
       "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
       "published": "Sat, 12 Dec 2026 09:02:33 +0000",
       "sentiment": 0.5
+    },
+    {
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "published": "Fri, 11 Dec 2026 18:52:53 +0000",
+      "sentiment": 0.19545454545454546
     },
     {
       "title": "What to Know About the U.S. Blockade of Cuba",
@@ -265,16 +283,16 @@
       "sentiment": -0.3
     },
     {
-      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.0619047619047619
-    },
-    {
       "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
       "published": "Fri, 11 Dec 2026 05:01:08 +0000",
       "sentiment": 0.1515151515151515
+    },
+    {
+      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "sentiment": 0.0619047619047619
     },
     {
       "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
@@ -317,24 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
       "published": "Fri, 11 Dec 2026 19:06:10 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
-      "published": "Thu, 10 Dec 2026 22:03:47 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Eisenkot’s Fragile Minority Government Will Face Challenges",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-      "published": "Fri, 11 Dec 2026 10:05:27 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Year’s Best Performances",
-      "link": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
-      "published": "Fri, 11 Dec 2026 14:26:33 +0000",
-      "sentiment": 0.4
     }
   ]
 }
