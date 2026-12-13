@@ -1,6 +1,78 @@
 {
   "entries": [
     {
+      "title": "Yosemite's famous Wawona Tree had a tunnel carved through it before it fell",
+      "link": "https://timesofindia.indiatimes.com/world/us/yosemite-once-had-a-2100-year-old-tree-that-cars-could-drive-through-workers-carved-a-tunnel-into-its-enormous-trunk-in-1881-but-the-famous-wawona-tree-fell-88-summers-later/articleshow/136593829.cms",
+      "published": "2026-12-12T20:00:00+05:30",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Tudor tapestry missing since 1924 returns to Norfolk estate after 102 years",
+      "link": "https://timesofindia.indiatimes.com/world/uk/a-tudor-tapestry-left-a-norfolk-estate-in-a-1924-auction-and-vanished-from-view-102-years-later-a-national-trust-curator-spotted-it-at-an-art-fair-and-brought-it-home/articleshow/136623545.cms",
+      "published": "2026-12-13T09:00:00+05:30",
+      "sentiment": 0.3
+    },
+    {
+      "title": "105-year-old RAF veteran reunited with uniform ahead of Remembrance Sunday",
+      "link": "https://timesofindia.indiatimes.com/world/uk/105-year-old-world-war-ii-veteran-who-flew-32-bombing-missions-for-the-raf-could-not-travel-to-britain-for-remembrance-sunday-family-arranged-an-original-uniform-for-him-in-california/articleshow/136559497.cms",
+      "published": "2026-12-13T07:00:00+05:30",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Idaho widow loses appeal over land dispute after missing deadline",
+      "link": "https://timesofindia.indiatimes.com/world/us/idaho-widow-takes-neighbours-to-court-over-property-boundary-after-land-clearing-dispute-loses-appeal-for-missing-settlement-challenge-deadline/articleshow/136672039.cms",
+      "published": "2026-12-13T06:00:00+05:30",
+      "sentiment": -0.16666666666666666
+    },
+    {
+      "title": "1,300-tonne bridge section lifted in stages to complete German motorway project",
+      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/engineers-transported-a-1300-tonne-bridge-section-through-germanys-kiel-canal-before-lifting-it-500-millimetres-at-a-time-to-complete-a-major-motorway-bridge/articleshow/136617056.cms",
+      "published": "2026-12-13T05:30:00+05:30",
+      "sentiment": 0.03333333333333333
+    },
+    {
+      "title": "Maine neighbours win court battle to protect 10-foot river access path",
+      "link": "https://timesofindia.indiatimes.com/world/europe/three-maine-neighbours-fought-to-preserve-a-10-foot-path-leading-to-a-river-after-a-property-owner-built-a-fence-down-its-middle-the-states-highest-court-ruled-in-their-favour/articleshow/136527818.cms",
+      "published": "2026-12-13T05:00:00+05:30",
+      "sentiment": 0.4
+    },
+    {
+      "title": "Two anonymous donors leave gold coins worth thousands in charity kettles",
+      "link": "https://timesofindia.indiatimes.com/world/us/two-anonymous-donors-drop-gold-coins-worth-thousands-into-salvation-army-christmas-kettles-one-was-wrapped-inside-a-1-bill-making-it-a-golden-surprise-for-volunteers/articleshow/136619436.cms",
+      "published": "2026-12-13T04:30:00+05:30",
+      "sentiment": 0.15
+    },
+    {
+      "title": "Edward VIII's throne abdication-era collection fails to sell at auction",
+      "link": "https://timesofindia.indiatimes.com/world/uk/edward-viii-abdicated-to-marry-wallis-simpson-in-1936-nearly-90-years-later-six-pieces-from-the-duke-and-duchess-of-windsors-collection-fail-to-sell-at-auction-despite-estimates-of-up-to-150000/articleshow/136590128.cms",
+      "published": "2026-12-13T03:30:00+05:30",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Michigan animal sanctuary gets $600,000 for dream barn after 20 years",
+      "link": "https://timesofindia.indiatimes.com/world/us/a-michigan-animal-sanctuary-struggled-with-a-small-barn-for-more-than-two-decades-a-late-philanthropists-foundation-has-now-donated-600000-to-build-its-dream-barn/articleshow/136618185.cms",
+      "published": "2026-12-13T03:00:00+05:30",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Woman died by suicide two days after paying an incorrectly calculated £9,671 bill",
+      "link": "https://timesofindia.indiatimes.com/world/uk/woman-died-by-suicide-two-days-after-paying-9671-scottish-power-electricity-bill-which-was-incorrectly-calculated-twice-despite-a-billing-error-warning-being-flagged/articleshow/136652900.cms",
+      "published": "2026-12-13T02:29:00+05:30",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Canadian businessman gave wife's caregiver C$30 million; court orders retrial",
+      "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-businessman-transferred-more-than-c30-million-to-his-wifes-caregiver-over-a-decade-after-his-death-his-estate-disputed-whether-the-money-was-intended-as-gifts-prompting-an-appeals-court-to-order-a-new-trial/articleshow/136597152.cms",
+      "published": "2026-12-13T02:00:00+05:30",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Australian homeowners win A$1.16 million after water main floods 118 homes",
+      "link": "https://timesofindia.indiatimes.com/world/australia/a-burst-water-main-flooded-118-australian-townhouses-owners-won-more-than-a1-16-million-in-damages-after-a-water-company-left-a-major-pipe-exposed-overnight/articleshow/136604670.cms",
+      "published": "2026-12-13T00:00:00+05:30",
+      "sentiment": 0.24166666666666667
+    },
+    {
       "title": "‘Wanted to kill as many Black people’: US seeks death penalty for racist NY shooter",
       "link": "https://timesofindia.indiatimes.com/world/us/wanted-to-kill-as-many-black-people-as-possible-us-prosecutor-seeks-death-penalty-for-racist-new-york-shooter/articleshow/136692751.cms",
       "published": "2026-12-13T07:45:16+05:30",
@@ -47,78 +119,6 @@
       "link": "https://timesofindia.indiatimes.com/world/us/the-founder-of-american-payroll-company-paychex-has-given-another-150-million-to-four-childrens-hospitals-expanding-his-healthcare-network-to-25-institutions-and-taking-his-lifetime-pediatric-giving-past-1-billion/articleshow/136688212.cms",
       "published": "2026-12-13T00:32:24+05:30",
       "sentiment": 0.005681818181818177
-    },
-    {
-      "title": "Texas father’s $620,000 past earnings contrast with hardship as ex-wife gets 55% of $1m property",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-father-said-he-earned-620000-in-2016-but-was-borrowing-money-to-pay-rent-by-2024-judges-upheld-a-divorce-ruling-giving-his-former-wife-55-of-the-net-proceeds-from-a-property-worth-around-1-million/articleshow/136648569.cms",
-      "published": "2026-12-13T06:02:00+05:30",
-      "sentiment": 0.16071428571428573
-    },
-    {
-      "title": "UK judge rejects £900,000 land deal after finding reused signatures in trust dispute",
-      "link": "https://timesofindia.indiatimes.com/world/uk/british-twin-brothers-were-beneficiaries-of-a-family-land-trust-that-generated-7-9-million-in-sales-a-judge-has-rejected-a-companys-bid-to-buy-three-more-fields-for-900000-after-finding-signature-pages-were-reused/articleshow/136650750.cms",
-      "published": "2026-12-13T06:00:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Colorado neighbours share fence costs, then face court battle over its replacement",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-colorado-man-and-his-neighbours-split-the-cost-of-a-fence-in-2001-but-its-replacement-20-years-later-extended-an-extra-three-inches-onto-his-land-appeals-judges-upheld-an-order-to-move-parts-of-the-fence/articleshow/136649251.cms",
-      "published": "2026-12-13T05:00:00+05:30",
-      "sentiment": 0.17045454545454544
-    },
-    {
-      "title": "Idaho widow ordered to pay neighbours' legal fees as court upholds sanction on her lawyer",
-      "link": "https://timesofindia.indiatimes.com/world/us/an-idaho-widow-took-her-neighbours-to-court-over-a-disputed-boundary-after-they-began-clearing-land-to-build-a-home-the-states-top-court-has-now-upheld-legal-fee-awards-against-her-and-sanctions-on-her-lawyer/articleshow/136687597.cms",
-      "published": "2026-12-12T23:53:41+05:30",
-      "sentiment": 0.10833333333333334
-    },
-    {
-      "title": "Chicago approves $10 million settlement for man wrongfully convicted as a teenager",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-chicago-man-was-16-when-he-was-sentenced-to-50-years-in-prison-for-murder-despite-no-physical-evidence-linking-him-to-the-crime-his-conviction-was-overturned-in-2022-and-the-city-has-now-approved-a-10-million-settlement/articleshow/136648136.cms",
-      "published": "2026-12-13T04:00:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Susanin Drone System: Russia fits drones with image recognition; analysts warn civilians face greater risk",
-      "link": "https://timesofindia.indiatimes.com/world/rest-of-world/russia-is-scaling-up-drones-using-ai-to-identify-targets-in-ukraine-but-experts-warn-the-system-can-mistake-landmarks-and-put-civilians-at-greater-risk-in-densely-populated-urban-areas/articleshow/136674332.cms",
-      "published": "2026-12-13T03:55:00+05:30",
-      "sentiment": 0.1535714285714286
-    },
-    {
-      "title": "Australian court rejects neighbours' A$10,000 tree damage claim over garage demolition",
-      "link": "https://timesofindia.indiatimes.com/world/australia/two-australian-neighbours-agreed-to-remove-a-tree-that-had-damaged-a-garage-and-proposed-a10000-in-compensation-a-court-has-now-rejected-both-requests-finding-the-garage-needed-demolition-regardless-of-the-tree/articleshow/136648022.cms",
-      "published": "2026-12-13T03:00:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Michigan Brothers, 10 and 13, turn $20,000 combine into $48,000 tractor business",
-      "link": "https://timesofindia.indiatimes.com/world/us/two-michigan-brothers-aged-10-and-13-bought-a-used-combine-harvester-for-20000-in-2025-and-rented-it-to-their-father-and-grandfather-in-2026-they-used-their-earnings-to-purchase-a-48000-tractor/articleshow/136672899.cms",
-      "published": "2026-12-13T02:56:00+05:30",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Texas couple loses $7,996 garage dispute as builder's debt stands, but legal fees are reconsidered",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-texas-couple-withheld-a-7996-48-payment-on-a-garage-and-apartment-project-and-sued-their-builder-who-was-awarded-92921-34-in-legal-fees-appeals-judges-have-upheld-the-debt-but-ordered-the-fees-recalculated/articleshow/136647981.cms",
-      "published": "2026-12-13T01:59:00+05:30",
-      "sentiment": 0.03928571428571429
-    },
-    {
-      "title": "Two runners abandon race goals to carry collapsed rival across marathon finish line",
-      "link": "https://timesofindia.indiatimes.com/world/us/a-san-francisco-runner-collapsed-just-metres-from-the-finish-of-a-marathon-when-two-competitors-stopped-to-carry-him-across-the-line-all-three-still-finished-in-times-fast-enough-to-qualify-for-boston/articleshow/136650536.cms",
-      "published": "2026-12-13T01:54:00+05:30",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Suffolk County to pay up to $45 million in red-light camera ticket fee settlement",
-      "link": "https://timesofindia.indiatimes.com/world/us/new-yorks-suffolk-county-charged-motorists-an-additional-30-on-red-light-camera-tickets-a-fee-ruled-unlawful-in-2023-a-judge-has-now-approved-a-settlement-worth-up-to-45-million-for-eligible-claimants/articleshow/136647246.cms",
-      "published": "2026-12-13T01:00:00+05:30",
-      "sentiment": 0.04166666666666667
-    },
-    {
-      "title": "285 Buyers Face Settlement Delays: Solicitor admits misappropriating A$19m; court probes missing funds",
-      "link": "https://timesofindia.indiatimes.com/world/australia/hundreds-of-australian-buyers-paid-deposits-for-apartments-in-two-sydney-developments-a-former-solicitor-has-now-admitted-taking-the-money-with-around-a19-million-missing-and-285-buyers-affected/articleshow/136642928.cms",
-      "published": "2026-12-13T00:55:00+05:30",
-      "sentiment": -0.015909090909090914
     }
   ]
 }
