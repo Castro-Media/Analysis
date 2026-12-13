@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "One Company Has Cracked the Code to Selling Luxury Online",
+      "link": "https://www.wsj.com/business/retail/one-company-has-cracked-the-code-to-selling-luxury-online-4d69fc84?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 13 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.1
+    },
+    {
+      "title": "‘Dunesday’ Is Coming and Movie Theaters Are Preparing for an Invasion",
+      "link": "https://www.wsj.com/business/dunesday-is-coming-and-movie-theaters-are-preparing-for-an-invasion-2ad52356?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 13 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Vance Urges Executives to Share Wealth With Workers",
       "link": "https://www.wsj.com/business/vance-urges-ai-executives-to-share-wealth-with-workers-25d29196?mod=pls_whats_news_us_business_f",
       "published": "Sun, 13 Dec 2026 00:41:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 10:30:00 GMT",
       "sentiment": -0.2333333333333333
-    },
-    {
-      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-      "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 04:39:00 GMT",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
-      "link": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
@@ -67,6 +67,12 @@
       "sentiment": 0.21212121212121213
     },
     {
+      "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
+      "link": "https://www.wsj.com/business/vail-ski-activist-investor-oasis-5cf189cc?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "New York’s Challenge to Amazon May Serve as a Model for Other Cities",
       "link": "https://www.wsj.com/logistics-report/new-yorks-challenge-to-amazon-may-serve-as-a-model-for-other-cities-4456c622?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 12:05:00 GMT",
@@ -91,12 +97,6 @@
       "sentiment": -0.5
     },
     {
-      "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
-      "link": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 17:44:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-4cbf6413?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 17:22:00 GMT",
@@ -109,6 +109,12 @@
       "sentiment": 0.3333333333333333
     },
     {
+      "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
+      "link": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 17:44:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value",
       "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 16:34:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 14:46:00 GMT",
       "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "Munich Re Expects Net Profit to Fall Next Year",
-      "link": "https://www.wsj.com/business/earnings/munich-re-expects-net-profit-to-fall-next-year-c1843e42?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 07:01:00 GMT",
-      "sentiment": -0.02
     },
     {
       "title": "Can’t Buy a New Car? Fixing Your Old One Is Pushing You Into High-Interest Debt",
@@ -373,6 +373,12 @@
       "sentiment": 0.06818181818181818
     },
     {
+      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+      "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 04:39:00 GMT",
+      "sentiment": -0.1
+    },
+    {
       "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
       "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 22:04:00 GMT",
@@ -395,12 +401,6 @@
       "link": "https://www.wsj.com/business/telecom/at-t-anticipates-customer-growth-in-fourth-quarter-97a76a1d?mod=pls_whats_news_us_business_f",
       "published": "Mon, 07 Dec 2026 22:28:00 GMT",
       "sentiment": 0.225
-    },
-    {
-      "title": "Verizon Strikes $8 Billion in Deals to Expand Broadband Reach, 5G Coverage",
-      "link": "https://www.wsj.com/business/telecom/verizon-announces-two-deals-totaling-8-billion-to-expand-broadband-reach-meet-demand-cc4a3008?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 07 Dec 2026 14:43:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "The Metal Family Supplying for Gilded Age Mansions and Billionaires’ Row",
@@ -481,16 +481,16 @@
       "sentiment": -0.2333333333333333
     },
     {
+      "title": "Wall Street Crusader Carl Icahn Is Fighting to Save His Crumbling Empire",
+      "link": "https://www.wsj.com/articles/wall-street-crusader-carl-icahn-is-fighting-to-save-his-crumbling-empire-d545cfa1?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 13 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
       "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 19:55:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-      "link": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 04:39:00 GMT",
-      "sentiment": -0.1
     },
     {
       "title": "Best Small-Business Loans in December 2026",
