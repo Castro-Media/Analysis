@@ -43,10 +43,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-      "published": "Sat, 12 Dec 2026 19:41:31 +0000",
-      "sentiment": 0.059999999999999984
+      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "published": "Sun, 13 Dec 2026 22:39:32 +0000",
+      "sentiment": -0.06666666666666667
     },
     {
       "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
@@ -79,16 +79,16 @@
       "sentiment": -0.02
     },
     {
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "published": "Sun, 13 Dec 2026 22:44:25 +0000",
+      "sentiment": 0.4000000000000001
+    },
+    {
       "title": "A Chance for a U.S.-Israel Reset",
       "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
       "published": "Sun, 13 Dec 2026 20:33:32 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-      "published": "Sun, 13 Dec 2026 20:42:13 +0000",
-      "sentiment": -0.06666666666666667
     },
     {
       "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
@@ -113,6 +113,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
       "published": "Sun, 13 Dec 2026 10:59:29 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "published": "Sat, 12 Dec 2026 19:41:31 +0000",
+      "sentiment": 0.059999999999999984
     },
     {
       "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
@@ -319,28 +325,16 @@
       "sentiment": -0.3
     },
     {
-      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.1515151515151515
-    },
-    {
       "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
       "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
       "published": "Fri, 11 Dec 2026 05:01:08 +0000",
       "sentiment": 0.0619047619047619
     },
     {
-      "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
-      "published": "Fri, 11 Dec 2026 02:04:09 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
-      "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
-      "published": "Fri, 11 Dec 2026 01:33:21 +0000",
-      "sentiment": 0.0
+      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "sentiment": 0.1515151515151515
     }
   ]
 }
