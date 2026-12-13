@@ -1,16 +1,22 @@
 {
   "entries": [
     {
-      "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-      "published": "Sun, 13 Dec 2026 15:50:21 +0000",
-      "sentiment": 0.15000000000000002
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "published": "Sun, 13 Dec 2026 12:24:11 +0000",
+      "sentiment": 0.0625
     },
     {
       "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
       "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-      "published": "Sun, 13 Dec 2026 14:21:35 +0000",
-      "sentiment": 0.0
+      "published": "Sun, 13 Dec 2026 17:42:11 +0000",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+      "published": "Sun, 13 Dec 2026 15:50:21 +0000",
+      "sentiment": 0.15000000000000002
     },
     {
       "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
@@ -23,12 +29,6 @@
       "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
       "published": "Sun, 13 Dec 2026 16:03:36 +0000",
       "sentiment": 0.19318181818181818
-    },
-    {
-      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-      "published": "Sun, 13 Dec 2026 12:24:11 +0000",
-      "sentiment": 0.0625
     },
     {
       "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
@@ -57,7 +57,7 @@
     {
       "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "published": "Sat, 12 Dec 2026 22:40:27 +0000",
+      "published": "Sun, 13 Dec 2026 17:28:49 +0000",
       "sentiment": 0.0
     },
     {
@@ -307,16 +307,16 @@
       "sentiment": -0.3
     },
     {
-      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.1515151515151515
-    },
-    {
       "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
       "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
       "published": "Fri, 11 Dec 2026 05:01:08 +0000",
       "sentiment": 0.0619047619047619
+    },
+    {
+      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "sentiment": 0.1515151515151515
     },
     {
       "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
