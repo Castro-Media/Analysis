@@ -1,16 +1,22 @@
 {
   "entries": [
     {
-      "title": "New Israeli leader picks a new ambassador to Washington",
-      "link": "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
-      "published": "Sat, 12 Dec 2026 20:15:00 +0000",
-      "sentiment": 0.0909090909090909
+      "title": "Authorities search for answers in deadly attack on Milwaukee Islamic center",
+      "link": "https://www.washingtonpost.com/nation/2026/12/12/day-after-deadly-attack-milwaukee-islamic-center-gathers-prayer/",
+      "published": "Sat, 12 Dec 2026 23:34:14 +0000",
+      "sentiment": -0.13333333333333333
     },
     {
       "title": "Mosque shooting victim was working his first day as a volunteer security guard",
       "link": "https://www.washingtonpost.com/nation/2026/12/12/mosque-shooting-victim-was-his-first-day-volunteer-security-guard/",
-      "published": "Sat, 12 Dec 2026 19:29:00 +0000",
+      "published": "Sat, 12 Dec 2026 23:17:52 +0000",
       "sentiment": 0.024999999999999994
+    },
+    {
+      "title": "New Israeli leader picks a new ambassador to Washington",
+      "link": "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
+      "published": "Sat, 12 Dec 2026 20:15:00 +0000",
+      "sentiment": 0.0909090909090909
     },
     {
       "title": "Vance doubles down on populist agenda as Republicans try to chart path forward",
@@ -31,12 +37,6 @@
       "sentiment": 0.27
     },
     {
-      "title": "A day after deadly attack, Milwaukee Islamic center gathers for prayer",
-      "link": "https://www.washingtonpost.com/nation/2026/12/12/day-after-deadly-attack-milwaukee-islamic-center-gathers-prayer/",
-      "published": "Sat, 12 Dec 2026 17:18:48 +0000",
-      "sentiment": -0.16666666666666666
-    },
-    {
       "title": "Fundraiser for Jacky Liang’s family surpasses $12M, breaking 2026 records",
       "link": "https://www.washingtonpost.com/nation/2026/12/12/fundraiser-jacky-liangs-family-surpasses-12m-breaking-2026-records/",
       "published": "Sat, 12 Dec 2026 15:30:00 +0000",
@@ -55,10 +55,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Keep suing Trump? The new Democratic attorney general in Texas has other plans.",
+      "title": "Democrat who will be Texas attorney general vows to restore public faith in the office",
       "link": "https://www.washingtonpost.com/nation/2026/12/12/texass-new-democratic-attorney-general-says-he-wants-depoliticize-agency/",
       "published": "Sat, 12 Dec 2026 11:00:01 +0000",
-      "sentiment": 0.06534090909090909
+      "sentiment": 0.08333333333333333
     },
     {
       "title": "She cajoled and encouraged countless Black students through high school",
@@ -167,24 +167,6 @@
       "link": "https://www.washingtonpost.com/immigration/2026/12/10/federal-appeals-court-hears-challenge-firing-immigration-judges/",
       "published": "Fri, 11 Dec 2026 00:14:03 +0000",
       "sentiment": -0.25
-    },
-    {
-      "title": "Former Gavin Newsom aide is sentenced on fraud charges",
-      "link": "https://www.washingtonpost.com/nation/2026/12/10/former-gavin-newsom-aide-is-sentenced-fraud-charges/",
-      "published": "Thu, 10 Dec 2026 22:45:53 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Don McLean, ‘American Pie’ singer-songwriter, dies at 81",
-      "link": "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/",
-      "published": "Thu, 10 Dec 2026 22:41:15 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump administration seeks to bar children of some immigrants from Head Start programs",
-      "link": "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/",
-      "published": "Thu, 10 Dec 2026 22:28:52 +0000",
-      "sentiment": 0.0625
     }
   ]
 }

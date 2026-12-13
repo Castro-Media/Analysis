@@ -9,7 +9,13 @@
     {
       "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "published": "Sat, 12 Dec 2026 03:58:55 +0000",
+      "published": "Sat, 12 Dec 2026 22:40:27 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "published": "Sat, 12 Dec 2026 23:22:38 +0000",
       "sentiment": 0.0
     },
     {
@@ -79,12 +85,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-      "published": "Fri, 11 Dec 2026 20:48:57 +0000",
-      "sentiment": 0.10000000000000002
-    },
-    {
       "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
       "published": "Sat, 12 Dec 2026 18:38:47 +0000",
@@ -123,7 +123,7 @@
     {
       "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
       "link": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-      "published": "Sat, 12 Dec 2026 19:28:06 +0000",
+      "published": "Sat, 12 Dec 2026 22:37:02 +0000",
       "sentiment": 0.0875
     },
     {
@@ -161,6 +161,12 @@
       "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
       "published": "Fri, 11 Dec 2026 22:04:53 +0000",
       "sentiment": 0.1142857142857143
+    },
+    {
+      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+      "link": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "published": "Fri, 11 Dec 2026 20:48:57 +0000",
+      "sentiment": 0.10000000000000002
     },
     {
       "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
@@ -241,16 +247,16 @@
       "sentiment": -0.3
     },
     {
-      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.0619047619047619
-    },
-    {
       "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
       "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
       "published": "Fri, 11 Dec 2026 05:01:08 +0000",
       "sentiment": 0.1515151515151515
+    },
+    {
+      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
+      "sentiment": 0.0619047619047619
     },
     {
       "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
@@ -329,12 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
       "published": "Thu, 10 Dec 2026 21:29:51 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-      "published": "Thu, 10 Dec 2026 21:54:55 +0000",
-      "sentiment": -0.125
     }
   ]
 }
