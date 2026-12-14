@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+      "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+      "published": "Mon, 14 Dec 2026 10:49:22 +0000",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+      "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+      "published": "Mon, 14 Dec 2026 10:03:49 +0000",
+      "sentiment": 0.15
+    },
+    {
+      "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "published": "Mon, 14 Dec 2026 10:03:39 +0000",
+      "sentiment": 0.12
+    },
+    {
+      "title": "Play It Again? Three Unlikely Heirs Have New Ideas for ‘Casablanca’",
+      "link": "https://www.nytimes.com/2026/12/14/business/media/casablanca-warner-bros-copyright.html",
+      "published": "Mon, 14 Dec 2026 10:02:10 +0000",
+      "sentiment": -0.06565656565656566
+    },
+    {
+      "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "published": "Mon, 14 Dec 2026 10:01:39 +0000",
+      "sentiment": 0.17708333333333334
+    },
+    {
+      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+      "link": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "published": "Mon, 14 Dec 2026 10:00:11 +0000",
+      "sentiment": 0.2215909090909091
+    },
+    {
       "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
       "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
       "published": "Mon, 14 Dec 2026 03:06:06 +0000",
@@ -81,7 +117,7 @@
     {
       "title": "Inside the Tumult at New York Public Radio",
       "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
-      "published": "Fri, 11 Dec 2026 22:35:58 +0000",
+      "published": "Mon, 14 Dec 2026 10:30:52 +0000",
       "sentiment": 0.15454545454545454
     },
     {
@@ -257,42 +293,6 @@
       "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
       "published": "Thu, 10 Dec 2026 17:27:48 +0000",
       "sentiment": 0.3055555555555556
-    },
-    {
-      "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
-      "link": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
-      "published": "Thu, 10 Dec 2026 13:16:53 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Kevin Warsh’s New Challenge at the Fed",
-      "link": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html",
-      "published": "Thu, 10 Dec 2026 13:00:38 +0000",
-      "sentiment": 0.31212121212121213
-    },
-    {
-      "title": "Inflation Eased in November, but Price Increases Remain Widespread",
-      "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
-      "published": "Thu, 10 Dec 2026 17:36:52 +0000",
-      "sentiment": -0.14027777777777778
-    },
-    {
-      "title": "Do High Interest Rates Actually Bring Down Prices?",
-      "link": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
-      "published": "Thu, 10 Dec 2026 10:43:20 +0000",
-      "sentiment": 0.1542222222222222
-    },
-    {
-      "title": "Tools to Measure the Economy Are Getting an Upgrade",
-      "link": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
-      "published": "Thu, 10 Dec 2026 10:04:24 +0000",
-      "sentiment": 0.28727272727272724
-    },
-    {
-      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
-      "published": "Sun, 13 Dec 2026 16:23:20 +0000",
-      "sentiment": -0.15
     }
   ]
 }

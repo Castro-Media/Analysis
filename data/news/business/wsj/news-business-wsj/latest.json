@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Puma’s Shares Plunge After Profit Warning",
+      "link": "https://www.wsj.com/business/retail/pumas-shares-plunge-after-profit-warning-5ac93de2?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 09:44:00 GMT",
+      "sentiment": -0.045
+    },
+    {
       "title": "Carlsberg Launches IPO of India Business",
       "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 08:12:00 GMT",
@@ -91,12 +97,6 @@
       "sentiment": 0.3
     },
     {
-      "title": "Costco Higher Profit Driven by U.S. Sales Growth",
-      "link": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 21:37:00 GMT",
-      "sentiment": 0.3666666666666667
-    },
-    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-4cbf6413?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 17:22:00 GMT",
@@ -109,6 +109,12 @@
       "sentiment": 0.3333333333333333
     },
     {
+      "title": "Costco Higher Profit Driven by U.S. Sales Growth",
+      "link": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 10 Dec 2026 21:37:00 GMT",
+      "sentiment": 0.3666666666666667
+    },
+    {
       "title": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
       "link": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 17:44:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 16:34:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
-      "link": "https://www.wsj.com/business/retail/empire-pulls-profit-outlook-amid-economic-volatility-tariff-risks-2c75949a?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 14:46:00 GMT",
-      "sentiment": 0.06666666666666667
     },
     {
       "title": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
@@ -193,6 +193,12 @@
       "sentiment": 0.3111111111111111
     },
     {
+      "title": "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks",
+      "link": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 09:01:00 GMT",
+      "sentiment": -0.15
+    },
+    {
       "title": "European Gas Prices Fall on Easing Supply Fears",
       "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-easing-supply-fears-64cedc44?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 08:15:00 GMT",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-oil/oil-declines-robust-supply-expectations-likely-offset-mideast-conflict-68fef037?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 20:42:00 GMT",
       "sentiment": -0.2509259259259259
-    },
-    {
-      "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
-      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 18:50:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
@@ -471,8 +471,8 @@
     {
       "title": "Meta, Microsoft Suffer Outages Across Services",
       "link": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 08:37:00 GMT",
-      "sentiment": 0.5
+      "published": "Mon, 14 Dec 2026 09:25:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Vail Is Hurtling Toward a Make-or-Break Winter",
@@ -481,16 +481,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "The Workers Teaching AI How to Run a Factory",
+      "link": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.043181818181818175
+    },
+    {
       "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
       "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 19:55:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "A Hollywood Murder, a Trust Fund and the Bitter Battle Over Defending Nick Reiner",
-      "link": "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.03333333333333333
     },
     {
       "title": "Best Small-Business Loans in December 2026",

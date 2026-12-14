@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Earthquake Kills Dozens in Northwest China",
+      "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+      "published": "Mon, 14 Dec 2026 09:06:52 +0000",
+      "sentiment": 0.17222222222222222
+    },
+    {
+      "title": "Earthquake in Northwest China Kills at Least 62",
       "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-      "published": "Mon, 14 Dec 2026 06:25:06 +0000",
-      "sentiment": -0.1
+      "published": "Mon, 14 Dec 2026 10:01:36 +0000",
+      "sentiment": -0.16666666666666666
     },
     {
       "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
@@ -113,12 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/10/world/asia/tiger-south-india-search.html",
       "published": "Thu, 10 Dec 2026 16:59:26 +0000",
       "sentiment": 0.05
-    },
-    {
-      "title": "Airbus Jet Switches Could Trigger Engine Shutdowns, Investigators Say",
-      "link": "https://www.nytimes.com/2026/12/10/business/airbus-320-new-zealand-engines.html",
-      "published": "Thu, 10 Dec 2026 13:16:53 +0000",
-      "sentiment": 0.13636363636363635
     }
   ]
 }
