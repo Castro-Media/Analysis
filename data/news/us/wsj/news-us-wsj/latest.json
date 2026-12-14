@@ -1,22 +1,22 @@
 {
   "entries": [
     {
-      "title": "17-Year-Old Defendant in NYC Subway Killing to Be Tried as Adult",
-      "link": "https://www.wsj.com/us-news/law/17-year-old-defendant-in-subway-killing-to-be-tried-as-adult-13214d1d?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 21:51:00 GMT",
-      "sentiment": 0.12159090909090908
-    },
-    {
-      "title": "Judge Dismisses Criminal Case Against James Comey Alleging Classified Leaks",
+      "title": "Judge Dismisses Classified-Leak Case Against James Comey",
       "link": "https://www.wsj.com/us-news/law/judge-dismisses-criminal-case-against-james-comey-alleging-classified-leaks-d0b2d8bf?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 21:18:00 GMT",
-      "sentiment": -0.10000000000000002
+      "published": "Mon, 14 Dec 2026 22:36:00 GMT",
+      "sentiment": 0.05
     },
     {
       "title": "What We Know About the Fatal New York Subway Attack",
       "link": "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 19:35:00 GMT",
+      "published": "Mon, 14 Dec 2026 21:58:00 GMT",
       "sentiment": 0.24545454545454545
+    },
+    {
+      "title": "17-Year-Old Defendant in NYC Subway Killing to Be Tried as Adult",
+      "link": "https://www.wsj.com/us-news/law/17-year-old-defendant-in-subway-killing-to-be-tried-as-adult-13214d1d?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 21:51:00 GMT",
+      "sentiment": 0.12159090909090908
     },
     {
       "title": "Supreme Court Dodges Dispute Over Ten Commandments in Public Schools",
@@ -127,40 +127,40 @@
       "sentiment": 0.09999999999999999
     },
     {
+      "title": "Opinion | Stranger Things: Trump Edition",
+      "link": "https://www.wsj.com/opinion/hollywood-tax-credits-donald-trump-adam-schiff-86faf217?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 22:48:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Opinion | The Florida Spending Miracle",
+      "link": "https://www.wsj.com/opinion/the-florida-spending-miracle-32f091e6?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 22:46:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Opinion | A Good Regulatory Last Act From Congress",
+      "link": "https://www.wsj.com/opinion/congress-good-act-guidance-regulation-transparency-4f434ef7?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 22:42:00 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Opinion | Jacky Liang, Failing Families and Killer Kids",
+      "link": "https://www.wsj.com/opinion/jacky-liang-failing-families-and-killer-kids-3c3bf35a?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 22:20:00 GMT",
+      "sentiment": -0.5833333333333334
+    },
+    {
+      "title": "Opinion | Medical Students Face New Pressure to Publish",
+      "link": "https://www.wsj.com/opinion/medical-students-face-new-pressure-to-publish-1814ee25?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 21:54:00 GMT",
+      "sentiment": 0.04545454545454545
+    },
+    {
       "title": "Opinion | JD Vance: Right Message, Wrong Man",
       "link": "https://www.wsj.com/opinion/jd-vance-right-message-wrong-man-ebb661ab?mod=rss_usnews",
       "published": "Mon, 14 Dec 2026 18:13:00 GMT",
       "sentiment": -0.07142857142857144
-    },
-    {
-      "title": "Opinion | JD Vance and Ro Khanna Agree: Pay Up or Face the Pitchforks",
-      "link": "https://www.wsj.com/opinion/jd-vance-and-ro-khanna-agree-pay-up-or-face-the-pitchforks-f15ce955?mod=rss_usnews",
-      "published": "Sun, 13 Dec 2026 21:56:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | The Age of Social Security Reform",
-      "link": "https://www.wsj.com/opinion/social-security-retirement-age-67-82cf6867?mod=rss_usnews",
-      "published": "Sun, 13 Dec 2026 21:47:00 GMT",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Opinion | The IMF Raids the Trump Treasury",
-      "link": "https://www.wsj.com/opinion/the-imf-raids-the-trump-treasury-b6b79dcd?mod=rss_usnews",
-      "published": "Sun, 13 Dec 2026 21:40:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | A New Church Committee",
-      "link": "https://www.wsj.com/opinion/a-new-church-committee-d9849d64?mod=rss_usnews",
-      "published": "Sun, 13 Dec 2026 21:01:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Opinion | Medicare for All Fails in Canada",
-      "link": "https://www.wsj.com/opinion/medicare-for-all-fails-in-canada-99312726?mod=rss_usnews",
-      "published": "Sun, 13 Dec 2026 21:00:00 GMT",
-      "sentiment": -0.04999999999999999
     },
     {
       "title": "The G-20 Is Pumping Up the Newest U.S. Epicenter for Wealth and Power",
@@ -219,7 +219,7 @@
     {
       "title": "What We Know About the Fatal New York Subway Attack",
       "link": "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 19:35:00 GMT",
+      "published": "Mon, 14 Dec 2026 21:58:00 GMT",
       "sentiment": 0.24545454545454545
     },
     {
