@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+      "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+      "published": "Mon, 14 Dec 2026 20:25:45 +0000",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Earthquake in Northwest China Kills at Least 62",
       "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
       "published": "Mon, 14 Dec 2026 13:28:09 +0000",
@@ -13,16 +19,16 @@
       "sentiment": 0.13636363636363635
     },
     {
-      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-      "published": "Mon, 14 Dec 2026 10:01:23 +0000",
-      "sentiment": 0.05
-    },
-    {
       "title": "Dozens of Miners Missing After Deadly Blast in India",
       "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
       "published": "Mon, 14 Dec 2026 18:31:39 +0000",
       "sentiment": -0.20000000000000004
+    },
+    {
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "published": "Mon, 14 Dec 2026 19:59:00 +0000",
+      "sentiment": 0.05
     },
     {
       "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
@@ -33,7 +39,7 @@
     {
       "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
       "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "published": "Mon, 14 Dec 2026 17:52:01 +0000",
+      "published": "Mon, 14 Dec 2026 19:07:40 +0000",
       "sentiment": 0.41666666666666663
     },
     {
@@ -67,16 +73,22 @@
       "sentiment": -0.06666666666666667
     },
     {
-      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+      "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
       "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-      "published": "Sun, 13 Dec 2026 07:06:34 +0000",
-      "sentiment": -0.018518518518518517
+      "published": "Mon, 14 Dec 2026 19:00:15 +0000",
+      "sentiment": 0.0202020202020202
     },
     {
-      "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
-      "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-      "published": "Sun, 13 Dec 2026 20:17:29 +0000",
-      "sentiment": 0.19318181818181818
+      "title": "Egypt’s Journalists on Trial",
+      "link": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "published": "Mon, 14 Dec 2026 20:43:27 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+      "link": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "published": "Mon, 14 Dec 2026 19:25:06 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Japan’s Leader Seeks to Talk Defense With Trump",
@@ -143,6 +155,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
       "published": "Sun, 13 Dec 2026 14:56:07 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+      "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+      "published": "Sun, 13 Dec 2026 20:17:29 +0000",
+      "sentiment": 0.19318181818181818
     },
     {
       "title": "Families of Detained Scholars in China Look to Trump",
@@ -311,18 +329,6 @@
       "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
       "published": "Fri, 11 Dec 2026 22:04:54 +0000",
       "sentiment": 0.1142857142857143
-    },
-    {
-      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-      "published": "Fri, 11 Dec 2026 21:05:26 +0000",
-      "sentiment": 0.21428571428571427
-    },
-    {
-      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
-      "link": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
-      "published": "Fri, 11 Dec 2026 18:38:08 +0000",
-      "sentiment": 0.0
     }
   ]
 }
