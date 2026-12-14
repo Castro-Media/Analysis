@@ -9,7 +9,7 @@ folder: news-us-politics-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-14T01:09
+last_fetched: 2026-12-14T02:56
 description: US Politics News from the New York Times
 link: https://www.nytimes.com
 ---
