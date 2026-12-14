@@ -9,7 +9,7 @@ folder: news-world-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/World.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-13T22:55
+last_fetched: 2026-12-14T01:09
 description: World News from the New York Times
 link: https://www.nytimes.com
 ---

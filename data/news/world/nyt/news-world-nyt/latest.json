@@ -9,7 +9,7 @@
     {
       "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
       "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-      "published": "Sun, 13 Dec 2026 19:47:40 +0000",
+      "published": "Sun, 13 Dec 2026 19:47:41 +0000",
       "sentiment": 0.06818181818181818
     },
     {
@@ -17,6 +17,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
       "published": "Sun, 13 Dec 2026 20:46:43 +0000",
       "sentiment": 0.15000000000000002
+    },
+    {
+      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "published": "Sun, 13 Dec 2026 22:39:32 +0000",
+      "sentiment": -0.06666666666666667
     },
     {
       "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
@@ -27,7 +33,7 @@
     {
       "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
       "link": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
-      "published": "Sun, 13 Dec 2026 20:17:28 +0000",
+      "published": "Sun, 13 Dec 2026 20:17:29 +0000",
       "sentiment": 0.19318181818181818
     },
     {
@@ -41,12 +47,6 @@
       "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
       "published": "Sat, 12 Dec 2026 23:22:38 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-      "published": "Sun, 13 Dec 2026 22:39:32 +0000",
-      "sentiment": -0.06666666666666667
     },
     {
       "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
@@ -79,9 +79,21 @@
       "sentiment": -0.02
     },
     {
+      "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+      "link": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+      "published": "Mon, 14 Dec 2026 00:39:37 +0000",
+      "sentiment": 0.3055555555555556
+    },
+    {
+      "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "published": "Mon, 14 Dec 2026 00:01:05 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
       "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "published": "Sun, 13 Dec 2026 22:44:25 +0000",
+      "published": "Sun, 13 Dec 2026 22:44:26 +0000",
       "sentiment": 0.4000000000000001
     },
     {
@@ -323,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
       "published": "Fri, 11 Dec 2026 20:26:30 +0000",
       "sentiment": -0.3
-    },
-    {
-      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.0619047619047619
-    },
-    {
-      "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "published": "Fri, 11 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.1515151515151515
     }
   ]
 }

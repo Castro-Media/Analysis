@@ -9,7 +9,7 @@ folder: news-politics-cbc
 url: https://www.cbc.ca/webfeed/rss/rss-politics
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-13T22:55
+last_fetched: 2026-12-14T01:09
 description: CBC | Politics News
 link: https://cbc.ca
 ---
