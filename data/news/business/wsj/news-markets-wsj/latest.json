@@ -97,6 +97,18 @@
       "sentiment": 0.05555555555555555
     },
     {
+      "title": "U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "link": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+      "published": "Mon, 14 Dec 2026 07:07:00 GMT",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Deutsche Bank Closes Long in Two- to 10-Year Treasury Spread, Ready to Re-Enter",
+      "link": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555?mod=rss_markets_main",
+      "published": "Mon, 14 Dec 2026 07:06:00 GMT",
+      "sentiment": 0.08333333333333333
+    },
+    {
       "title": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
       "link": "https://www.wsj.com/business/energy-oil/baker-hughes-to-sell-subsea-and-flexibles-business-to-expro-in-3-5-billion-deal-ceb051a3?mod=rss_markets_main",
       "published": "Mon, 14 Dec 2026 02:49:00 GMT",
@@ -115,22 +127,16 @@
       "sentiment": 0.0125
     },
     {
-      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
-      "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 22:04:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 21:53:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Nikkei Rises 2.0%; Tech Stocks Advance",
+      "title": "Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates",
       "link": "https://www.wsj.com/finance/stocks/nikkei-rises-2-0-tech-stocks-advance-843d0509?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 00:30:00 GMT",
-      "sentiment": -0.0625
+      "published": "Mon, 14 Dec 2026 07:08:00 GMT",
+      "sentiment": 0.08
+    },
+    {
+      "title": "Asian Equities Rise as Tech Stocks Rebound",
+      "link": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?mod=rss_markets_main",
+      "published": "Mon, 14 Dec 2026 06:56:00 GMT",
+      "sentiment": -0.03333333333333333
     },
     {
       "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/health-care-roundup-market-talk-f12760d4?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 17:29:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "The CEO Is a Total Dork. That’s Good.",
-      "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 11:35:00 GMT",
-      "sentiment": 0.35
     },
     {
       "title": "Opinion | Work Gives More Than Charity",
@@ -193,9 +193,15 @@
       "sentiment": 0.0
     },
     {
-      "title": "Gold Ticks Up as Markets Weigh Rate Headwinds Against Haven Flows",
+      "title": "Comex Gold Futures’ Bullish Momentum Yet to Pick Up, Chart Shows",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-ticks-up-as-markets-weigh-rate-headwinds-against-haven-flows-87fb8df1?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 01:08:00 GMT",
+      "published": "Mon, 14 Dec 2026 07:03:00 GMT",
+      "sentiment": -0.049999999999999996
+    },
+    {
+      "title": "Rio Tinto Expects Higher Output of Iron Ore, Copper in 2027",
+      "link": "https://www.wsj.com/business/rio-tinto-expects-higher-output-of-iron-ore-copper-in-2027-343bd5ec?mod=rss_markets_main",
+      "published": "Mon, 14 Dec 2026 06:46:00 GMT",
       "sentiment": 0.125
     },
     {
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/natural-gas-pushes-over-4-mmbtu-ahead-of-january-c86224cc?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 20:28:00 GMT",
       "sentiment": -0.029365079365079354
-    },
-    {
-      "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
-      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 18:50:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Singapore Dollar Steady as Risk Appetite Offers Support",
@@ -283,6 +283,12 @@
       "sentiment": 0.3
     },
     {
+      "title": "A Giant 401(k) Provider’s Tech Outage Has Blocked Customer Access for Nine Days",
+      "link": "https://www.wsj.com/finance/investing/principal-financial-outage-401k-customers-d49cfe51?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 22:04:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Icahn Enterprises Bondholders Split Into Factions Ahead of Debt Showdown",
       "link": "https://www.wsj.com/pro/bankruptcy/icahn-enterprises-bondholders-split-into-factions-ahead-of-debt-showdown-9ef612d6?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 18:12:00 GMT",
@@ -295,22 +301,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "The CEO Is a Total Dork. That’s Good.",
+      "link": "https://www.wsj.com/finance/investing/the-ceo-is-a-total-dork-thats-good-264a75b3?mod=rss_markets_main",
+      "published": "Fri, 11 Dec 2026 11:35:00 GMT",
+      "sentiment": 0.35
+    },
+    {
       "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
       "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=rss_markets_main",
       "published": "Fri, 11 Dec 2026 00:03:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-      "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nscale’s Data-Center Pause Sparks AI Selloff",
-      "link": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:21:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Nvidia’s Auditor, PwC, Now Holds the Real Power Over Jensen Huang",
