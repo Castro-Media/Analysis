@@ -1,15 +1,15 @@
 {
   "entries": [
     {
-      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "published": "Mon, 14 Dec 2026 10:19:54 +0000",
-      "sentiment": 0.0
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "published": "Mon, 14 Dec 2026 13:28:09 +0000",
+      "sentiment": -0.16666666666666666
     },
     {
       "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
       "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-      "published": "Mon, 14 Dec 2026 10:24:58 +0000",
+      "published": "Mon, 14 Dec 2026 10:24:59 +0000",
       "sentiment": 0.13636363636363635
     },
     {
@@ -19,15 +19,21 @@
       "sentiment": 0.05
     },
     {
-      "title": "Earthquake in Northwest China Kills at Least 62",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-      "published": "Mon, 14 Dec 2026 10:01:36 +0000",
-      "sentiment": -0.16666666666666666
+      "title": "Dozens of Miners Missing After Deadly Blast in India",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+      "published": "Mon, 14 Dec 2026 13:54:52 +0000",
+      "sentiment": -0.20000000000000004
     },
     {
-      "title": "Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks",
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "published": "Mon, 14 Dec 2026 10:19:54 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
       "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "published": "Mon, 14 Dec 2026 12:45:00 +0000",
+      "published": "Mon, 14 Dec 2026 13:51:08 +0000",
       "sentiment": 0.41666666666666663
     },
     {
@@ -73,12 +79,6 @@
       "sentiment": 0.19318181818181818
     },
     {
-      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
-      "published": "Sun, 13 Dec 2026 07:05:42 +0000",
-      "sentiment": 0.265
-    },
-    {
       "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
       "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
       "published": "Mon, 14 Dec 2026 11:40:20 +0000",
@@ -111,7 +111,7 @@
     {
       "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
       "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-      "published": "Mon, 14 Dec 2026 12:49:05 +0000",
+      "published": "Mon, 14 Dec 2026 13:05:57 +0000",
       "sentiment": 0.0
     },
     {
@@ -149,6 +149,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
       "published": "Mon, 14 Dec 2026 08:35:50 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+      "published": "Sun, 13 Dec 2026 07:05:42 +0000",
+      "sentiment": 0.265
     },
     {
       "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
@@ -259,16 +265,16 @@
       "sentiment": 0.09642857142857142
     },
     {
-      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-      "published": "Sat, 12 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.14545454545454545
-    },
-    {
       "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
       "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
       "published": "Sat, 12 Dec 2026 15:46:35 +0000",
       "sentiment": 0.18727272727272729
+    },
+    {
+      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+      "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+      "published": "Sat, 12 Dec 2026 05:01:08 +0000",
+      "sentiment": 0.14545454545454545
     },
     {
       "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
@@ -317,18 +323,6 @@
       "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
       "published": "Sat, 12 Dec 2026 09:02:33 +0000",
       "sentiment": 0.5
-    },
-    {
-      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
-      "published": "Fri, 11 Dec 2026 18:52:53 +0000",
-      "sentiment": 0.19545454545454546
-    },
-    {
-      "title": "What to Know About the U.S. Blockade of Cuba",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-      "published": "Fri, 11 Dec 2026 21:37:04 +0000",
-      "sentiment": 0.1
     }
   ]
 }
