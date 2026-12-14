@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "California Republicans face existential crises, seek turn around",
+      "link": "https://www.latimes.com/california/story/2026-12-14/california-republicans-existential-crises-leadership-race",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
+      "link": "https://www.latimes.com/california/story/2026-12-14/southern-california-may-dodge-wet-christmas-forecast",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.06666666666666667
+    },
+    {
+      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
+      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
+    },
+    {
+      "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
+      "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.024999999999999994
+    },
+    {
       "title": "Raid takes down massive illegal marijuana grow inside SoCal reservation, officials say",
       "link": "https://www.latimes.com/california/story/2026-12-13/mecca-cannabis-raid-riverside-county-cabazon-reservation",
       "published": "Mon, 14 Dec 2026 01:14:47 GMT",
@@ -85,12 +109,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
-    },
-    {
       "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
       "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -101,6 +119,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": 0.125
+    },
+    {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
     },
     {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
@@ -217,10 +241,22 @@
       "sentiment": 0.25
     },
     {
+      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
+      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.21111111111111114
+    },
+    {
       "title": "Elevated cases of blood cancer found near Aliso Canyon",
       "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1
+    },
+    {
+      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
+      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "On trial, USC is accused of misleading students with manipulated college rankings",
@@ -233,18 +269,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.45
-    },
-    {
-      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
-      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.21111111111111114
-    },
-    {
-      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
-      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Authorities give chase on I-10 after driver threatens passengers. 1 found dead in vehicle",
@@ -331,18 +355,6 @@
       "sentiment": 0.16666666666666666
     },
     {
-      "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
-      "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.2166666666666667
-    },
-    {
-      "title": "L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege",
-      "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.375
-    },
-    {
       "title": "Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak",
       "link": "https://www.latimes.com/california/story/2026-12-10/atty-gen-bonta-strikes-deal-with-la-over-probe-sparked-by-city-hall-audio-leak",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -353,6 +365,18 @@
       "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.033333333333333326
+    },
+    {
+      "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
+      "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.2166666666666667
+    },
+    {
+      "title": "L.A. firefighter dragged unhoused woman from tent in sexual assault incident, prosecutors allege",
+      "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
     },
     {
       "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
@@ -533,42 +557,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-08/google-changes-southern-california-landmarks-to-honor-john-wayne-following-trumps-directive",
       "published": "Tue, 8 Dec 2026 19:33:39 GMT",
       "sentiment": 0.0028409090909090884
-    },
-    {
-      "title": "Glendale woman dies after firefighters pull her from burning home",
-      "link": "https://www.latimes.com/california/story/2026-12-08/glendale-woman-dies-after-firefighters-pull-her-from-burning-home",
-      "published": "Tue, 8 Dec 2026 19:29:12 GMT",
-      "sentiment": -0.07500000000000001
-    },
-    {
-      "title": "Santa Ana winds spark concerns of power outages and downed trees",
-      "link": "https://www.latimes.com/california/story/2026-12-08/santa-ana-winds-spark-concerns-of-power-outages-downed-trees",
-      "published": "Tue, 8 Dec 2026 18:01:45 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
-      "link": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Arellano: By renaming John Wayne Airport, Orange County showed Democrats how not to rule",
-      "link": "https://www.latimes.com/california/story/2026-12-08/john-wayne-airport-renaming-democrats",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "8 months after mother bear was euthanized, cubs are released back into the wild",
-      "link": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
-      "title": "Raman to be inaugurated Sunday, with public event on City Hall steps",
-      "link": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
-      "published": "Tue, 8 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
     }
   ]
 }

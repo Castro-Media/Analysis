@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
+      "link": "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 11:41:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
+      "title": "The Need That Defines Tomorrow’s C-Suite Leaders",
+      "link": "https://www.wsj.com/articles/the-need-that-defines-tomorrows-c-suite-leaders-54f08a32?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 11:02:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "The Workers Teaching AI How to Run a Factory",
       "link": "https://www.wsj.com/tech/ai/the-workers-teaching-ai-how-to-run-a-factory-faa7bc46?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 02:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/vance-urges-ai-executives-to-share-wealth-with-workers-25d29196?mod=pls_whats_news_us_business_f",
       "published": "Sun, 13 Dec 2026 00:41:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
-      "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 19:55:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "StubHub Rewrites the Rules for Customers Who Complain",
-      "link": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
-      "sentiment": -0.2
     },
     {
       "title": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
@@ -67,15 +67,21 @@
       "sentiment": 0.0
     },
     {
+      "title": "Carlsberg’s India Business Seeks $2.65 Billion Valuation in IPO",
+      "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 11:32:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Puma’s Shares Plunge After Profit Warning",
       "link": "https://www.wsj.com/business/retail/pumas-shares-plunge-after-profit-warning-5ac93de2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 09:44:00 GMT",
       "sentiment": -0.045
     },
     {
-      "title": "Carlsberg Launches IPO of India Business",
-      "link": "https://www.wsj.com/finance/stocks/carlsberg-launches-ipo-of-india-business-0ad2dd93?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 08:12:00 GMT",
+      "title": "PepsiCo’s Board Considers Replacements for CEO Ramon Laguarta",
+      "link": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 19:55:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/logistics-report/new-yorks-challenge-to-amazon-may-serve-as-a-model-for-other-cities-4456c622?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 12:05:00 GMT",
       "sentiment": -0.1962121212121212
-    },
-    {
-      "title": "Birkenstock’s CEO Said the Shoe-Maker Is Too Popular. Its Shares Tanked 20%.",
-      "link": "https://www.wsj.com/business/retail/everyones-wearing-birkenstocks-so-why-have-its-shares-plunged-23-414eed8e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 22:10:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -193,10 +193,16 @@
       "sentiment": 0.3111111111111111
     },
     {
-      "title": "Oil Nudges Higher After Friday’s Losses Amid Surplus Prospects, Gulf Risks",
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a2e5f7cf?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 14 Dec 2026 11:49:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Oil Rebounds After Friday’s Losses Amid Surplus Prospects, Gulf Risks",
       "link": "https://www.wsj.com/business/energy-oil/oil-nudges-higher-after-fridays-losses-amid-surplus-prospects-gulf-risks-fceb0e10?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 09:01:00 GMT",
-      "sentiment": -0.15
+      "published": "Mon, 14 Dec 2026 11:08:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "European Gas Prices Fall on Easing Supply Fears",
@@ -215,12 +221,6 @@
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-802a1ad7?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 21:53:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Crude Oil Closes Lower as Rig Count Trends Above Average",
-      "link": "https://www.wsj.com/business/energy-oil/oil-declines-robust-supply-expectations-likely-offset-mideast-conflict-68fef037?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 20:42:00 GMT",
-      "sentiment": -0.2509259259259259
     },
     {
       "title": "JetBlue Was an Industry Darling. Now It Has Hit Financial Turbulence.",
@@ -313,6 +313,12 @@
       "sentiment": 0.033333333333333326
     },
     {
+      "title": "StubHub Rewrites the Rules for Customers Who Complain",
+      "link": "https://www.wsj.com/business/stubhub-rewrites-the-rules-for-customers-who-complain-2215a8d6?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 12 Dec 2026 17:00:00 GMT",
+      "sentiment": -0.2
+    },
+    {
       "title": "News Quiz for Dec. 12, 2026",
       "link": "https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=pls_whats_news_us_business_f",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -335,12 +341,6 @@
       "link": "https://www.wsj.com/cmo-today/everyday-creators-are-getting-paid-to-link-household-brands-to-serious-health-risks-57ab86e7?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 14:38:00 GMT",
       "sentiment": -0.26666666666666666
-    },
-    {
-      "title": "The Newest Social-Media Side Hustle: Attacking Big Brands in Undisclosed Ads",
-      "link": "https://www.wsj.com/cmo-today/the-newest-social-media-side-hustle-attacking-big-brands-in-undisclosed-ads-29359bfd?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
