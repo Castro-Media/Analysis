@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+      "published": "Mon, 14 Dec 2026 14:32:19 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "What to Expect From Trump and Xi’s Next Meeting",
+      "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+      "published": "Mon, 14 Dec 2026 13:29:57 +0000",
+      "sentiment": -0.05185185185185185
+    },
+    {
       "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
       "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
       "published": "Mon, 14 Dec 2026 11:40:20 +0000",
@@ -15,14 +27,14 @@
     {
       "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
       "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
-      "published": "Mon, 14 Dec 2026 11:45:15 +0000",
+      "published": "Mon, 14 Dec 2026 14:02:51 +0000",
       "sentiment": 0.125
     },
     {
-      "title": "Fed Governor Targeted by Trump to Face Fresh Scrutiny from White House",
+      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
       "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "published": "Mon, 14 Dec 2026 10:03:49 +0000",
-      "sentiment": 0.15
+      "published": "Mon, 14 Dec 2026 14:37:10 +0000",
+      "sentiment": 0.3
     },
     {
       "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
@@ -37,10 +49,10 @@
       "sentiment": -0.06565656565656566
     },
     {
-      "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
       "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
       "published": "Mon, 14 Dec 2026 10:01:39 +0000",
-      "sentiment": 0.17708333333333334
+      "sentiment": 0.10535714285714286
     },
     {
       "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
@@ -57,7 +69,7 @@
     {
       "title": "31.5 Million Nutribullet Blenders Are Recalled After Reports of Cuts and Burns",
       "link": "https://www.nytimes.com/2026/12/13/business/nutribullet-blender-recall.html",
-      "published": "Sun, 13 Dec 2026 20:14:30 +0000",
+      "published": "Sun, 13 Dec 2026 20:14:31 +0000",
       "sentiment": 0.5
     },
     {
@@ -225,7 +237,7 @@
     {
       "title": "What to Know About the U.S. Blockade of Cuba",
       "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-      "published": "Fri, 11 Dec 2026 21:37:04 +0000",
+      "published": "Fri, 11 Dec 2026 21:37:05 +0000",
       "sentiment": 0.1
     },
     {
@@ -275,18 +287,6 @@
       "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
       "published": "Thu, 10 Dec 2026 22:11:47 +0000",
       "sentiment": -0.13333333333333333
-    },
-    {
-      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
-      "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
-      "published": "Thu, 10 Dec 2026 17:44:48 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Hogan Lovells and Cahill Gordon Merge as Big Law Consolidates Further",
-      "link": "https://www.nytimes.com/2026/12/10/business/hogan-lovells-cahill-gordon-merge.html",
-      "published": "Thu, 10 Dec 2026 17:11:24 +0000",
-      "sentiment": 0.25
     }
   ]
 }
