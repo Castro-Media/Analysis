@@ -9,7 +9,7 @@ folder: news-africa-bbc
 url: http://feeds.bbci.co.uk/news/world/africa/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-14T01:09
+last_fetched: 2026-12-14T02:56
 description: BBC News Africa
 link: http://bbc.co.uk
 ---
