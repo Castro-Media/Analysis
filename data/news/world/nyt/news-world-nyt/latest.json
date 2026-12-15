@@ -1,10 +1,28 @@
 {
   "entries": [
     {
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "published": "Tue, 15 Dec 2026 10:01:44 +0000",
+      "sentiment": 0.06666666666666668
+    },
+    {
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "published": "Tue, 15 Dec 2026 10:02:23 +0000",
+      "sentiment": -0.2333333333333333
+    },
+    {
       "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
       "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
       "published": "Tue, 15 Dec 2026 07:28:17 +0000",
       "sentiment": 0.202020202020202
+    },
+    {
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "published": "Mon, 14 Dec 2026 19:59:00 +0000",
+      "sentiment": 0.05
     },
     {
       "title": "Earthquake in Northwest China Kills at Least 62",
@@ -13,22 +31,10 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-      "published": "Mon, 14 Dec 2026 10:24:59 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
       "title": "Dozens of Miners Missing After Deadly Blast in India",
       "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
       "published": "Mon, 14 Dec 2026 18:31:39 +0000",
       "sentiment": -0.20000000000000004
-    },
-    {
-      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-      "published": "Mon, 14 Dec 2026 19:59:00 +0000",
-      "sentiment": 0.05
     },
     {
       "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
@@ -49,6 +55,12 @@
       "sentiment": -0.15555555555555556
     },
     {
+      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "published": "Mon, 14 Dec 2026 10:24:59 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
       "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
       "published": "Mon, 14 Dec 2026 12:05:59 +0000",
@@ -67,21 +79,21 @@
       "sentiment": 0.15000000000000002
     },
     {
-      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
-      "published": "Mon, 14 Dec 2026 08:35:40 +0000",
-      "sentiment": -0.06666666666666667
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "published": "Tue, 15 Dec 2026 10:00:52 +0000",
+      "sentiment": 0.0
     },
     {
-      "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
-      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-      "published": "Mon, 14 Dec 2026 19:00:15 +0000",
-      "sentiment": 0.0202020202020202
+      "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+      "link": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+      "published": "Tue, 15 Dec 2026 10:09:56 +0000",
+      "sentiment": 0.1266233766233766
     },
     {
       "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
       "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
-      "published": "Tue, 15 Dec 2026 09:09:20 +0000",
+      "published": "Tue, 15 Dec 2026 09:09:21 +0000",
       "sentiment": 0.3333333333333333
     },
     {
@@ -163,6 +175,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "published": "Mon, 14 Dec 2026 08:35:40 +0000",
+      "sentiment": -0.06666666666666667
+    },
+    {
       "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
       "link": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
       "published": "Sun, 13 Dec 2026 14:56:07 +0000",
@@ -191,6 +209,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
       "published": "Mon, 14 Dec 2026 08:35:51 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
+      "link": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "published": "Mon, 14 Dec 2026 19:00:15 +0000",
+      "sentiment": 0.0202020202020202
     },
     {
       "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
@@ -317,30 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
       "published": "Sat, 12 Dec 2026 05:01:08 +0000",
       "sentiment": 0.14545454545454545
-    },
-    {
-      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
-      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
-      "published": "Sat, 12 Dec 2026 02:13:21 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Here’s How the United States Is Ruling Venezuela",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
-      "published": "Fri, 11 Dec 2026 23:54:12 +0000",
-      "sentiment": 0.12083333333333335
-    },
-    {
-      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-      "link": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-      "published": "Sun, 13 Dec 2026 20:16:17 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-      "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-      "published": "Fri, 11 Dec 2026 22:04:54 +0000",
-      "sentiment": 0.1142857142857143
     }
   ]
 }
