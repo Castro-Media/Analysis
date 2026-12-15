@@ -9,7 +9,7 @@ folder: news-us-business-startribune
 url: https://www.startribune.com/rss?sf=1&s=%2F
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-15T11:54
+last_fetched: 2026-12-15T12:57
 description: Business News from the Star Tribune
 link: https://www.startribune.com
 ---
