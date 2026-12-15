@@ -9,7 +9,7 @@ folder: news-asia-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-14T23:55
+last_fetched: 2026-12-15T01:06
 description: Asia News from the New York Times
 link: https://www.nytimes.com
 ---
