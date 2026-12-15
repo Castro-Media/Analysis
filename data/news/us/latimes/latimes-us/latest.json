@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Person critically injured in shooting on 10 Freeway; lane closures back up traffic for miles",
+      "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
+      "link": "https://www.latimes.com/california/story/2026-12-14/dave-keuning-says-wife-broke-both-feet-break-in-new-details",
+      "published": "Tue, 15 Dec 2026 06:09:02 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Man with knife reportedly shot by CHP on 10 Freeway; eastbound lanes closed",
       "link": "https://www.latimes.com/california/story/2026-12-14/person-critically-injured-in-shooting-on-10-freeway-lane-closures-back-up-traffic-for-miles",
       "published": "Tue, 15 Dec 2026 03:29:12 GMT",
-      "sentiment": 0.0
+      "sentiment": -0.1
     },
     {
       "title": "L.A. bar owner caught on video berating woman for feeding homeless",
@@ -28,7 +34,7 @@
       "title": "15 bodies found in U-Haul truck left idling in Torrance; no signs of foul play, police say",
       "link": "https://www.latimes.com/california/story/2026-12-14/15-bodies-found-in-u-haul-truck-torrance",
       "published": "Mon, 14 Dec 2026 22:58:14 GMT",
-      "sentiment": -0.05
+      "sentiment": 0.0
     },
     {
       "title": "California Supreme Court signals it will block Newsom's death penalty commutations",
@@ -187,24 +193,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
-      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1125
-    },
-    {
-      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
-      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.125
-    },
-    {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
-    },
-    {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
       "link": "https://www.latimes.com/politics/story/2026-12-12/she-nearly-died-in-ice-detention-after-taking-unknown-pill-her-family-wants-answers",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -221,6 +209,24 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/california-flu-cases-early",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": -0.209375
+    },
+    {
+      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
+      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1125
+    },
+    {
+      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
+      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
     },
     {
       "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
@@ -319,10 +325,10 @@
       "sentiment": 0.25
     },
     {
-      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
-      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
+      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
+      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.21111111111111114
+      "sentiment": 0.0
     },
     {
       "title": "Elevated cases of blood cancer found near Aliso Canyon",
@@ -331,10 +337,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
-      "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
+      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
+      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
+      "sentiment": 0.21111111111111114
     },
     {
       "title": "Arellano: Why Nithya Raman needs to nerd out to be a successful mayor",
@@ -427,24 +433,6 @@
       "sentiment": 0.09943181818181818
     },
     {
-      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
-      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak",
-      "link": "https://www.latimes.com/california/story/2026-12-10/atty-gen-bonta-strikes-deal-with-la-over-probe-sparked-by-city-hall-audio-leak",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
-      "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.033333333333333326
-    },
-    {
       "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
       "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -457,10 +445,28 @@
       "sentiment": 0.375
     },
     {
+      "title": "Atty. Gen. Bonta strikes deal with L.A. over probe sparked by City Hall audio leak",
+      "link": "https://www.latimes.com/california/story/2026-12-10/atty-gen-bonta-strikes-deal-with-la-over-probe-sparked-by-city-hall-audio-leak",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
       "link": "https://www.latimes.com/california/story/2026-12-10/our-snoopy-look-alike-arrived-3-years-ago-nothing-has-been-same",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
+      "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.033333333333333326
     },
     {
       "title": "Fire breaks out at Rick Caruso's Brentwood home",
@@ -551,12 +557,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-08/dhs-silent-after-video-shows-man-kicking-ice-agent-in-face-in-la",
       "published": "Wed, 9 Dec 2026 06:02:05 GMT",
       "sentiment": -0.12222222222222223
-    },
-    {
-      "title": "Azusa man who stabbed cheerleader ex-girlfriend to death before Christmas is sentenced",
-      "link": "https://www.latimes.com/california/story/2026-12-08/azusa-man-who-stabbed-cheerleader-ex-girlfriend-gets-life-sentence",
-      "published": "Wed, 9 Dec 2026 04:35:00 GMT",
-      "sentiment": -0.6
     }
   ]
 }
