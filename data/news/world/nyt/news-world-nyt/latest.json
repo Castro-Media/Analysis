@@ -3,7 +3,7 @@
     {
       "title": "G20 Live Updates: Russia Defends War Against Ukraine on Final Day of Summit",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "published": "Tue, 15 Dec 2026 18:50:12 +0000",
+      "published": "Tue, 15 Dec 2026 20:43:47 +0000",
       "sentiment": 0.0028409090909090884
     },
     {
@@ -19,9 +19,21 @@
       "sentiment": -0.2333333333333333
     },
     {
+      "title": "Russia and Ukraine Swap Record Number of POWs",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "published": "Tue, 15 Dec 2026 18:27:02 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "published": "Tue, 15 Dec 2026 18:50:11 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
       "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
-      "published": "Tue, 15 Dec 2026 17:39:51 +0000",
+      "published": "Tue, 15 Dec 2026 20:22:36 +0000",
       "sentiment": 0.0
     },
     {
@@ -73,33 +85,21 @@
       "sentiment": 0.0
     },
     {
-      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "published": "Mon, 14 Dec 2026 19:07:41 +0000",
-      "sentiment": 0.41666666666666663
+      "title": "Why Modern Wars Last So Long",
+      "link": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+      "published": "Tue, 15 Dec 2026 20:34:19 +0000",
+      "sentiment": 0.037500000000000006
     },
     {
-      "title": "Xi Warns Europe Not to Try to Cut China Out",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-      "published": "Mon, 14 Dec 2026 12:40:46 +0000",
-      "sentiment": -0.15555555555555556
-    },
-    {
-      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-      "published": "Tue, 15 Dec 2026 18:50:11 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Russia and Ukraine Swap Record Number of POWs",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "published": "Tue, 15 Dec 2026 18:27:02 +0000",
-      "sentiment": 0.2
+      "title": "When Disaster Aid Suddenly Stops",
+      "link": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+      "published": "Tue, 15 Dec 2026 19:56:24 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
       "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-      "published": "Tue, 15 Dec 2026 18:21:06 +0000",
+      "published": "Tue, 15 Dec 2026 19:56:31 +0000",
       "sentiment": 0.0
     },
     {
@@ -151,6 +151,12 @@
       "sentiment": 0.13564814814814816
     },
     {
+      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "published": "Mon, 14 Dec 2026 19:07:41 +0000",
+      "sentiment": 0.41666666666666663
+    },
+    {
       "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
       "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
       "published": "Mon, 14 Dec 2026 10:24:59 +0000",
@@ -173,6 +179,12 @@
       "link": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
       "published": "Mon, 14 Dec 2026 11:54:02 +0000",
       "sentiment": 0.2215909090909091
+    },
+    {
+      "title": "Xi Warns Europe Not to Try to Cut China Out",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+      "published": "Mon, 14 Dec 2026 12:40:46 +0000",
+      "sentiment": -0.15555555555555556
     },
     {
       "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
@@ -323,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
       "published": "Sat, 12 Dec 2026 16:03:04 +0000",
       "sentiment": 0.12083333333333333
-    },
-    {
-      "title": "Party Favor",
-      "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
-      "published": "Sat, 12 Dec 2026 11:19:26 +0000",
-      "sentiment": -0.6
-    },
-    {
-      "title": "Canada’s National Security Shifts to Meet a Brave New World",
-      "link": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
-      "published": "Sat, 12 Dec 2026 11:00:10 +0000",
-      "sentiment": 0.2924242424242424
     }
   ]
 }
