@@ -103,40 +103,40 @@
       "sentiment": 0.0
     },
     {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:26:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Health Care Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:25:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:23:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:23:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 14:52:00 GMT",
       "sentiment": 0.13645833333333335
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 12:05:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Health Care Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-08975ae2?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 12:01:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8ecd2c1a?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 11:43:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-f92da4a1?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 11:38:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Oracle Earnings Give Nasdaq a Lift",
+      "title": "U.S. Stocks Fall Despite Oracle Rally",
       "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 15:05:00 GMT",
-      "sentiment": 0.0
+      "published": "Tue, 15 Dec 2026 17:50:00 GMT",
+      "sentiment": -0.033333333333333326
     },
     {
       "title": "LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
@@ -199,6 +199,18 @@
       "sentiment": -0.25
     },
     {
+      "title": "Bitcoin’s Slide Brings Some Buyers Back to Gold",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:58:00 GMT",
+      "sentiment": 0.15
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:27:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Oil Futures Back in the Red on Oversupply Concerns",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 14:42:00 GMT",
@@ -217,28 +229,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 11:54:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Gold Rises Ahead of U.S. Inflation Data",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 08:34:00 GMT",
-      "sentiment": 0.24375000000000002
+      "title": "BOJ Looks Unlikely to Intervene to Support Yen",
+      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 17:06:00 GMT",
+      "sentiment": -0.16666666666666666
     },
     {
       "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
       "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 15:00:00 GMT",
       "sentiment": 0.32
-    },
-    {
-      "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
-      "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 14:22:00 GMT",
-      "sentiment": 0.08333333333333333
     },
     {
       "title": "The WSJ Dollar Index Rises 0.34% to 100.30",
@@ -343,10 +343,10 @@
       "sentiment": 0.26666666666666666
     },
     {
-      "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
-      "link": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
-      "published": "Sun, 13 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.47222222222222227
+      "title": "The Pros and Cons of Claiming Social Security Earlier",
+      "link": "https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.08055555555555556
     },
     {
       "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
