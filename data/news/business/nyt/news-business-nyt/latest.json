@@ -1,9 +1,33 @@
 {
   "entries": [
     {
+      "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations",
+      "link": "https://www.nytimes.com/2026/12/15/travel/europe-airports-holiday-strikes.html",
+      "published": "Tue, 15 Dec 2026 10:01:31 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Small Factories Struggle to Meet Defense Department Cyber Standards",
+      "link": "https://www.nytimes.com/2026/12/15/business/factories-defense-department-cyber-standards.html",
+      "published": "Tue, 15 Dec 2026 10:01:20 +0000",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Media Is Tech and Tech Is Media. Whether That’s Good for You Is an Open Question.",
+      "link": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
+      "published": "Tue, 15 Dec 2026 11:16:17 +0000",
+      "sentiment": 0.27878787878787875
+    },
+    {
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "published": "Tue, 15 Dec 2026 10:00:52 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "At Least 3 Injured in Plane Collision at J.F.K.",
       "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-      "published": "Tue, 15 Dec 2026 08:59:37 +0000",
+      "published": "Tue, 15 Dec 2026 11:43:22 +0000",
       "sentiment": -0.09999999999999999
     },
     {
@@ -105,7 +129,7 @@
     {
       "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
       "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "published": "Mon, 14 Dec 2026 10:01:39 +0000",
+      "published": "Tue, 15 Dec 2026 11:03:14 +0000",
       "sentiment": 0.10535714285714286
     },
     {
@@ -263,30 +287,6 @@
       "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
       "published": "Sat, 12 Dec 2026 01:42:15 +0000",
       "sentiment": 0.19545454545454544
-    },
-    {
-      "title": "Oil Prices Drop to Lowest Level in Months",
-      "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
-      "published": "Fri, 11 Dec 2026 21:17:50 +0000",
-      "sentiment": -0.05185185185185185
-    },
-    {
-      "title": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-      "link": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-      "published": "Fri, 11 Dec 2026 14:32:03 +0000",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Donating to Charity Has an Added Bonus This Year: A Tax Deduction",
-      "link": "https://www.nytimes.com/2026/12/11/your-money/charitable-contributions-tax-deduction.html",
-      "published": "Fri, 11 Dec 2026 14:00:05 +0000",
-      "sentiment": -0.12121212121212122
-    },
-    {
-      "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
-      "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html",
-      "published": "Fri, 11 Dec 2026 17:56:09 +0000",
-      "sentiment": -0.1
     }
   ]
 }
