@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Soldier Says Bets on Maduro Capture Were Based on Public Information",
+      "link": "https://www.wsj.com/us-news/law/soldier-says-bets-on-maduro-capture-were-based-on-public-information-e59122aa?mod=rss_usnews",
+      "published": "Tue, 15 Dec 2026 22:03:00 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "Minnesota Charges Federal Agent With Murder in Alex Pretti Shooting",
       "link": "https://www.wsj.com/us-news/minnesota-charges-federal-agent-with-murder-in-alex-pretti-shooting-42f2af87?mod=rss_usnews",
       "published": "Tue, 15 Dec 2026 21:21:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews",
       "published": "Mon, 14 Dec 2026 21:58:00 GMT",
       "sentiment": 0.24545454545454545
-    },
-    {
-      "title": "17-Year-Old Defendant in NYC Subway Killing to Be Tried as Adult",
-      "link": "https://www.wsj.com/us-news/law/17-year-old-defendant-in-subway-killing-to-be-tried-as-adult-13214d1d?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 21:51:00 GMT",
-      "sentiment": 0.12159090909090908
     },
     {
       "title": "The World’s Hardest Math Class Has a Brutal New Problem—and AI Can’t Solve It",
@@ -73,6 +73,12 @@
       "sentiment": -0.2
     },
     {
+      "title": "17-Year-Old Defendant in NYC Subway Killing to Be Tried as Adult",
+      "link": "https://www.wsj.com/us-news/law/17-year-old-defendant-in-subway-killing-to-be-tried-as-adult-13214d1d?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 21:51:00 GMT",
+      "sentiment": 0.12159090909090908
+    },
+    {
       "title": "Supreme Court Dodges Dispute Over Ten Commandments in Public Schools",
       "link": "https://www.wsj.com/us-news/law/supreme-court-dodges-dispute-over-ten-commandments-in-public-schools-1b556b01?mod=rss_usnews",
       "published": "Mon, 14 Dec 2026 16:39:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/us-news/rob-reiner-murder-case-nick-michele-trust-inheritance-f9236828?mod=rss_usnews",
       "published": "Sat, 12 Dec 2026 02:00:00 GMT",
       "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Appeals Court Won’t Allow Pentagon to Punish Sen. Mark Kelly Over Video",
-      "link": "https://www.wsj.com/politics/national-security/appeals-court-wont-allow-pentagon-censure-of-sen-mark-kelly-6ca34ddc?mod=rss_usnews",
-      "published": "Fri, 11 Dec 2026 22:39:00 GMT",
-      "sentiment": -0.5
     },
     {
       "title": "Waves Are Crashing Into California’s Most Coveted Coastal Real Estate",
@@ -127,6 +127,30 @@
       "sentiment": 0.09999999999999999
     },
     {
+      "title": "Opinion | Josh Shapiro Says Yes to School Choice",
+      "link": "https://www.wsj.com/opinion/josh-shapiro-opts-in-federal-tax-credit-school-choice-f31bbc3c?mod=rss_usnews",
+      "published": "Tue, 15 Dec 2026 22:38:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Opinion | Trump Bows to Russia—Again",
+      "link": "https://www.wsj.com/opinion/trump-bows-to-russiaagain-553b8ed2?mod=rss_usnews",
+      "published": "Tue, 15 Dec 2026 22:28:00 GMT",
+      "sentiment": -0.2318181818181818
+    },
+    {
+      "title": "Opinion | JD Vance Doubles Down on Trump’s Worst Policies",
+      "link": "https://www.wsj.com/opinion/jd-vance-doubles-down-on-trumps-worst-policies-9481f343?mod=rss_usnews",
+      "published": "Tue, 15 Dec 2026 22:27:00 GMT",
+      "sentiment": -0.23888888888888887
+    },
+    {
+      "title": "Opinion | Notable & Quotable: Pete Buttigieg",
+      "link": "https://www.wsj.com/opinion/notable-quotable-pete-buttigieg-25b8a31d?mod=rss_usnews",
+      "published": "Tue, 15 Dec 2026 22:26:00 GMT",
+      "sentiment": 0.3055555555555556
+    },
+    {
       "title": "Opinion | How Much Should Americans Really Fear AI?",
       "link": "https://www.wsj.com/opinion/how-much-should-americans-really-fear-ai-4ee9e4c1?mod=rss_usnews",
       "published": "Tue, 15 Dec 2026 18:27:00 GMT",
@@ -137,30 +161,6 @@
       "link": "https://www.wsj.com/opinion/hollywood-tax-credits-donald-trump-adam-schiff-86faf217?mod=rss_usnews",
       "published": "Mon, 14 Dec 2026 22:48:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | The Florida Spending Miracle",
-      "link": "https://www.wsj.com/opinion/the-florida-spending-miracle-32f091e6?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 22:46:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | A Good Regulatory Last Act From Congress",
-      "link": "https://www.wsj.com/opinion/congress-good-act-guidance-regulation-transparency-4f434ef7?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 22:42:00 GMT",
-      "sentiment": 0.35
-    },
-    {
-      "title": "Opinion | Jacky Liang, Failing Families and Killer Kids",
-      "link": "https://www.wsj.com/opinion/jacky-liang-failing-families-and-killer-kids-3c3bf35a?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 22:20:00 GMT",
-      "sentiment": -0.5833333333333334
-    },
-    {
-      "title": "Opinion | Medical Students Face New Pressure to Publish",
-      "link": "https://www.wsj.com/opinion/medical-students-face-new-pressure-to-publish-1814ee25?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 21:54:00 GMT",
-      "sentiment": 0.04545454545454545
     },
     {
       "title": "Thieves Are Getting Better at Stealing Cows. The Getaway Still Needs Work.",
