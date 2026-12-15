@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Oracle Earnings Give Stock Futures a Lift",
+      "title": "Stock Market Today: Oracle Earnings Give Nasdaq a Lift",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 09:54:37 GMT",
-      "sentiment": 0.0
+      "sentiment": 0.25
     },
     {
       "title": "More Americans Are Raiding 401(k) Piggy Banks",
@@ -103,6 +103,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-trade-mixed-investors-wary-of-recession-signals-e878b3e4?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 14:52:00 GMT",
+      "sentiment": 0.13645833333333335
+    },
+    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 12:05:00 GMT",
@@ -127,28 +133,22 @@
       "sentiment": 0.25
     },
     {
-      "title": "Stock Volatility Forces a Rethink on Retirement Portfolios",
-      "link": "https://www.wsj.com/finance/investing/stock-volatility-forces-a-rethink-on-retirement-portfolios-23fd2489?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 11:30:00 GMT",
-      "sentiment": 0.75
-    },
-    {
       "title": "U.S. Futures Rise Ahead of Inflation Data",
       "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 09:48:00 GMT",
+      "published": "Tue, 15 Dec 2026 13:45:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
+      "link": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 13:01:00 GMT",
+      "sentiment": 0.07272727272727272
     },
     {
       "title": "European Indexes Follow U.S., Asia Lower",
       "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 08:38:00 GMT",
       "sentiment": 0.025
-    },
-    {
-      "title": "LA Times Owner’s Fintech Firm Gets Nod for First Blockchain Venue for U.S. Stocks",
-      "link": "https://www.wsj.com/finance/stocks/la-times-owners-fintech-firm-gets-nod-for-first-blockchain-venue-for-u-s-stocks-bb096e22?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 06:28:00 GMT",
-      "sentiment": 0.07272727272727272
     },
     {
       "title": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
@@ -199,10 +199,22 @@
       "sentiment": -0.25
     },
     {
-      "title": "Brent Expected to Remain Near Current Levels by End-2027: BofA Survey",
+      "title": "Oil Futures Back in the Red on Oversupply Concerns",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 12:48:00 GMT",
-      "sentiment": -0.027777777777777776
+      "published": "Tue, 15 Dec 2026 14:42:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "U.S. Natural Gas Futures Edge Down in Early Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 14:19:00 GMT",
+      "sentiment": 0.036111111111111115
+    },
+    {
+      "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
+      "link": "https://www.wsj.com/finance/commodities-futures/lme-tightens-aluminum-trading-restrictions-to-ease-squeeze-9f07dffc?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 13:04:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
@@ -211,28 +223,16 @@
       "sentiment": 0.25
     },
     {
-      "title": "European Gas Prices Down 10% on Week Amid Ample LNG Supplies",
-      "link": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-down-10-on-week-amid-ample-lng-supplies-096f30cd?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 08:50:00 GMT",
-      "sentiment": 0.11706349206349206
-    },
-    {
       "title": "Gold Rises Ahead of U.S. Inflation Data",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-edges-higher-despite-dollar-pressure-7923f411?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 08:34:00 GMT",
       "sentiment": 0.24375000000000002
     },
     {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-2c2c1f06?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 21:59:00 GMT",
-      "sentiment": 0.06000000000000001
-    },
-    {
-      "title": "Energy Shock, Fed’s Hawkish Policy Shift Fuel Dollar Strength",
+      "title": "Euro Could Fall Below $1.07 if Dollar Rises Further",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 09:32:00 GMT",
-      "sentiment": 0.19
+      "published": "Tue, 15 Dec 2026 14:22:00 GMT",
+      "sentiment": 0.08333333333333333
     },
     {
       "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
@@ -337,21 +337,21 @@
       "sentiment": 0.26666666666666666
     },
     {
+      "title": "Oracle Sits on an AI Knife-Edge",
+      "link": "https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
       "link": "https://www.wsj.com/finance/stocks/markets-are-freaking-outand-thats-fine-with-kevin-warsh-4af86bf2?mod=rss_markets_main",
       "published": "Sun, 13 Dec 2026 10:30:00 GMT",
       "sentiment": 0.47222222222222227
     },
     {
-      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-      "link": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
-      "published": "Thu, 10 Dec 2026 21:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
       "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 14:06:00 GMT",
+      "published": "Tue, 15 Dec 2026 14:13:00 GMT",
       "sentiment": 0.32857142857142857
     },
     {
