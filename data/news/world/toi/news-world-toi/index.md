@@ -9,7 +9,7 @@ folder: news-world-toi
 url: http://timesofindia.indiatimes.com/rssfeeds/296589292.cms
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-14T23:55
+last_fetched: 2026-12-15T01:06
 description: World News from the Times of India
 link: https://timesofindia.indiatimes.com
 ---
