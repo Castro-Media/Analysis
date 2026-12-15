@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
+      "link": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 22:14:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
       "link": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 21:06:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/real-estate/commercial/manhattans-high-end-office-market-is-entering-a-new-golden-era-f06f790e?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 10:30:00 GMT",
       "sentiment": 0.1787878787878788
-    },
-    {
-      "title": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
-      "link": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 01:32:00 GMT",
-      "sentiment": 0.09318181818181819
     },
     {
       "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
@@ -193,6 +193,12 @@
       "sentiment": 0.16666666666666666
     },
     {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a9d8ad09?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 22:06:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
       "link": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 20:57:00 GMT",
@@ -203,12 +209,6 @@
       "link": "https://www.wsj.com/business/energy-oil/bp-to-cut-costs-boost-shareholder-returns-under-updated-strategy-07cce471?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 17:43:00 GMT",
       "sentiment": 0.08750000000000001
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-a9d8ad09?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 17:25:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Energy & Utilities Roundup: Market Talk",
@@ -343,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 22:02:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Hapag-Lloyd’s Revised Offer for Zim Aims to Ease Israeli Concerns",
       "link": "https://www.wsj.com/logistics-report/hapag-lloyds-revised-offer-for-zim-aims-to-ease-israeli-concerns-b0113d9f?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 12:06:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/new-yorks-challenge-to-amazon-may-serve-as-a-model-for-other-cities-4456c622?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 12:05:00 GMT",
       "sentiment": -0.1962121212121212
-    },
-    {
-      "title": "New York Advances Bill to Regulate Amazon Deliveries",
-      "link": "https://www.wsj.com/logistics-report/new-york-advances-bill-to-regulate-amazon-deliveries-20992346?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 10 Dec 2026 12:13:00 GMT",
-      "sentiment": 0.06818181818181818
     },
     {
       "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
@@ -433,6 +433,12 @@
       "sentiment": -0.34074074074074073
     },
     {
+      "title": "General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War",
+      "link": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 01:32:00 GMT",
+      "sentiment": 0.09318181818181819
+    },
+    {
       "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
       "link": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 00:30:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 12:53:00 GMT",
       "sentiment": -0.05
-    },
-    {
-      "title": "The Need That Defines Tomorrow’s C-Suite Leaders",
-      "link": "https://www.wsj.com/articles/the-need-that-defines-tomorrows-c-suite-leaders-54f08a32?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 11:02:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
