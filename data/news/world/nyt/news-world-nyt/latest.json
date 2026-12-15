@@ -3,13 +3,13 @@
     {
       "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
       "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-      "published": "Tue, 15 Dec 2026 15:44:30 +0000",
+      "published": "Tue, 15 Dec 2026 16:52:40 +0000",
       "sentiment": 0.009090909090909087
     },
     {
       "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
       "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-      "published": "Tue, 15 Dec 2026 15:09:41 +0000",
+      "published": "Tue, 15 Dec 2026 16:29:07 +0000",
       "sentiment": 0.06666666666666668
     },
     {
@@ -17,6 +17,12 @@
       "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
       "published": "Tue, 15 Dec 2026 10:02:23 +0000",
       "sentiment": -0.2333333333333333
+    },
+    {
+      "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+      "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "published": "Tue, 15 Dec 2026 16:48:27 +0000",
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
@@ -27,7 +33,7 @@
     {
       "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
       "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-      "published": "Tue, 15 Dec 2026 15:29:07 +0000",
+      "published": "Tue, 15 Dec 2026 16:20:26 +0000",
       "sentiment": 0.25
     },
     {
@@ -79,12 +85,6 @@
       "sentiment": 0.13636363636363635
     },
     {
-      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-      "published": "Mon, 14 Dec 2026 12:05:59 +0000",
-      "sentiment": 0.0625
-    },
-    {
       "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
       "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
       "published": "Tue, 15 Dec 2026 10:00:52 +0000",
@@ -93,7 +93,7 @@
     {
       "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
       "link": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
-      "published": "Tue, 15 Dec 2026 10:09:56 +0000",
+      "published": "Tue, 15 Dec 2026 16:29:05 +0000",
       "sentiment": 0.1266233766233766
     },
     {
@@ -213,8 +213,14 @@
     {
       "title": "Me, Svalbard and the World’s Last Seeds",
       "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
-      "published": "Sun, 13 Dec 2026 12:25:34 +0000",
+      "published": "Tue, 15 Dec 2026 16:01:43 +0000",
       "sentiment": -0.033333333333333326
+    },
+    {
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "published": "Mon, 14 Dec 2026 12:05:59 +0000",
+      "sentiment": 0.0625
     },
     {
       "title": "Death Toll Rises to 13 in Serbia Explosions",
@@ -329,18 +335,6 @@
       "link": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
       "published": "Sat, 12 Dec 2026 18:34:48 +0000",
       "sentiment": 0.5
-    },
-    {
-      "title": "Marks & Spencer Executive Kathryn Turner Is Britain’s New TikTok Queen of Food",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-      "published": "Mon, 14 Dec 2026 15:56:15 +0000",
-      "sentiment": 0.15454545454545454
-    },
-    {
-      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
-      "published": "Mon, 14 Dec 2026 22:36:39 +0000",
-      "sentiment": 0.09642857142857142
     }
   ]
 }
