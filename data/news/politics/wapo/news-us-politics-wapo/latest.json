@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
+      "link": "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/",
+      "published": "Tue, 15 Dec 2026 03:12:08 +0000",
+      "sentiment": 1.0
+    },
+    {
+      "title": "California’s high court says it may reject Newsom’s death row mass commutation",
+      "link": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
+      "published": "Tue, 15 Dec 2026 02:58:12 +0000",
+      "sentiment": 0.08
+    },
+    {
       "title": "Trump officials want to extend display of statue honoring an enslaver",
       "link": "https://www.washingtonpost.com/politics/2026/12/14/trump-aides-want-extend-controversial-exhibit-statues-dc/",
       "published": "Tue, 15 Dec 2026 01:41:48 +0000",
@@ -11,12 +23,6 @@
       "link": "https://www.washingtonpost.com/national-security/2026/12/14/senate-set-abandon-nomination-ex-hegseth-aide-top-army-post/",
       "published": "Tue, 15 Dec 2026 00:40:27 +0000",
       "sentiment": 0.2916666666666667
-    },
-    {
-      "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
-      "link": "https://www.washingtonpost.com/politics/2026/12/14/trump-holds-g-20-dinner-mar-a-lago-snarling-florida-traffic/",
-      "published": "Tue, 15 Dec 2026 00:22:27 +0000",
-      "sentiment": 1.0
     },
     {
       "title": "Federal charges accusing James Comey of leaking to media are dismissed",
@@ -35,12 +41,6 @@
       "link": "https://www.washingtonpost.com/politics/interactive/2026/11/30/supreme-courts-biggest-cases-2026-2027-term/",
       "published": "Mon, 14 Dec 2026 22:11:56 +0000",
       "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Newsom’s death row mass commutation rejected for now by California justices",
-      "link": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/",
-      "published": "Mon, 14 Dec 2026 22:03:32 +0000",
-      "sentiment": 0.0
     },
     {
       "title": "Trump signs trade deal with Vietnam",
@@ -193,16 +193,16 @@
       "sentiment": 0.049999999999999996
     },
     {
-      "title": "Justice Dept. taps antitrust attorneys to help with immigration cases",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/13/justice-dept-taps-non-immigration-attorneys-help-with-immigration-case-surge/",
-      "published": "Sun, 13 Dec 2026 11:00:00 +0000",
-      "sentiment": 0.1708333333333333
-    },
-    {
       "title": "Nancy Pelosi exits Congress as a titan with a message for her party",
       "link": "https://www.washingtonpost.com/politics/2026/12/13/nancy-pelosi-exits-congress-titan-with-message-her-party/",
       "published": "Sun, 13 Dec 2026 11:00:00 +0000",
       "sentiment": 0.43333333333333335
+    },
+    {
+      "title": "Justice Dept. taps antitrust attorneys to help with immigration cases",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/13/justice-dept-taps-non-immigration-attorneys-help-with-immigration-case-surge/",
+      "published": "Sun, 13 Dec 2026 11:00:00 +0000",
+      "sentiment": 0.1708333333333333
     },
     {
       "title": "Stephen Miller confronts West Wing staff exodus after midterms",
