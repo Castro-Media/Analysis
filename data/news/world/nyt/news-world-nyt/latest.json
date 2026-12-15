@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "G20 Live Updates: World Leaders to Focus on Energy Security and A.I.",
+      "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "published": "Tue, 15 Dec 2026 14:38:06 +0000",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
       "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
       "published": "Tue, 15 Dec 2026 12:39:36 +0000",
@@ -17,6 +23,12 @@
       "link": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
       "published": "Tue, 15 Dec 2026 07:28:17 +0000",
       "sentiment": 0.202020202020202
+    },
+    {
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "published": "Tue, 15 Dec 2026 14:30:19 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
@@ -73,12 +85,6 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
-      "published": "Sun, 13 Dec 2026 20:46:43 +0000",
-      "sentiment": 0.15000000000000002
-    },
-    {
       "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
       "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
       "published": "Tue, 15 Dec 2026 10:00:52 +0000",
@@ -129,7 +135,7 @@
     {
       "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
       "link": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
-      "published": "Mon, 14 Dec 2026 11:40:20 +0000",
+      "published": "Tue, 15 Dec 2026 13:59:20 +0000",
       "sentiment": 0.13564814814814816
     },
     {
@@ -179,6 +185,12 @@
       "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
       "published": "Mon, 14 Dec 2026 08:35:40 +0000",
       "sentiment": -0.06666666666666667
+    },
+    {
+      "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+      "published": "Sun, 13 Dec 2026 20:46:43 +0000",
+      "sentiment": 0.15000000000000002
     },
     {
       "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
@@ -329,18 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
       "published": "Mon, 14 Dec 2026 22:36:39 +0000",
       "sentiment": 0.09642857142857142
-    },
-    {
-      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-      "link": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-      "published": "Sat, 12 Dec 2026 15:46:35 +0000",
-      "sentiment": 0.18727272727272729
-    },
-    {
-      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
-      "link": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
-      "published": "Sat, 12 Dec 2026 05:01:08 +0000",
-      "sentiment": 0.14545454545454545
     }
   ]
 }
