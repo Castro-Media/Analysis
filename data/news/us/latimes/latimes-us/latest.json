@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Mayor Raman pushes to create new city department tasked with ending homelessness",
+      "link": "https://www.latimes.com/california/story/2026-12-15/mayor-raman-pushes-to-create-new-city-department-tasked-with-ending-homelessness",
+      "published": "Tue, 15 Dec 2026 20:37:37 GMT",
+      "sentiment": 0.18409090909090908
+    },
+    {
+      "title": "Scam alert: Authorities warn of fraudulent jury duty-related phone calls. How to avoid the hoax",
+      "link": "https://www.latimes.com/california/story/2026-12-15/scam-alert-authorities-warn-of-fraudulent-jury-duty-related-phone-calls",
+      "published": "Tue, 15 Dec 2026 19:58:29 GMT",
+      "sentiment": -0.030000000000000006
+    },
+    {
       "title": "Mel's Drive-In, emblem of Googie architecture, wins historic landmark status",
       "link": "https://www.latimes.com/lifestyle/story/2026-12-15/mels-drive-in-santa-monica-historic-landmark",
       "published": "Tue, 15 Dec 2026 18:25:13 GMT",
@@ -22,7 +34,7 @@
       "title": "The new war on Christmas: Covering your car with thousands of holiday lights",
       "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.007575757575757569
+      "sentiment": 0.13636363636363635
     },
     {
       "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
@@ -31,16 +43,16 @@
       "sentiment": 0.1285714285714286
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
       "title": "LAUSD's deficit dilemma: Critics say cuts go too far; officials warn they may not be enough",
       "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.05
+    },
+    {
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -133,16 +145,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
-      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
-      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.375
-    },
-    {
       "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
       "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
       "published": "Mon, 14 Dec 2026 11:00:00 GMT",
       "sentiment": 0.024999999999999994
+    },
+    {
+      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
+      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
     },
     {
       "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
@@ -235,6 +247,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
+    },
+    {
+      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
+      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1125
+    },
+    {
+      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
+      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.125
+    },
+    {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
       "link": "https://www.latimes.com/politics/story/2026-12-12/she-nearly-died-in-ice-detention-after-taking-unknown-pill-her-family-wants-answers",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -251,24 +281,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/california-flu-cases-early",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": -0.209375
-    },
-    {
-      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
-      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1125
-    },
-    {
-      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
-      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.125
-    },
-    {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
     },
     {
       "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
@@ -367,6 +379,18 @@
       "sentiment": 0.25
     },
     {
+      "title": "Arellano: Why Nithya Raman needs to nerd out to be a successful mayor",
+      "link": "https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.45
+    },
+    {
+      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
+      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.21111111111111114
+    },
+    {
       "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
       "link": "https://www.latimes.com/politics/story/2026-12-11/los-angeles-election-data-mayor-nithya-raman-strongholds",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
@@ -377,18 +401,6 @@
       "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
-      "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.21111111111111114
-    },
-    {
-      "title": "Arellano: Why Nithya Raman needs to nerd out to be a successful mayor",
-      "link": "https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.45
     },
     {
       "title": "On trial, USC is accused of misleading students with manipulated college rankings",
@@ -475,6 +487,12 @@
       "sentiment": 0.09943181818181818
     },
     {
+      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "'Coming after all Jews': Culver City man with weapons cache made disturbing threats, police say",
       "link": "https://www.latimes.com/california/story/2026-12-10/coming-after-all-jews-culver-city-man-had-guns-made-threats-police-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
@@ -493,22 +511,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
-      "link": "https://www.latimes.com/california/story/2026-12-10/why-did-newsom-aide-pass-on-confidential-info-about-high-profile-lawsuit",
+      "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
+      "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16666666666666666
+      "sentiment": 0.033333333333333326
     },
     {
       "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
       "link": "https://www.latimes.com/california/story/2026-12-10/our-snoopy-look-alike-arrived-3-years-ago-nothing-has-been-same",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "A $2-billion shuttle and no room for error: How a local builder landed Endeavour in L.A.",
-      "link": "https://www.latimes.com/business/story/2026-12-10/no-room-for-error-how-local-builder-landed-endeavour-in-la",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.033333333333333326
     },
     {
       "title": "Fire breaks out at Rick Caruso's Brentwood home",
@@ -551,18 +563,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-09/20-puppies-were-left-beside-dumpster-before-storm-now-one-is-ready-for-home",
       "published": "Wed, 9 Dec 2026 19:05:43 GMT",
       "sentiment": 0.09999999999999999
-    },
-    {
-      "title": "SoCal super storm victims were overwhelmed by debris flow, flash floods",
-      "link": "https://www.latimes.com/california/story/2026-12-09/socal-super-storm-victims-were-overwhelmed-by-debris-flow-flash-floods",
-      "published": "Wed, 9 Dec 2026 18:43:04 GMT",
-      "sentiment": 0.24444444444444446
-    },
-    {
-      "title": "L.A. wants judge to order Olympics organizing group LA28 to release financial records",
-      "link": "https://www.latimes.com/california/story/2026-12-09/la-wants-judge-to-demand-olympics-organizers-release-financial-records",
-      "published": "Wed, 9 Dec 2026 17:53:44 GMT",
-      "sentiment": 0.06666666666666667
     }
   ]
 }
