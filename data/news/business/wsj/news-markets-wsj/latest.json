@@ -1,15 +1,15 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Waver in Midday Trading",
+      "title": "Stock Market Today: Stocks Rise in Midday Trading",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 09:58:07 GMT",
-      "sentiment": -0.03333333333333333
+      "sentiment": -0.175
     },
     {
       "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
       "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 16:35:00 GMT",
+      "published": "Wed, 16 Dec 2026 17:08:00 GMT",
       "sentiment": -0.16666666666666666
     },
     {
@@ -103,22 +103,28 @@
       "sentiment": 0.0
     },
     {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 12:24:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-944ad1e6?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:59:00 GMT",
-      "sentiment": 0.5
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:40:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-b1bc0a17?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:53:00 GMT",
-      "sentiment": 0.10000000000000002
+      "published": "Wed, 16 Dec 2026 17:37:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:33:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-944ad1e6?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:28:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -127,16 +133,10 @@
       "sentiment": 0.3333333333333333
     },
     {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:37:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Nasdaq Jumps on Chip Hopes",
+      "title": "Stocks Waver in Midday Trading",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 14:50:00 GMT",
-      "sentiment": -0.15
+      "published": "Wed, 16 Dec 2026 17:17:00 GMT",
+      "sentiment": -0.13333333333333333
     },
     {
       "title": "European Indexes Decline, Following U.S., Asia",
@@ -199,6 +199,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
+      "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:35:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
       "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 16:35:00 GMT",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 13:10:00 GMT",
       "sentiment": -0.05185185185185185
-    },
-    {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 22:05:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
