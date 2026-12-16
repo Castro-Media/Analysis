@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
+      "link": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.0875
+    },
+    {
       "title": "Vail Resorts Boardroom Battle Leads to Vote Mix-Up, Setting Up Likely Challenge",
       "link": "https://www.wsj.com/business/deals/vail-resorts-boardroom-battle-leads-to-vote-mix-up-setting-up-likely-challenge-13cfa4c4?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 00:47:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/cmo-today/business-wire-seeks-a-new-ceo-as-ai-reshapes-corporate-pr-94b00026?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 14:31:00 GMT",
       "sentiment": -0.12121212121212122
-    },
-    {
-      "title": "Books Became His Mentors. As CEO, He Still Turns to One Author.",
-      "link": "https://www.wsj.com/articles/books-became-his-mentors-as-ceo-he-still-turns-to-one-author-852ef7c1?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 10:59:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
@@ -223,6 +223,12 @@
       "sentiment": -0.0625
     },
     {
+      "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
+      "link": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 01:51:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Two Passenger Jets Collide on Taxiway at JFK Airport",
       "link": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 15:09:00 GMT",
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=pls_whats_news_us_business_f",
       "published": "Wed, 09 Dec 2026 09:45:00 GMT",
       "sentiment": 0.0625
-    },
-    {
-      "title": "Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders",
-      "link": "https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Best Advice to Drive AI Adoption; Goldman Sets Deal Fee Record",
@@ -409,6 +409,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Books Became His Mentors. As CEO, He Still Turns to One Author.",
+      "link": "https://www.wsj.com/articles/books-became-his-mentors-as-ceo-he-still-turns-to-one-author-852ef7c1?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 10:59:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Companies Fear the ‘Patchpocalypse.’ This Startup Wants to Help Them Fight It.",
       "link": "https://www.wsj.com/pro/venture-capital/companies-fear-the-patchpocalypse-this-startup-wants-to-help-them-fight-it-a475de36?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 12:00:00 GMT",
@@ -425,12 +431,6 @@
       "link": "https://www.wsj.com/arts-culture/pe-guerin-hardware-manhattan-c353d20d?mod=pls_whats_news_us_business_f",
       "published": "Fri, 11 Dec 2026 20:00:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Fintech Company Plaid Plans Long-Awaited IPO Next Year",
-      "link": "https://www.wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 11 Dec 2026 00:03:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Manhattan’s High-End Office Market Is Entering a New Golden Era",
@@ -481,15 +481,15 @@
       "sentiment": 0.32
     },
     {
-      "title": "Chipotle to Remove Nonstick Coating From Grills After Customer Backlash",
-      "link": "https://www.wsj.com/business/hospitality/chipotle-to-remove-nonstick-coating-from-grills-after-customer-backlash-ff50ab58?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 22:47:00 GMT",
-      "sentiment": 0.3181818181818182
-    },
-    {
       "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
       "link": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 22:14:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "First-Ever Blood Test That Looks for Dozens of Cancers Gets U.S. Approval",
+      "link": "https://www.wsj.com/health/healthcare/first-ever-blood-test-that-looks-for-dozens-of-cancers-gets-u-s-approval-2807be27?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 19:23:00 GMT",
       "sentiment": 0.0
     },
     {
