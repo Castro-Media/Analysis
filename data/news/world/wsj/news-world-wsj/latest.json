@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "U.S. Envoys Decline to Call War in Ukraine an Invasion",
+      "link": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews",
+      "published": "Wed, 16 Dec 2026 12:47:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Dangerous Gases Impede Scramble to Save Trapped Indian Miners",
       "link": "https://www.wsj.com/world/asia/dangerous-gases-impede-scramble-to-save-trapped-indian-miners-be4b01cb?mod=rss_worldnews",
       "published": "Wed, 16 Dec 2026 11:40:00 GMT",
@@ -28,12 +34,6 @@
       "title": "The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out",
       "link": "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0?mod=rss_worldnews",
       "published": "Wed, 16 Dec 2026 02:50:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump Defends Putin Relationship as G-20 Summit Ends",
-      "link": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews",
-      "published": "Wed, 16 Dec 2026 02:32:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -193,6 +193,18 @@
       "sentiment": -0.09848484848484848
     },
     {
+      "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover",
+      "link": "https://www.wsj.com/world/europe/eu-court-annuls-decision-to-probe-nvidias-run-ai-takeover-78405205?mod=rss_worldnews",
+      "published": "Wed, 16 Dec 2026 12:28:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "EU Accepts AliExpress Plan to Adapt to Online Content Rulebook",
+      "link": "https://www.wsj.com/tech/eu-accepts-aliexpress-plan-to-adapt-to-online-content-rulebook-f3072437?mod=rss_worldnews",
+      "published": "Wed, 16 Dec 2026 12:05:00 GMT",
+      "sentiment": 0.04999999999999999
+    },
+    {
       "title": "Tesla’s Future Hangs on Self-Driving. Europe Is About to Test That Bet.",
       "link": "https://www.wsj.com/business/autos/teslas-future-hangs-on-self-driving-europe-is-about-to-test-that-bet-9882ba2a?mod=rss_worldnews",
       "published": "Tue, 15 Dec 2026 21:06:00 GMT",
@@ -209,18 +221,6 @@
       "link": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews",
       "published": "Mon, 14 Dec 2026 15:57:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
-      "link": "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c?mod=rss_worldnews",
-      "published": "Mon, 14 Dec 2026 10:51:00 GMT",
-      "sentiment": 0.04533333333333333
-    },
-    {
-      "title": "Serbia Tightens Security at Arms Plants After Deadly Explosions",
-      "link": "https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3?mod=rss_worldnews",
-      "published": "Sun, 13 Dec 2026 21:10:00 GMT",
-      "sentiment": -0.2
     },
     {
       "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
@@ -371,6 +371,12 @@
       "link": "https://www.wsj.com/world/india/degrees-lead-nowhere-jobs-dont-exist-welcome-to-indias-youth-revolt-94b61098?mod=rss_worldnews",
       "published": "Fri, 13 Nov 2026 03:00:00 GMT",
       "sentiment": 0.050000000000000044
+    },
+    {
+      "title": "Trump Defends Putin Relationship as G-20 Summit Ends",
+      "link": "https://www.wsj.com/politics/policy/trump-holds-press-conference-as-g-20-summit-wraps-up-042c5cda?mod=rss_worldnews",
+      "published": "Wed, 16 Dec 2026 02:32:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Top Trump Officials Schmoozing With Lavrov Is the G-20’s Viral Moment",

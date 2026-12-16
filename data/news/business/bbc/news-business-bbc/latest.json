@@ -1,15 +1,27 @@
 {
   "entries": [
     {
-      "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 09:11:30 GMT",
-      "sentiment": 0.25
+      "sentiment": 0.2222222222222222
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 12:28:25 GMT",
+      "sentiment": 0.425
+    },
+    {
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 13:25:40 GMT",
+      "sentiment": -0.225
     },
     {
       "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
       "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 10:44:59 GMT",
+      "published": "Wed, 16 Dec 2026 12:01:59 GMT",
       "sentiment": 0.22
     },
     {
@@ -19,22 +31,28 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 00:03:13 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 05:55:59 GMT",
       "sentiment": 0.0
     },
     {
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 12:39:36 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Tesco plans grocery deliveries by drone",
       "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 07:44:32 GMT",
       "sentiment": 0.4
-    },
-    {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 00:03:13 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
@@ -145,24 +163,6 @@
       "sentiment": 0.15625
     },
     {
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-      "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 00:27:57 GMT",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Palace warning over Andrew bankers' North Korea links",
-      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 06:01:25 GMT",
-      "sentiment": -0.125
-    },
-    {
-      "title": "Should India's bank customers be worried about their money?",
-      "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 23:34:11 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
       "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 00:03:30 GMT",
@@ -235,34 +235,34 @@
       "sentiment": 0.2
     },
     {
+      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 12:59:23 GMT",
+      "sentiment": 0.16666666666666669
+    },
+    {
+      "title": "What is happening to UK prices?",
+      "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 12:28:25 GMT",
+      "sentiment": 0.425
+    },
+    {
       "title": "Is Christmas more expensive this year?",
       "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 11:50:47 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 09:11:30 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
-      "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 07:41:22 GMT",
-      "sentiment": 0.16666666666666669
+      "sentiment": 0.2222222222222222
     },
     {
       "title": "Credit union closes as members' savings returned",
       "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 20:12:06 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 16:46:39 GMT",
-      "sentiment": -0.08333333333333333
     },
     {
       "title": "My hometown shows that high streets have to change or die",
@@ -305,18 +305,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8gry?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 21:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Trade wars, real wars and the economics of the G20",
-      "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 15:44:55 GMT",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "What's happening with BP's sell-off in the North Sea?",
-      "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 14:38:35 GMT",
-      "sentiment": -0.3125
     }
   ]
 }
