@@ -1,10 +1,52 @@
 {
   "entries": [
     {
-      "title": "California cops bust two illegal Indian nationals in $200M Nvidia heist after chips recovered from stolen truck: report",
+      "title": "NJ mayor apologizes for ordering flags raised that were lowered for cop killed in line of duty",
+      "link": "https://nypost.com/2026/12/16/us-news/new-jersey-mayor-apologizes-for-ordering-flags-raised-after-they-were-lowered-for-slain-police-officer/",
+      "published": "Wed, 16 Dec 2026 11:48:44 -0500",
+      "sentiment": 0.175
+    },
+    {
+      "title": "Chief financial officer allegedly stabbed to death by teen son during argument at $2M home",
+      "link": "https://nypost.com/2026/12/16/us-news/virginia-cfo-stabbed-to-death-after-argument-with-son-at-2m-home/",
+      "published": "Wed, 16 Dec 2026 11:48:34 -0500",
+      "sentiment": -0.16999999999999998
+    },
+    {
+      "title": "Attorney, 78, jailed 9 months after standing up for homeowners alleging HOA corruption",
+      "link": "https://nypost.com/2026/12/16/us-news/attorney-78-has-spent-9-months-in-jail-after-standing-up-to-hoa-over-alleged-corruption/",
+      "published": "Wed, 16 Dec 2026 11:34:51 -0500",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Heartbroken mom reveals Christmas wish before Ole Miss student son was found dead with kratom at scene",
+      "link": "https://nypost.com/2026/12/16/us-news/heartbroken-mom-reveals-christmas-wish-before-ole-miss-student-son-was-found-dead-with-kratom-at-scene/",
+      "published": "Wed, 16 Dec 2026 11:09:46 -0500",
+      "sentiment": -0.18
+    },
+    {
+      "title": "Disgraced teacher’s frantic texts to student revealed in attempt to hide sexual abuse",
+      "link": "https://nypost.com/2026/12/16/us-news/disgraced-teacher-mckenna-kindreds-frantic-texts-to-student-revealed-in-attempt-to-hide-sexual-abuse/",
+      "published": "Wed, 16 Dec 2026 10:59:33 -0500",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Heartbreak as California ER nurse is killed by alleged drunk driver in Hawaii",
+      "link": "https://nypost.com/2026/12/16/us-news/heartbreak-as-california-er-nurse-is-killed-by-alleged-drunk-driver-while-visiting-family-in-hawaii/",
+      "published": "Wed, 16 Dec 2026 10:57:36 -0500",
+      "sentiment": -0.25
+    },
+    {
+      "title": "Four states suing AI companies including Anthropic, SpaceX, over high-risk models: ‘Breakneck race to the AI bottom’",
+      "link": "https://nypost.com/2026/12/16/business/states-suing-openai-anthropic-spacex-meta-over-high-risk-models-breakneck-race-to-the-ai-bottom/",
+      "published": "Wed, 16 Dec 2026 10:56:01 -0500",
+      "sentiment": -0.6
+    },
+    {
+      "title": "Illegal migrants steal $200M in Nvidia chips in California in another massive security breach for $3T tech giant: cops",
       "link": "https://nypost.com/2026/12/16/us-news/california-cops-bust-two-illegal-nationals-in-200m-nvidia-chip-heist/",
       "published": "Wed, 16 Dec 2026 10:48:04 -0500",
-      "sentiment": -0.25
+      "sentiment": -0.125
     },
     {
       "title": "Grieving parents of baby mauled to death by pet raccoon at unlicensed Florida day care issue heartbreaking statement",
@@ -77,48 +119,6 @@
       "link": "https://nypost.com/2026/12/16/us-news/katie-miller-eyes-fifth-child-with-trump-chief-of-staff-stephen-miller/",
       "published": "Wed, 16 Dec 2026 06:00:00 -0500",
       "sentiment": 0.13999999999999999
-    },
-    {
-      "title": "Vagrant taunts Mamdani’s $162M plan to tackle NYC homelessness — as he gives tour of City Hall digs",
-      "link": "https://nypost.com/2026/12/16/us-news/vagrant-taunts-mamdanis-162m-plan-to-tackle-nyc-homelessness/",
-      "published": "Wed, 16 Dec 2026 06:00:00 -0500",
-      "sentiment": -0.10714285714285714
-    },
-    {
-      "title": "The Post’s 225 icons: ‘Sex and the City’ made the magical glamour of NYC come to life",
-      "link": "https://nypost.com/2026/12/16/us-news/the-posts-225-icons-sex-and-the-city-made-nycs-magical-glamour-come-to-life/",
-      "published": "Wed, 16 Dec 2026 06:00:00 -0500",
-      "sentiment": 0.4
-    },
-    {
-      "title": "Prosecutors move to drop charges against Utah Tech wrestler accused of attacking TPUSA chapter leader",
-      "link": "https://nypost.com/2026/12/16/us-news/utah-tech-wrestler-leila-esera-has-charges-dropped-after-attacking-tpusa-president-galilea-contreras/",
-      "published": "Wed, 16 Dec 2026 05:19:13 -0500",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Potentially powerful Christmas week storm threatens millions with damaging winds, heavy rain and snow",
-      "link": "https://nypost.com/2026/12/16/us-news/potentially-powerful-christmas-week-storm-threatens-millions-with-damaging-winds-heavy-rain-and-snow/",
-      "published": "Wed, 16 Dec 2026 04:59:52 -0500",
-      "sentiment": -0.05416666666666667
-    },
-    {
-      "title": "2 killed, 2 seriously injured in Charleston shopping center shooting",
-      "link": "https://nypost.com/2026/12/16/us-news/south-carolina-shopping-center-shooting-kills-2-injures-2-in-charleston/",
-      "published": "Wed, 16 Dec 2026 04:47:27 -0500",
-      "sentiment": -0.21833333333333332
-    },
-    {
-      "title": "West Virginia University fraternity shut down after police raid house amid hazing allegations",
-      "link": "https://nypost.com/2026/12/16/us-news/lambda-chi-alpha-shuts-down-west-virginia-university-chapter-after-police-hazing-raid/",
-      "published": "Wed, 16 Dec 2026 03:37:28 -0500",
-      "sentiment": -0.15555555555555556
-    },
-    {
-      "title": "Josh Shapiro breaks from Democratic Party, joins Trump’s education tax credit program",
-      "link": "https://nypost.com/2026/12/16/us-news/josh-shapiro-opts-pennsylvania-into-trump-education-tax-credit-program/",
-      "published": "Wed, 16 Dec 2026 02:24:28 -0500",
-      "sentiment": 0.0
     }
   ]
 }
