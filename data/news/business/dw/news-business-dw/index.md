@@ -9,7 +9,7 @@ folder: news-business-dw
 url: https://rss.dw.com/rdf/rss-en-bus
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-15T23:55
+last_fetched: 2026-12-16T00:58
 description: Business News from Deutsche Welle
 link: https://www.dw.com
 ---
