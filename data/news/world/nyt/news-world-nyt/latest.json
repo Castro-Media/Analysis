@@ -13,27 +13,33 @@
       "sentiment": 0.06666666666666668
     },
     {
-      "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
       "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-      "published": "Wed, 16 Dec 2026 12:00:17 +0000",
-      "sentiment": 0.14583333333333334
+      "published": "Wed, 16 Dec 2026 14:54:06 +0000",
+      "sentiment": -0.04652777777777778
     },
     {
       "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
       "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "published": "Wed, 16 Dec 2026 11:58:00 +0000",
+      "published": "Wed, 16 Dec 2026 14:04:56 +0000",
       "sentiment": -0.1
     },
     {
       "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
       "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "published": "Wed, 16 Dec 2026 12:04:02 +0000",
+      "published": "Wed, 16 Dec 2026 15:38:52 +0000",
       "sentiment": 0.05
+    },
+    {
+      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "published": "Wed, 16 Dec 2026 14:44:02 +0000",
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
       "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-      "published": "Wed, 16 Dec 2026 13:47:47 +0000",
+      "published": "Wed, 16 Dec 2026 14:13:20 +0000",
       "sentiment": 0.09722222222222221
     },
     {
@@ -77,12 +83,6 @@
       "link": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
       "published": "Tue, 15 Dec 2026 18:26:50 +0000",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
-      "published": "Tue, 15 Dec 2026 16:20:26 +0000",
-      "sentiment": 0.25
     },
     {
       "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
@@ -137,6 +137,12 @@
       "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
       "published": "Tue, 15 Dec 2026 21:15:38 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "published": "Tue, 15 Dec 2026 16:20:26 +0000",
+      "sentiment": 0.25
     },
     {
       "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
@@ -329,18 +335,6 @@
       "link": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
       "published": "Tue, 15 Dec 2026 16:01:44 +0000",
       "sentiment": -0.033333333333333326
-    },
-    {
-      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-      "published": "Mon, 14 Dec 2026 12:05:59 +0000",
-      "sentiment": 0.0625
-    },
-    {
-      "title": "Death Toll Rises to 13 in Serbia Explosions",
-      "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-      "published": "Mon, 14 Dec 2026 08:35:51 +0000",
-      "sentiment": 0.0
     }
   ]
 }
