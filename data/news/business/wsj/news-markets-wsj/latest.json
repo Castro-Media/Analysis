@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stock Futures Point to Positive Open After Dow Selloff",
+      "title": "Stock Market Today: Nasdaq Futures Point to Positive Open After Selloff",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 09:58:07 GMT",
       "sentiment": -0.030681818181818185
@@ -103,6 +103,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-082aa68a?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 12:24:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-944ad1e6?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 11:59:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-b1bc0a17?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 11:53:00 GMT",
@@ -121,28 +133,16 @@
       "sentiment": 0.25
     },
     {
-      "title": "JD Vance Backs Companies Giving Workers Ownership Stakes to Build Wealth",
-      "link": "https://www.wsj.com/finance/investing/jd-vance-backs-companies-giving-workers-ownership-stakes-to-build-wealth-1e9589a6?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:31:00 GMT",
-      "sentiment": 0.75
-    },
-    {
-      "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
-      "link": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 10:50:00 GMT",
-      "sentiment": -0.05
+      "title": "U.S. Futures Rebound as Investor Sentiment Remains Mixed",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 13:34:00 GMT",
+      "sentiment": 0.08333333333333333
     },
     {
       "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
       "link": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 09:55:00 GMT",
       "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "U.S. Futures Rebound as Investor Sentiment Remains Mixed",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 09:21:00 GMT",
-      "sentiment": 0.08333333333333333
     },
     {
       "title": "European Indexes Decline, Following U.S., Asia",
@@ -199,16 +199,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "Gold Weighed Down by Interest-Rates Outlook",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 13:10:00 GMT",
+      "sentiment": -0.05185185185185185
+    },
+    {
       "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 10:07:00 GMT",
       "sentiment": 0.02638888888888889
-    },
-    {
-      "title": "Gold Down More Than 1% on Strong Dollar, Fed Rate-Hike Bets",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 08:29:00 GMT",
-      "sentiment": 0.25555555555555554
     },
     {
       "title": "Oil Steady as Market Hopes for Gradual Supply Normalization",
