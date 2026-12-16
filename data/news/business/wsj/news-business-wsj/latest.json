@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year",
+      "link": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 21:12:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
       "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 20:46:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 14:00:00 GMT",
       "sentiment": 0.07878787878787878
-    },
-    {
-      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 12:36:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
@@ -223,6 +223,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
+      "link": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 21:50:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
       "link": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 01:51:00 GMT",
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47?mod=pls_whats_news_us_business_f",
       "published": "Thu, 10 Dec 2026 02:00:00 GMT",
       "sentiment": 0.08
-    },
-    {
-      "title": "Japan Airlines Cancels More Than 100 Domestic Flights on Equipment Issues",
-      "link": "https://www.wsj.com/business/airlines/japan-airlines-cancels-more-than-100-domestic-flights-on-equipment-issues-fe85ba62?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 09 Dec 2026 09:45:00 GMT",
-      "sentiment": 0.0625
     },
     {
       "title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks",
@@ -375,7 +375,7 @@
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
       "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 17:58:00 GMT",
+      "published": "Wed, 16 Dec 2026 21:53:00 GMT",
       "sentiment": 0.5
     },
     {
@@ -433,6 +433,12 @@
       "sentiment": -0.03333333333333333
     },
     {
+      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 12:36:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
       "link": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 03:53:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": 0.16666666666666666
     },
     {
-      "title": "Who Ended Up in Warren Buffett’s Will?",
-      "link": "https://www.wsj.com/business/who-ended-up-in-warren-buffetts-will-670e1caa?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 22:56:00 GMT",
-      "sentiment": -0.2
-    },
-    {
       "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
       "link": "https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 22:14:00 GMT",
@@ -481,16 +481,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "The New Fast-Food War: McDonald’s vs. Its Own Franchisees",
-      "link": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.13721590909090908
-    },
-    {
       "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
       "link": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 18:37:00 GMT",
       "sentiment": -0.0875
+    },
+    {
+      "title": "The New Fast-Food War: McDonald’s vs. Its Own Franchisees",
+      "link": "https://www.wsj.com/articles/mcdonalds-franchise-investments-meals-11948581?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
+      "sentiment": 0.13721590909090908
     },
     {
       "title": "Best Small-Business Loans in December 2026",
