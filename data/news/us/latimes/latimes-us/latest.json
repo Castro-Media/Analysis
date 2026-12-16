@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "L.A.'s beloved Last Bookstore says it's running out of money, asks for help to avoid closure",
+      "link": "https://www.latimes.com/entertainment-arts/story/2026-12-15/last-bookstore-says-emergency-250-000-is-needed-to-save-all-3-locations-from-closing",
+      "published": "Wed, 16 Dec 2026 02:31:08 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
+      "link": "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance",
+      "published": "Wed, 16 Dec 2026 00:58:35 GMT",
+      "sentiment": 0.06666666666666667
+    },
+    {
       "title": "How to prepare for the next big L.A. earthquake: Everything you need to know",
       "link": "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
       "published": "Tue, 15 Dec 2026 23:39:14 GMT",
@@ -55,12 +67,6 @@
       "sentiment": 0.15
     },
     {
-      "title": "Top attorney parts ways with Los Angeles police union without explanation",
-      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
       "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -79,16 +85,22 @@
       "sentiment": 0.05
     },
     {
-      "title": "The new war on Christmas: Covering your car with thousands of holiday lights",
-      "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
+      "title": "Top attorney parts ways with Los Angeles police union without explanation",
+      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.12121212121212122
+      "sentiment": 0.5
     },
     {
       "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
       "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1285714285714286
+    },
+    {
+      "title": "The new war on Christmas: Covering your car with thousands of holiday lights",
+      "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.12121212121212122
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -551,18 +563,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-10/la-firefighter-dragged-unhoused-woman-from-tent-in-sexual-assault-incident-prosecutors-say",
       "published": "Thu, 10 Dec 2026 11:00:00 GMT",
       "sentiment": 0.375
-    },
-    {
-      "title": "Lopez: He arrived three years ago, a Snoopy look-alike, and nothing has ever been the same",
-      "link": "https://www.latimes.com/california/story/2026-12-10/our-snoopy-look-alike-arrived-3-years-ago-nothing-has-been-same",
-      "published": "Thu, 10 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Fire breaks out at Rick Caruso's Brentwood home",
-      "link": "https://www.latimes.com/california/story/2026-12-09/fire-at-billionaire-developer-rick-caruso-brentwood-home",
-      "published": "Thu, 10 Dec 2026 04:17:47 GMT",
-      "sentiment": 0.0
     }
   ]
 }
