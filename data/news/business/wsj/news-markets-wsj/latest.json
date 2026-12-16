@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Jumps on Chip Hopes",
+      "title": "Stock Market Today: Stocks Waver in Midday Trading",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 09:58:07 GMT",
-      "sentiment": 0.08333333333333333
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+      "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 16:35:00 GMT",
+      "sentiment": -0.16666666666666666
     },
     {
       "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 21:27:00 GMT",
       "sentiment": -0.25
-    },
-    {
-      "title": "The Wild Bets Feeding the Stock-Market Frenzy",
-      "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Oracle Sits on an AI Knife-Edge",
@@ -139,12 +139,6 @@
       "sentiment": -0.15
     },
     {
-      "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
-      "link": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 09:55:00 GMT",
-      "sentiment": 0.03333333333333333
-    },
-    {
       "title": "European Indexes Decline, Following U.S., Asia",
       "link": "https://www.wsj.com/finance/stocks/nikkei-falls-2-4-tracking-wall-street-losses-fa12c4b1?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 08:27:00 GMT",
@@ -161,6 +155,12 @@
       "link": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 21:47:00 GMT",
       "sentiment": -0.1
+    },
+    {
+      "title": "U.S. Stocks Fall Despite Oracle Rally",
+      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 19:22:00 GMT",
+      "sentiment": -0.033333333333333326
     },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
@@ -199,6 +199,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 16:35:00 GMT",
+      "sentiment": -0.3666666666666667
+    },
+    {
+      "title": "U.S. Treasury Yields Mixed After U.S. Economic Data; Eurozone Yields Fall",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 16:28:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Oil Futures Pick Up From Four-Month Lows",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 14:36:00 GMT",
@@ -211,22 +223,10 @@
       "sentiment": -0.05185185185185185
     },
     {
-      "title": "U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-treasury-yields-little-changed-as-inflation-risks-tech-concerns-prevail-378b41de?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 10:07:00 GMT",
-      "sentiment": 0.02638888888888889
-    },
-    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-3aa13860?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 22:05:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Oil Futures Extend Decline on Oversupply Expectations",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-treads-water-as-supply-expectations-vie-with-war-risk-ce2c8c28?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 21:30:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
@@ -289,6 +289,12 @@
       "sentiment": 0.375
     },
     {
+      "title": "The Wild Bets Feeding the Stock-Market Frenzy",
+      "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 16:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "More Americans Are Raiding 401(k) Piggy Banks",
       "link": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 11:29:00 GMT",
@@ -310,12 +316,6 @@
       "title": "Hughes Network Bondholders, EchoStar Prepare for Restructuring Showdown",
       "link": "https://www.wsj.com/pro/bankruptcy/hughes-network-bondholders-echostar-prepare-for-restructuring-showdown-a9485048?mod=rss_markets_main",
       "published": "Mon, 14 Dec 2026 23:45:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Tech Leads Stocks Lower",
-      "link": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 21:29:00 GMT",
       "sentiment": 0.0
     },
     {
