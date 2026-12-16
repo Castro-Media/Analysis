@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "From 'smashmouth' to deliberative: Sacramento readies for a very different governing style",
+      "link": "https://www.latimes.com/california/story/2026-12-16/from-smashmouth-to-deliberative-sacramento-readies-for-very-different-governing-style",
+      "published": "Wed, 16 Dec 2026 22:12:47 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Sinking earth threatens a critical California water canal. Regulators have a dire solution",
       "link": "https://www.latimes.com/environment/story/2026-12-16/friant-kern-canal-subsidence-groundwater",
       "published": "Wed, 16 Dec 2026 21:08:35 GMT",
@@ -31,10 +37,10 @@
       "sentiment": 0.18643939393939396
     },
     {
-      "title": "Google scraps AI search requirement for schools in $1 billion FTC settlement",
+      "title": "Google scraps AI search requirement for schools in $1-billion FTC settlement",
       "link": "https://www.latimes.com/california/story/2026-12-16/google-ai-search-ftc-settlement",
       "published": "Wed, 16 Dec 2026 19:51:22 GMT",
-      "sentiment": 0.0
+      "sentiment": -0.0625
     },
     {
       "title": "Supreme Court will decide if states may bar extra ammunition for AR-15 rifles",
@@ -43,22 +49,22 @@
       "sentiment": 0.3666666666666667
     },
     {
-      "title": "$200 million in Nvidia chips found inside stolen tractor trailer in the Inland Empire",
+      "title": "$200 million in Nvidia chips found inside stolen tractor trailers in the Inland Empire",
       "link": "https://www.latimes.com/california/story/2026-12-16/200-million-nvidia-chips-recovered",
       "published": "Wed, 16 Dec 2026 15:20:06 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Calling the Shots: Smuggled phones in California state prisons",
-      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.3
     },
     {
       "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
       "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": -0.11607142857142856
+    },
+    {
+      "title": "Calling the Shots: Smuggled phones in California state prisons",
+      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.3
     },
     {
       "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
@@ -73,16 +79,16 @@
       "sentiment": 0.2333333333333333
     },
     {
-      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
-      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.5
-    },
-    {
       "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
       "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.15000000000000002
+    },
+    {
+      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
+      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.5
     },
     {
       "title": "What's next for California's death penalty? High court leaves Newsom few moves",
@@ -157,16 +163,16 @@
       "sentiment": 0.15
     },
     {
-      "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
-      "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05
+      "sentiment": 0.15
     },
     {
-      "title": "The new war on Christmas: Covering your car with thousands of holiday lights",
-      "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.12121212121212122
+      "sentiment": 0.055
     },
     {
       "title": "Top attorney parts ways with Los Angeles police union without explanation",
@@ -181,16 +187,16 @@
       "sentiment": 0.1285714285714286
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
+      "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
+      "sentiment": -0.05
     },
     {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "title": "The new war on Christmas: Covering your car with thousands of holiday lights",
+      "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
+      "sentiment": -0.12121212121212122
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -283,16 +289,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
-      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
-      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.375
-    },
-    {
       "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
       "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
       "published": "Mon, 14 Dec 2026 11:00:00 GMT",
       "sentiment": 0.024999999999999994
+    },
+    {
+      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
+      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
     },
     {
       "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
@@ -385,6 +391,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
+    },
+    {
       "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
       "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -395,12 +407,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
     },
     {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
@@ -517,16 +523,16 @@
       "sentiment": 0.25
     },
     {
+      "title": "Arellano: Why Nithya Raman needs to nerd out to be a successful mayor",
+      "link": "https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor",
+      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.45
+    },
+    {
       "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
       "link": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
       "sentiment": 0.21111111111111114
-    },
-    {
-      "title": "Elevated cases of blood cancer found near Aliso Canyon",
-      "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
-      "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Precinct data show Nithya Raman's strongholds — and where she has work to do",
@@ -535,10 +541,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Arellano: Why Nithya Raman needs to nerd out to be a successful mayor",
-      "link": "https://www.latimes.com/california/story/2026-12-11/nithya-raman-nerd-mayor",
+      "title": "Elevated cases of blood cancer found near Aliso Canyon",
+      "link": "https://www.latimes.com/environment/story/2026-12-11/elevated-cases-of-blood-cancer-found-near-aliso-canyon",
       "published": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.45
+      "sentiment": 0.1
     },
     {
       "title": "On trial, USC is accused of misleading students with manipulated college rankings",
@@ -551,12 +557,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-10/one-person-is-dead-another-seriously-injured-after-pursuit-on-i-10",
       "published": "Fri, 11 Dec 2026 04:32:33 GMT",
       "sentiment": -0.125
-    },
-    {
-      "title": "SoCal woman recruited young kids to steal packages from porches, police say",
-      "link": "https://www.latimes.com/california/story/2026-12-10/socal-woman-recruited-young-kids-to-steal-packages-from-porches-police-say",
-      "published": "Fri, 11 Dec 2026 01:51:44 GMT",
-      "sentiment": 0.1
     }
   ]
 }
