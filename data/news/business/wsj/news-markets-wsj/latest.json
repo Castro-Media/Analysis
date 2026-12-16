@@ -4,7 +4,13 @@
       "title": "Stock Market Today: Stocks Rise in Midday Trading",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 09:58:07 GMT",
-      "sentiment": -0.175
+      "sentiment": -0.25
+    },
+    {
+      "title": "The Dollar Is On an AI-Fueled Bull Run",
+      "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:55:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 22:35:00 GMT",
       "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "Dow Drifts Into Red Amid Inflation Fears",
-      "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 21:27:00 GMT",
-      "sentiment": -0.25
     },
     {
       "title": "Oracle Sits on an AI Knife-Edge",
@@ -103,6 +103,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:58:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-bca10add?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 17:40:00 GMT",
@@ -127,16 +133,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:41:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Stocks Waver in Midday Trading",
+      "title": "U.S. Stocks Rise as Tech Bounces Back",
       "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 17:17:00 GMT",
-      "sentiment": -0.13333333333333333
+      "published": "Wed, 16 Dec 2026 19:19:00 GMT",
+      "sentiment": 0.165625
     },
     {
       "title": "European Indexes Decline, Following U.S., Asia",
@@ -157,10 +157,10 @@
       "sentiment": -0.1
     },
     {
-      "title": "U.S. Stocks Fall Despite Oracle Rally",
-      "link": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 19:22:00 GMT",
-      "sentiment": -0.033333333333333326
+      "title": "Dow Drifts Into Red Amid Inflation Fears",
+      "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
+      "published": "Tue, 15 Dec 2026 21:27:00 GMT",
+      "sentiment": -0.25
     },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
@@ -199,9 +199,15 @@
       "sentiment": 0.0
     },
     {
+      "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 19:14:00 GMT",
+      "sentiment": 0.22999999999999998
+    },
+    {
       "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
       "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 17:35:00 GMT",
+      "published": "Wed, 16 Dec 2026 18:34:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 14:36:00 GMT",
       "sentiment": 0.05
-    },
-    {
-      "title": "Gold Weighed Down by Interest-Rates Outlook",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 13:10:00 GMT",
-      "sentiment": -0.05185185185185185
     },
     {
       "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",

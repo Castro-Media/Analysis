@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Supreme Court will decide if states may bar extra ammunition for AR-15 rifles",
+      "link": "https://www.latimes.com/politics/story/2026-12-16/supreme-court-will-decide-if-states-may-bar-extra-ammunition-for-ar-15-rifles",
+      "published": "Wed, 16 Dec 2026 18:42:05 GMT",
+      "sentiment": 0.3666666666666667
+    },
+    {
+      "title": "Shaikin: D.C. politicians challenge MLB over the lockout. Can it make a difference?",
+      "link": "https://www.latimes.com/sports/dodgers/story/2026-12-16/dc-politicians-challenge-mlb-lockout-does-it-matter",
+      "published": "Wed, 16 Dec 2026 17:48:02 GMT",
+      "sentiment": 0.30714285714285716
+    },
+    {
       "title": "Supreme Court will hear Trump's appeal of Jean Carroll's $83-million defamation verdict",
       "link": "https://www.latimes.com/politics/story/2026-12-16/supreme-court-will-hear-trumps-appeal-of-jean-carrolls-83-million-defamation-verdict",
       "published": "Wed, 16 Dec 2026 14:56:39 GMT",
@@ -223,16 +235,16 @@
       "sentiment": 0.5
     },
     {
-      "title": "After midterms, progressive Democrats have high hopes for 2028",
-      "link": "https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.415
-    },
-    {
       "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
       "link": "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": -0.041666666666666664
+    },
+    {
+      "title": "After midterms, progressive Democrats have high hopes for 2028",
+      "link": "https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.415
     },
     {
       "title": "President Trump renames San Bernardino National Forest after John Wayne",
@@ -391,10 +403,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Trump's DOJ touted this election fraud arrest as 'first of many.' Then the case fizzled",
-      "link": "https://www.latimes.com/california/story/2026-11-25/la-election-fraud-case-darwin-rivera-flores",
+      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
+      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.09999999999999999
+      "sentiment": -0.3333333333333333
     },
     {
       "title": "This veteran TV journalist could go to jail unless she gives up a confidential source",
@@ -403,10 +415,10 @@
       "sentiment": -0.05
     },
     {
-      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
-      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
+      "title": "Trump's DOJ touted this election fraud arrest as 'first of many.' Then the case fizzled",
+      "link": "https://www.latimes.com/california/story/2026-11-25/la-election-fraud-case-darwin-rivera-flores",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.3333333333333333
+      "sentiment": 0.09999999999999999
     },
     {
       "title": "Trump's Nvidia intervention raises questions about corporate impunity",
@@ -457,16 +469,16 @@
       "sentiment": -0.2
     },
     {
-      "title": "Buoyed by midterms, Democrats start looking to 2028",
-      "link": "https://www.latimes.com/politics/story/2026-11-22/buoyed-by-midterms-democrats-start-looking-to-2028",
-      "published": "Sun, 22 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Barabak: A blue Texas is a monumental shift. That's already reshaping the 2028 presidential race",
       "link": "https://www.latimes.com/politics/story/2026-11-22/2028-presidential-race-political-map-texas-earthquake",
       "published": "Sun, 22 Nov 2026 11:00:00 GMT",
       "sentiment": 0.2916666666666667
+    },
+    {
+      "title": "Buoyed by midterms, Democrats start looking to 2028",
+      "link": "https://www.latimes.com/politics/story/2026-11-22/buoyed-by-midterms-democrats-start-looking-to-2028",
+      "published": "Sun, 22 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Commentary: Despite RFK Jr.'s claim, Arabs do win awards. Getting a U.S. visa to receive their prize is harder",
@@ -575,18 +587,6 @@
       "link": "https://www.latimes.com/entertainment-arts/music/story/2026-11-17/bruce-springsteen-fan-club-shut-down-after-abdul-el-sayed-endorsement",
       "published": "Wed, 18 Nov 2026 01:18:38 GMT",
       "sentiment": 0.03148148148148148
-    },
-    {
-      "title": "Republicans scramble to add third Trump nominee to the FCC",
-      "link": "https://www.latimes.com/entertainment-arts/business/story/2026-11-17/republicans-scramble-to-add-third-trump-nominee-to-fcc",
-      "published": "Tue, 17 Nov 2026 23:53:54 GMT",
-      "sentiment": -0.0625
-    },
-    {
-      "title": "Trump says report of Iran bomb plot against D.C. is being taken 'very seriously'",
-      "link": "https://www.latimes.com/politics/story/2026-11-17/trump-faces-questions-on-reported-iran-plot-to-attack-d-c-string-of-outages",
-      "published": "Tue, 17 Nov 2026 20:14:01 GMT",
-      "sentiment": -0.15833333333333333
     }
   ]
 }
