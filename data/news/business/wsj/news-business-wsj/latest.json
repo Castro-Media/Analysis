@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
+      "link": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "House Panel to Probe Biggest Donor to Trump’s Inauguration",
+      "link": "https://www.wsj.com/politics/policy/house-panel-to-probe-biggest-donor-to-trumps-inauguration-a4e1fd1e?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0625
+    },
+    {
+      "title": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
+      "link": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.20833333333333334
+    },
+    {
       "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
       "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 22:28:00 GMT",
@@ -17,24 +35,6 @@
       "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 20:46:00 GMT",
       "sentiment": 0.2815656565656566
-    },
-    {
-      "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
-      "link": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 18:37:00 GMT",
-      "sentiment": -0.0875
-    },
-    {
-      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
-      "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 18:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-      "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 17:08:00 GMT",
-      "sentiment": -0.16666666666666666
     },
     {
       "title": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
@@ -205,6 +205,12 @@
       "sentiment": -0.08888888888888886
     },
     {
+      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
+      "link": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 18:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
       "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-weekly-decline-e03bec8c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 16:35:00 GMT",
@@ -217,16 +223,16 @@
       "sentiment": 0.5
     },
     {
-      "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
-      "link": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 20:57:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Learjet Pilots Changed Course to Avoid Weather Before Crash",
       "link": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 21:50:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Hunt for Mystery ‘Blue Goo’ in Small Planes Grips Pilots and Regulators",
+      "link": "https://www.wsj.com/business/airlines/hunt-for-mystery-blue-goo-in-small-planes-grips-pilots-and-regulators-a6099686?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 18:37:00 GMT",
+      "sentiment": -0.0875
     },
     {
       "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/us-news/two-planes-collide-on-taxiway-at-jfk-airport-87a6d804?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 15:09:00 GMT",
       "sentiment": -0.05833333333333333
-    },
-    {
-      "title": "Boeing 777X Faces Another Setback as GE9X Engine Fix Fails Testing",
-      "link": "https://www.wsj.com/business/airlines/boeing-777x-faces-another-setback-as-ge9x-engine-fix-fails-testing-2173435a?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 16:36:00 GMT",
-      "sentiment": -0.5
     },
     {
       "title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks",
@@ -433,6 +433,12 @@
       "sentiment": -0.03333333333333333
     },
     {
+      "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+      "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 16 Dec 2026 17:08:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
       "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 12:36:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e?mod=pls_whats_news_us_business_f",
       "published": "Tue, 15 Dec 2026 01:32:00 GMT",
       "sentiment": 0.09318181818181819
-    },
-    {
-      "title": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
-      "link": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 00:30:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "How a Tearful Chinese SUV Review Became a Symbol of Europe’s Auto Industry Crisis",
