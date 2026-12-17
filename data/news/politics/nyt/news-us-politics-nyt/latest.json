@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "They’re No Longer Bowing Before Trump at Home or Abroad",
+      "title": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
+      "published": "Wed, 16 Dec 2026 23:37:16 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+      "published": "Wed, 16 Dec 2026 23:14:06 +0000",
+      "sentiment": -0.125
+    },
+    {
+      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
       "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
       "published": "Wed, 16 Dec 2026 22:41:31 +0000",
-      "sentiment": 0.053333333333333344
+      "sentiment": 0.04444444444444445
     },
     {
       "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
@@ -45,7 +57,7 @@
     {
       "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
       "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "published": "Wed, 16 Dec 2026 21:23:32 +0000",
+      "published": "Wed, 16 Dec 2026 23:18:03 +0000",
       "sentiment": 0.05
     },
     {
@@ -107,18 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html",
       "published": "Wed, 16 Dec 2026 02:30:43 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Why This G20 Summit Is Unprecedented",
-      "link": "https://www.nytimes.com/video/us/politics/100000011339981/why-this-g20-summit-is-unprecedented.html",
-      "published": "Tue, 15 Dec 2026 23:54:10 +0000",
-      "sentiment": 0.19999999999999998
-    },
-    {
-      "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
-      "published": "Tue, 15 Dec 2026 22:49:07 +0000",
-      "sentiment": 0.2787878787878788
     }
   ]
 }
