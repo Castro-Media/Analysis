@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "Andy Burnham Lays Out 10 Year Plan for UK",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
+      "published": "Thu, 17 Dec 2026 09:35:02 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "published": "Thu, 17 Dec 2026 09:44:20 +0000",
+      "sentiment": 0.0625
+    },
+    {
+      "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+      "link": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+      "published": "Thu, 17 Dec 2026 05:01:05 +0000",
+      "sentiment": -0.4666666666666666
+    },
+    {
+      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "published": "Thu, 17 Dec 2026 05:01:05 +0000",
+      "sentiment": -0.3
+    },
+    {
       "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
       "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
       "published": "Wed, 16 Dec 2026 14:54:07 +0000",
@@ -61,52 +85,10 @@
       "sentiment": 0.06666666666666668
     },
     {
-      "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-      "published": "Wed, 16 Dec 2026 20:51:12 +0000",
-      "sentiment": 0.09722222222222221
-    },
-    {
-      "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-      "published": "Wed, 16 Dec 2026 18:34:08 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-      "published": "Wed, 16 Dec 2026 12:14:46 +0000",
-      "sentiment": 0.07714285714285714
-    },
-    {
-      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
-      "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
-      "published": "Thu, 17 Dec 2026 05:01:57 +0000",
-      "sentiment": -0.03333333333333333
-    },
-    {
-      "title": "Philippine Vice President Sara Duterte Awaits Impeachment Verdict",
-      "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "published": "Thu, 17 Dec 2026 07:29:10 +0000",
-      "sentiment": -0.05
-    },
-    {
       "title": "Iran War Pushed Global Coal Use to a Record High",
       "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
       "published": "Thu, 17 Dec 2026 06:00:06 +0000",
       "sentiment": 0.04
-    },
-    {
-      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-      "published": "Thu, 17 Dec 2026 05:01:04 +0000",
-      "sentiment": -0.3
-    },
-    {
-      "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
-      "link": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
-      "published": "Thu, 17 Dec 2026 05:01:04 +0000",
-      "sentiment": -0.4666666666666666
     },
     {
       "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
@@ -139,10 +121,34 @@
       "sentiment": 0.325
     },
     {
+      "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+      "published": "Wed, 16 Dec 2026 18:34:08 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+      "published": "Wed, 16 Dec 2026 12:14:46 +0000",
+      "sentiment": 0.07714285714285714
+    },
+    {
+      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+      "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+      "published": "Thu, 17 Dec 2026 05:01:57 +0000",
+      "sentiment": -0.03333333333333333
+    },
+    {
       "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
       "link": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
       "published": "Wed, 16 Dec 2026 11:21:08 +0000",
       "sentiment": 0.008333333333333331
+    },
+    {
+      "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+      "published": "Wed, 16 Dec 2026 20:51:12 +0000",
+      "sentiment": 0.09722222222222221
     },
     {
       "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
@@ -335,12 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
       "published": "Wed, 16 Dec 2026 16:08:29 +0000",
       "sentiment": 0.2215909090909091
-    },
-    {
-      "title": "Xi Warns Europe Not to Try to Cut China Out",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-      "published": "Mon, 14 Dec 2026 12:40:46 +0000",
-      "sentiment": -0.15555555555555556
     }
   ]
 }
