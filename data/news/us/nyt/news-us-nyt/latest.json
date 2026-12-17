@@ -1,21 +1,57 @@
 {
   "entries": [
     {
+      "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+      "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+      "published": "Thu, 17 Dec 2026 21:55:08 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Ossoff and DeSantis Clash on Immigration in Potential 2028 Preview",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/ossoff-desantis-immigration-tensions-2028.html",
+      "published": "Thu, 17 Dec 2026 20:46:14 +0000",
+      "sentiment": -0.05
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/the-latest",
+      "published": "Thu, 17 Dec 2026 21:46:40 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "published": "Thu, 17 Dec 2026 20:51:26 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Trump’s Push to Install White House Ally at Watchdog Agency Collapses",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/senate-eric-ueland-gao.html",
+      "published": "Thu, 17 Dec 2026 20:29:38 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Girl, 9, Dies After Being Found in St. Louis School’s HVAC System",
+      "link": "https://www.nytimes.com/2026/12/17/us/girl-dies-hvac-st-louis-elementary-school.html",
+      "published": "Thu, 17 Dec 2026 20:28:42 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "The Arkansas Supreme Court Is Deep in Scandal. Who Should Investigate?",
       "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-bar-exam-investigation.html",
-      "published": "Thu, 17 Dec 2026 19:49:21 +0000",
+      "published": "Thu, 17 Dec 2026 21:00:10 +0000",
       "sentiment": 0.22499999999999998
     },
     {
       "title": "When Will New Epstein Files Be Released? It Could Take a While.",
       "link": "https://www.nytimes.com/2026/12/17/us/epstein-files-release.html",
-      "published": "Thu, 17 Dec 2026 19:45:31 +0000",
+      "published": "Thu, 17 Dec 2026 21:40:57 +0000",
       "sentiment": 0.18614718614718614
     },
     {
-      "title": "What to Know About the Historic Decline in U.S. Immigration",
+      "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
-      "published": "Thu, 17 Dec 2026 19:04:50 +0000",
+      "published": "Thu, 17 Dec 2026 20:19:51 +0000",
       "sentiment": 0.25833333333333336
     },
     {
@@ -33,7 +69,7 @@
     {
       "title": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
       "link": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
-      "published": "Thu, 17 Dec 2026 19:54:47 +0000",
+      "published": "Thu, 17 Dec 2026 20:46:01 +0000",
       "sentiment": -0.22999999999999998
     },
     {
@@ -51,7 +87,7 @@
     {
       "title": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
       "link": "https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html",
-      "published": "Thu, 17 Dec 2026 18:22:00 +0000",
+      "published": "Thu, 17 Dec 2026 18:22:01 +0000",
       "sentiment": 0.1
     },
     {
@@ -85,15 +121,15 @@
       "sentiment": 0.0
     },
     {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
-      "published": "Thu, 17 Dec 2026 19:03:10 +0000",
-      "sentiment": 0.5
+      "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+      "published": "Thu, 17 Dec 2026 21:51:58 +0000",
+      "sentiment": 0.41666666666666663
     },
     {
       "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "published": "Thu, 17 Dec 2026 19:16:57 +0000",
+      "published": "Thu, 17 Dec 2026 20:15:32 +0000",
       "sentiment": 0.25
     },
     {
@@ -109,15 +145,15 @@
       "sentiment": 0.065625
     },
     {
-      "title": "Is a Gun Control Law Making This Synagogue Less Safe?",
+      "title": "Synagogues Are Under Threat. Should Members Be Allowed to Carry Guns?",
       "link": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
-      "published": "Thu, 17 Dec 2026 10:03:11 +0000",
-      "sentiment": 0.15656565656565657
+      "published": "Thu, 17 Dec 2026 21:10:11 +0000",
+      "sentiment": 0.13636363636363635
     },
     {
       "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
       "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-      "published": "Thu, 17 Dec 2026 12:10:27 +0000",
+      "published": "Thu, 17 Dec 2026 12:10:28 +0000",
       "sentiment": 0.2348484848484848
     },
     {
@@ -179,30 +215,6 @@
       "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
       "published": "Wed, 16 Dec 2026 22:41:31 +0000",
       "sentiment": 0.04444444444444445
-    },
-    {
-      "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
-      "published": "Wed, 16 Dec 2026 21:10:11 +0000",
-      "sentiment": 0.2375
-    },
-    {
-      "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
-      "link": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
-      "published": "Wed, 16 Dec 2026 20:58:32 +0000",
-      "sentiment": -0.0625
-    },
-    {
-      "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
-      "published": "Wed, 16 Dec 2026 20:52:12 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim",
-      "link": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
-      "published": "Wed, 16 Dec 2026 21:14:11 +0000",
-      "sentiment": -0.2
     }
   ]
 }

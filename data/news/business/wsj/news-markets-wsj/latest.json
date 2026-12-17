@@ -1,9 +1,27 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Jumps Almost 4% on Tech Optimism",
+      "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 09:48:10 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Tech Stocks Soar as Investors Rush Back in to AI",
+      "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:44:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
+      "link": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:33:00 GMT",
+      "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "Tech Stocks Surge",
+      "link": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:09:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -31,18 +49,6 @@
       "sentiment": -0.25
     },
     {
-      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-      "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 22:49:00 GMT",
-      "sentiment": -0.014772727272727276
-    },
-    {
-      "title": "Tech Stocks Bounce Back",
-      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Landlords Are Offering Deals to New Tenants. Their Neighbors May Soon Wise Up.",
       "link": "https://www.wsj.com/real-estate/landlords-are-offering-deals-to-new-tenants-their-neighbors-may-soon-wise-up-d58592b4?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 10:30:00 GMT",
@@ -67,16 +73,16 @@
       "sentiment": -0.1
     },
     {
-      "title": "What Past CEO Scandals Say About Nvidia’s Future",
-      "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=rss_markets_main",
-      "published": "Fri, 11 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.125
-    },
-    {
       "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
       "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 16:53:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+      "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 22:49:00 GMT",
+      "sentiment": -0.014772727272727276
     },
     {
       "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
@@ -97,10 +103,10 @@
       "sentiment": 0.26666666666666666
     },
     {
-      "title": "The $1.8 Trillion Apartment-Debt Problem Claims Its First Banking Victim",
-      "link": "https://www.wsj.com/finance/regulation/the-1-8-trillion-apartment-debt-problem-claims-its-first-banking-victim-483ada4a?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 16:04:00 GMT",
-      "sentiment": -0.09166666666666667
+      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:19:00 GMT",
+      "sentiment": 0.15714285714285717
     },
     {
       "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
@@ -127,10 +133,10 @@
       "sentiment": 0.2681818181818182
     },
     {
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 14:34:00 GMT",
-      "sentiment": 0.275
+      "title": "U.S. Stocks Surge as AI Optimism Rekindles",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:52:00 GMT",
+      "sentiment": 0.16666666666666666
     },
     {
       "title": "European Indexes Open Higher on Tech Rebound",
@@ -151,16 +157,10 @@
       "sentiment": -0.03068181818181817
     },
     {
-      "title": "U.S. Stocks Rise as Tech Bounces Back",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-futures-rebound-as-investor-sentiment-remains-mixed-ef3e3ec2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 19:19:00 GMT",
-      "sentiment": 0.165625
-    },
-    {
-      "title": "Trillion Dollar Companies Will Be Mediocre Investments",
-      "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:13:00 GMT",
-      "sentiment": -0.5
+      "title": "Tech Stocks Bounce Back",
+      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
@@ -301,6 +301,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Trillion Dollar Companies Will Be Mediocre Investments",
+      "link": "https://www.wsj.com/finance/stocks/trillion-dollar-companies-will-be-mediocre-investments-a6925abd?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 11:13:00 GMT",
+      "sentiment": -0.5
+    },
+    {
       "title": "Dow Turns Red for 2026 as Fed Fears Drag Stocks",
       "link": "https://www.wsj.com/finance/investing/dow-turns-red-for-2026-as-fed-fears-drag-stocks-959fbae0?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 22:35:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/dow-drifts-into-red-amid-inflation-fears-f3d1ad78?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 21:27:00 GMT",
       "sentiment": -0.25
-    },
-    {
-      "title": "The Wild Bets Feeding the Stock-Market Frenzy",
-      "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Oracle Sits on an AI Knife-Edge",
@@ -343,10 +343,10 @@
       "sentiment": 0.47222222222222227
     },
     {
-      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-      "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 18:42:00 GMT",
-      "sentiment": -0.07142857142857142
+      "title": "The Search for Value in the Stock Market Has Become Really Weird",
+      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.1
     },
     {
       "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
