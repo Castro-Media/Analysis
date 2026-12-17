@@ -9,7 +9,7 @@ folder: news-business-wsj
 url: https://feeds.content.dowjones.io/public/rss/WSJcomUSBusiness
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-16T22:56
+last_fetched: 2026-12-17T00:55
 description: US Business News from the Wall Street Journal
 link: https://www.wsj.com
 ---

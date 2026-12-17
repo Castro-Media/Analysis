@@ -9,7 +9,7 @@ folder: news-top-dw
 url: https://rss.dw.com/rdf/rss-en-all
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-16T22:56
+last_fetched: 2026-12-17T00:55
 description: Top News from Deutsche Welle
 link: https://www.dw.com
 ---
