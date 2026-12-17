@@ -1,9 +1,15 @@
 {
   "entries": [
     {
+      "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
+      "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html",
+      "published": "Thu, 17 Dec 2026 19:09:20 +0000",
+      "sentiment": 0.00888888888888888
+    },
+    {
       "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
-      "link": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html",
-      "published": "Thu, 17 Dec 2026 18:43:32 +0000",
+      "link": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
+      "published": "Thu, 17 Dec 2026 18:57:49 +0000",
       "sentiment": 0.0
     },
     {
@@ -21,13 +27,19 @@
     {
       "title": "Congress Sends Bill Banning Chinese Cars to Trump",
       "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-      "published": "Thu, 17 Dec 2026 18:23:24 +0000",
+      "published": "Thu, 17 Dec 2026 19:21:57 +0000",
       "sentiment": -0.075
+    },
+    {
+      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+      "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "published": "Thu, 17 Dec 2026 19:22:20 +0000",
+      "sentiment": -0.5
     },
     {
       "title": "European Central Bank Raises Rates for Third Time This Year",
       "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "published": "Thu, 17 Dec 2026 14:55:36 +0000",
+      "published": "Thu, 17 Dec 2026 19:06:37 +0000",
       "sentiment": 0.037083333333333336
     },
     {
@@ -117,7 +129,7 @@
     {
       "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
       "link": "https://www.nytimes.com/2026/12/16/business/jpmorgan-trump-accounts-closed-jan-6-riot.html",
-      "published": "Wed, 16 Dec 2026 21:27:10 +0000",
+      "published": "Thu, 17 Dec 2026 19:10:12 +0000",
       "sentiment": 0.018181818181818174
     },
     {
@@ -287,18 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/15/business/media/tech-media-consolidation.html",
       "published": "Wed, 16 Dec 2026 01:04:02 +0000",
       "sentiment": 0.27878787878787875
-    },
-    {
-      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
-      "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
-      "published": "Tue, 15 Dec 2026 10:00:52 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Plane Collision at JFK Airport Leaves at Least 3 Injured",
-      "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
-      "published": "Wed, 16 Dec 2026 15:16:24 +0000",
-      "sentiment": -0.14166666666666666
     }
   ]
 }
