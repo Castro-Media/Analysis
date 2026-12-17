@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "California sues Trump admin for billions in Medicaid payments withheld over fraud claims",
+      "link": "https://www.latimes.com/politics/story/2026-12-17/california-sues-trump-admin-for-billions-in-medicaid-payments-withheld-over-fraud-claims",
+      "published": "Thu, 17 Dec 2026 18:35:14 GMT",
+      "sentiment": -0.08518518518518518
+    },
+    {
+      "title": "'Smuggling happens, OK?' Lutnick faces intense grilling over Nvidia scandal",
+      "link": "https://www.latimes.com/politics/story/2026-12-17/lutnick-faces-intense-grilling-over-nvidia-scandal",
+      "published": "Thu, 17 Dec 2026 16:53:14 GMT",
+      "sentiment": 0.3499999999999999
+    },
+    {
       "title": "Gov.-elect Becerra makes long-awaited pick for chief of staff",
       "link": "https://www.latimes.com/california/story/2026-12-17/california-gov-elect-becerra-names-arsenio-mataka-chief-of-staff",
       "published": "Thu, 17 Dec 2026 16:00:00 GMT",
@@ -13,7 +25,7 @@
       "sentiment": 0.06666666666666667
     },
     {
-      "title": "Commentary: Viral videos at G20 expose world leaders in way the public rarely gets to see",
+      "title": "Commentary: Viral videos at G-20 expose world leaders in way the public rarely gets to see",
       "link": "https://www.latimes.com/politics/story/2026-12-17/viral-videos-at-g20-expose-world-leaders-in-way-public-rarely-gets-to-see",
       "published": "Thu, 17 Dec 2026 15:19:09 GMT",
       "sentiment": 0.002777777777777768
@@ -283,16 +295,16 @@
       "sentiment": 0.5
     },
     {
-      "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
-      "link": "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny",
-      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.041666666666666664
-    },
-    {
       "title": "After midterms, progressive Democrats have high hopes for 2028",
       "link": "https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028",
       "published": "Sat, 5 Dec 2026 11:00:00 GMT",
       "sentiment": 0.415
+    },
+    {
+      "title": "Nvidia scandal places Trump's inner circle under bipartisan scrutiny",
+      "link": "https://www.latimes.com/politics/story/2026-12-05/nvidia-scandal-places-trumps-inner-circle-under-bipartisan-scrutiny",
+      "published": "Sat, 5 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.041666666666666664
     },
     {
       "title": "President Trump renames San Bernardino National Forest after John Wayne",
@@ -451,10 +463,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
-      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
+      "title": "Trump's DOJ touted this election fraud arrest as 'first of many.' Then the case fizzled",
+      "link": "https://www.latimes.com/california/story/2026-11-25/la-election-fraud-case-darwin-rivera-flores",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.3333333333333333
+      "sentiment": 0.09999999999999999
     },
     {
       "title": "This veteran TV journalist could go to jail unless she gives up a confidential source",
@@ -463,10 +475,10 @@
       "sentiment": -0.05
     },
     {
-      "title": "Trump's DOJ touted this election fraud arrest as 'first of many.' Then the case fizzled",
-      "link": "https://www.latimes.com/california/story/2026-11-25/la-election-fraud-case-darwin-rivera-flores",
+      "title": "Mail delays at ICE detention centers leave immigrants missing appeals, facing deportation",
+      "link": "https://www.latimes.com/politics/story/2026-11-25/mail-delays-leave-ice-detainees-missing-appeals-facing-deportation",
       "published": "Wed, 25 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.09999999999999999
+      "sentiment": -0.3333333333333333
     },
     {
       "title": "Trump's Nvidia intervention raises questions about corporate impunity",
@@ -517,16 +529,16 @@
       "sentiment": -0.2
     },
     {
-      "title": "Barabak: A blue Texas is a monumental shift. That's already reshaping the 2028 presidential race",
-      "link": "https://www.latimes.com/politics/story/2026-11-22/2028-presidential-race-political-map-texas-earthquake",
-      "published": "Sun, 22 Nov 2026 11:00:00 GMT",
-      "sentiment": 0.2916666666666667
-    },
-    {
       "title": "Buoyed by midterms, Democrats start looking to 2028",
       "link": "https://www.latimes.com/politics/story/2026-11-22/buoyed-by-midterms-democrats-start-looking-to-2028",
       "published": "Sun, 22 Nov 2026 11:00:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Barabak: A blue Texas is a monumental shift. That's already reshaping the 2028 presidential race",
+      "link": "https://www.latimes.com/politics/story/2026-11-22/2028-presidential-race-political-map-texas-earthquake",
+      "published": "Sun, 22 Nov 2026 11:00:00 GMT",
+      "sentiment": 0.2916666666666667
     },
     {
       "title": "Commentary: Despite RFK Jr.'s claim, Arabs do win awards. Getting a U.S. visa to receive their prize is harder",
@@ -575,18 +587,6 @@
       "link": "https://www.latimes.com/california/story/2026-11-19/california-subpoenas-nvidia-as-questions-about-ceo-affair-ai-chips-mount",
       "published": "Thu, 19 Nov 2026 23:04:44 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "DOJ taps L.A. prosecutor Essayli to help in federal probe of Mar-a-Lago raid",
-      "link": "https://www.latimes.com/politics/story/2026-11-19/doj-bill-essayli-mar-a-lago-raid-probe",
-      "published": "Thu, 19 Nov 2026 17:12:58 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Can prosecutors block Newsom's move to wipe out death sentences? It's unlikely, experts say",
-      "link": "https://www.latimes.com/california/story/2026-11-19/california-prosecutors-newsom-death-penalty-commutation-challenge",
-      "published": "Thu, 19 Nov 2026 11:00:00 GMT",
-      "sentiment": -0.075
     }
   ]
 }

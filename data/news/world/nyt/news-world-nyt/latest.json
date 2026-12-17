@@ -3,7 +3,7 @@
     {
       "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
       "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "published": "Thu, 17 Dec 2026 14:01:48 +0000",
+      "published": "Thu, 17 Dec 2026 17:53:11 +0000",
       "sentiment": 0.0
     },
     {
@@ -15,7 +15,7 @@
     {
       "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
       "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "published": "Thu, 17 Dec 2026 12:09:36 +0000",
+      "published": "Thu, 17 Dec 2026 17:17:26 +0000",
       "sentiment": 0.1
     },
     {
@@ -23,6 +23,24 @@
       "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
       "published": "Thu, 17 Dec 2026 15:03:19 +0000",
       "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+      "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+      "published": "Thu, 17 Dec 2026 17:34:05 +0000",
+      "sentiment": 0.049999999999999996
+    },
+    {
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+      "published": "Thu, 17 Dec 2026 17:33:46 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "published": "Thu, 17 Dec 2026 17:09:09 +0000",
+      "sentiment": 0.027777777777777776
     },
     {
       "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
@@ -45,7 +63,7 @@
     {
       "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
       "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-      "published": "Thu, 17 Dec 2026 10:08:23 +0000",
+      "published": "Thu, 17 Dec 2026 17:01:46 +0000",
       "sentiment": 0.0
     },
     {
@@ -65,24 +83,6 @@
       "link": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
       "published": "Wed, 16 Dec 2026 14:54:07 +0000",
       "sentiment": -0.04652777777777778
-    },
-    {
-      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
-      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
-      "published": "Thu, 17 Dec 2026 03:24:27 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-      "published": "Wed, 16 Dec 2026 20:51:08 +0000",
-      "sentiment": -0.04166666666666666
-    },
-    {
-      "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
-      "published": "Wed, 16 Dec 2026 10:11:10 +0000",
-      "sentiment": 0.0
     },
     {
       "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
@@ -117,7 +117,7 @@
     {
       "title": "Witnessing a Russia-Ukraine Prisoner Swap",
       "link": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-      "published": "Thu, 17 Dec 2026 03:04:41 +0000",
+      "published": "Thu, 17 Dec 2026 17:02:13 +0000",
       "sentiment": -0.03333333333333333
     },
     {
@@ -143,6 +143,12 @@
       "link": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
       "published": "Wed, 16 Dec 2026 19:45:25 +0000",
       "sentiment": 0.1271103896103896
+    },
+    {
+      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "link": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "published": "Wed, 16 Dec 2026 20:51:08 +0000",
+      "sentiment": -0.04166666666666666
     },
     {
       "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
@@ -187,10 +193,22 @@
       "sentiment": 0.05
     },
     {
+      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "published": "Thu, 17 Dec 2026 03:24:27 +0000",
+      "sentiment": -0.1
+    },
+    {
       "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
       "link": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
       "published": "Wed, 16 Dec 2026 11:21:08 +0000",
       "sentiment": 0.008333333333333331
+    },
+    {
+      "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+      "published": "Wed, 16 Dec 2026 10:11:10 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
@@ -329,18 +347,6 @@
       "link": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
       "published": "Thu, 17 Dec 2026 03:24:22 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Japan’s Leader Seeks to Talk Defense With Trump",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
-      "published": "Mon, 14 Dec 2026 15:58:08 +0000",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
-      "published": "Mon, 14 Dec 2026 15:54:59 +0000",
-      "sentiment": 0.1375
     }
   ]
 }

@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "Senate calling Scott Bessent, US Trade Rep Jamieson Greer to testify after Lutnick points finger over China chip access",
+      "link": "https://nypost.com/2026/12/17/us-news/senate-calling-scott-bessent-us-trade-rep-jamieson-greer-to-testify-after-lutnick-testimony/",
+      "published": "Thu, 17 Dec 2026 13:28:12 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "House passes ban on Chinese cars until 2042, sending bill to Trump",
+      "link": "https://nypost.com/2026/12/17/business/house-votes-to-approve-chinese-car-ban-sending-bill-to-trump/",
+      "published": "Thu, 17 Dec 2026 13:10:00 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "AG Todd Blanche claims no knowledge of Alice Huang indictment, despite Lutnick claim",
+      "link": "https://nypost.com/2026/12/17/us-news/ag-todd-blanche-claims-no-knowledge-of-alice-huang-indictment-despite-lutnick-claim/",
+      "published": "Thu, 17 Dec 2026 13:07:55 -0500",
+      "sentiment": -0.0625
+    },
+    {
+      "title": "Scott Bessent ‘wrong’ to blame me for China’s AI chip smuggling, Howard Lutnick says in defiant Senate testimony",
+      "link": "https://nypost.com/2026/12/17/us-news/howard-lutnick-scott-bessent-wrong-to-blame-me-for-chinas-ai-chip-smuggling/",
+      "published": "Thu, 17 Dec 2026 12:01:38 -0500",
+      "sentiment": -0.25
+    },
+    {
       "title": "House overwhelmingly votes to override Trump veto of Epstein files bill",
       "link": "https://nypost.com/2026/12/17/us-news/house-overwhelmingly-votes-to-override-trump-veto-of-epstein-files-bill/",
       "published": "Thu, 17 Dec 2026 10:55:29 -0500",
@@ -13,10 +37,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Kamala Harris deals another blow to Gavin Newsom’s presidential dream in new interview: ‘Actively thinking’",
+      "title": "Delusional Kamala Harris ‘actively thinking’ about 2028 bid — despite horrendous polling",
       "link": "https://nypost.com/2026/12/17/us-news/kamala-harris-actively-thinking-about-third-presidential-run-in-2028/",
       "published": "Thu, 17 Dec 2026 10:25:55 -0500",
-      "sentiment": 0.019949494949494953
+      "sentiment": -0.0033333333333333327
     },
     {
       "title": "Jensen Huang’s Chinese mistress, reported spy, to be indicted ‘very soon,’ Lutnick claims during House grilling",
@@ -89,30 +113,6 @@
       "link": "https://nypost.com/2026/12/16/business/wall-street-is-scrambling-to-influence-lawmakers-as-nvidia-saga-unwinds-on-capitol-hill-sources/",
       "published": "Wed, 16 Dec 2026 17:57:04 -0500",
       "sentiment": 0.03125
-    },
-    {
-      "title": "Ohio secretary of state demands resignation of local board over uncounted ballots that flipped legislative seat",
-      "link": "https://nypost.com/2026/12/16/us-news/ohio-secretary-of-state-demands-resignation-of-local-board-over-mishandling-of-race/",
-      "published": "Wed, 16 Dec 2026 17:13:40 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump-pardoned Dem Rep. Henry Cuellar faces censure, $600K-plus fine over foreign payments to wife",
-      "link": "https://nypost.com/2026/12/16/us-news/trump-pardoned-dem-rep-henry-cuellar-faces-censure-600k-plus-fine-over-foreign-payments-to-wife/",
-      "published": "Wed, 16 Dec 2026 15:38:47 -0500",
-      "sentiment": -0.036111111111111115
-    },
-    {
-      "title": "Houston sued by DOJ after mayor’s order limiting police cooperation with ICE",
-      "link": "https://nypost.com/2026/12/16/us-news/houston-sued-by-doj-after-limiting-police-cooperation-with-ice/",
-      "published": "Wed, 16 Dec 2026 15:37:07 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Feds tear into California city after bringing in sweeping bans against ICE: ‘Unenforceable’",
-      "link": "https://nypost.com/2026/12/16/us-news/santa-ana-bans-ice-agents-from-city-owned-properties/",
-      "published": "Wed, 16 Dec 2026 15:13:41 -0500",
-      "sentiment": 0.0
     }
   ]
 }

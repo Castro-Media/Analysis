@@ -1,15 +1,33 @@
 {
   "entries": [
     {
+      "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+      "link": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-us-journalist-imprisoned-in-russia-joins-the-atlantic.html",
+      "published": "Thu, 17 Dec 2026 18:43:32 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "published": "Thu, 17 Dec 2026 18:03:34 +0000",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Senators Ask Nvidia’s Board and Others to Testify",
+      "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+      "published": "Thu, 17 Dec 2026 17:41:16 +0000",
+      "sentiment": 0.02500000000000001
+    },
+    {
       "title": "Congress Sends Bill Banning Chinese Cars to Trump",
       "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
-      "published": "Thu, 17 Dec 2026 16:25:06 +0000",
+      "published": "Thu, 17 Dec 2026 18:23:24 +0000",
       "sentiment": -0.075
     },
     {
       "title": "European Central Bank Raises Rates for Third Time This Year",
       "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
-      "published": "Thu, 17 Dec 2026 14:55:35 +0000",
+      "published": "Thu, 17 Dec 2026 14:55:36 +0000",
       "sentiment": 0.037083333333333336
     },
     {
@@ -63,7 +81,7 @@
     {
       "title": "How to Fly Safely With Lithium-Ion Batteries",
       "link": "https://www.nytimes.com/2026/12/17/travel/lithium-ion-batteries-airplane-flights-travel.html",
-      "published": "Thu, 17 Dec 2026 10:00:57 +0000",
+      "published": "Thu, 17 Dec 2026 17:54:36 +0000",
       "sentiment": 0.54375
     },
     {
@@ -91,9 +109,9 @@
       "sentiment": 0.03333333333333333
     },
     {
-      "title": "Resy Says it Has Resolved Outage That Left Restaurants and Diners in Limbo",
+      "title": "Resy Says It Has Resolved Outage That Left Restaurants and Diners in Limbo",
       "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "published": "Thu, 17 Dec 2026 16:03:38 +0000",
+      "published": "Thu, 17 Dec 2026 16:59:15 +0000",
       "sentiment": 0.0
     },
     {
@@ -159,7 +177,7 @@
     {
       "title": "How Nvidia’s Chips Transformed A.I. Technology",
       "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
-      "published": "Wed, 16 Dec 2026 10:06:29 +0000",
+      "published": "Thu, 17 Dec 2026 17:13:49 +0000",
       "sentiment": -0.022159090909090906
     },
     {
@@ -281,24 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
       "published": "Wed, 16 Dec 2026 15:16:24 +0000",
       "sentiment": -0.14166666666666666
-    },
-    {
-      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
-      "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
-      "published": "Tue, 15 Dec 2026 03:32:34 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "States Sue Federal Regulator Over New Prediction Market Rule",
-      "link": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
-      "published": "Tue, 15 Dec 2026 02:31:28 +0000",
-      "sentiment": 0.12878787878787878
-    },
-    {
-      "title": "China Wants to Encourage Spending, but Consumers Are Holding Back",
-      "link": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
-      "published": "Tue, 15 Dec 2026 02:28:49 +0000",
-      "sentiment": 0.1
     }
   ]
 }

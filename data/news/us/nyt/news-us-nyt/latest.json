@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "title": "Trump Fires Tammy Bruce as Deputy U.N. Ambassador",
+      "link": "https://www.nytimes.com/2026/12/17/us/trump-fires-deputy-un-ambassador-tammy-bruce.html",
+      "published": "Thu, 17 Dec 2026 18:42:29 +0000",
+      "sentiment": 0.08333333333333334
+    },
+    {
+      "title": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+      "published": "Thu, 17 Dec 2026 18:37:05 +0000",
+      "sentiment": 0.18106060606060606
+    },
+    {
+      "title": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
+      "link": "https://www.nytimes.com/2026/12/17/us/assisted-living-home-fire-manslaughter-charges.html",
+      "published": "Thu, 17 Dec 2026 17:39:11 +0000",
+      "sentiment": -0.22999999999999998
+    },
+    {
+      "title": "Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
+      "published": "Thu, 17 Dec 2026 17:36:25 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Christmas at the Supreme Court Has Not Always Been Merry",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-docket-supreme-court-christmas.html",
+      "published": "Thu, 17 Dec 2026 17:08:17 +0000",
+      "sentiment": 0.7
+    },
+    {
+      "title": "Learjet That Crashed in Florida Plunged at 50,000 Feet a Minute, Investigators Say",
+      "link": "https://www.nytimes.com/2026/12/17/us/learjet-plane-crash-florida-ntsb-report.html",
+      "published": "Thu, 17 Dec 2026 18:22:00 +0000",
+      "sentiment": 0.1
+    },
+    {
       "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
       "published": "Thu, 17 Dec 2026 16:18:47 +0000",
@@ -9,7 +45,7 @@
     {
       "title": "Immigration in Outright Decline, for First Time Since 1930s",
       "link": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
-      "published": "Thu, 17 Dec 2026 16:24:41 +0000",
+      "published": "Thu, 17 Dec 2026 18:18:23 +0000",
       "sentiment": 0.1875
     },
     {
@@ -27,13 +63,13 @@
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2026/12/17/us/trump-epstein-files-bill-veto/heres-the-latest",
-      "published": "Thu, 17 Dec 2026 16:05:50 +0000",
+      "published": "Thu, 17 Dec 2026 18:45:43 +0000",
       "sentiment": 0.5
     },
     {
       "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "published": "Thu, 17 Dec 2026 16:04:51 +0000",
+      "published": "Thu, 17 Dec 2026 17:43:15 +0000",
       "sentiment": 0.25
     },
     {
@@ -93,7 +129,7 @@
     {
       "title": "National Park Service Allows Visitors to Bring Guns Into Public Facilities",
       "link": "https://www.nytimes.com/2026/12/16/us/national-parks-facilities-firearms.html",
-      "published": "Thu, 17 Dec 2026 03:35:06 +0000",
+      "published": "Thu, 17 Dec 2026 03:35:07 +0000",
       "sentiment": 0.14727272727272728
     },
     {
@@ -143,36 +179,6 @@
       "link": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
       "published": "Wed, 16 Dec 2026 21:14:11 +0000",
       "sentiment": -0.2
-    },
-    {
-      "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
-      "link": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
-      "published": "Wed, 16 Dec 2026 22:28:12 +0000",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Justice Department Sues Houston Over Limits on ICE Cooperation",
-      "link": "https://www.nytimes.com/2026/12/16/us/doj-lawsuit-houston-ice-cooperation-restrictions.html",
-      "published": "Wed, 16 Dec 2026 21:34:01 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
-      "link": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
-      "published": "Wed, 16 Dec 2026 20:39:23 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
-      "published": "Thu, 17 Dec 2026 02:25:04 +0000",
-      "sentiment": 0.09523809523809523
-    },
-    {
-      "title": "Why the Agent Who Shot Alex Pretti Was Charged With Murder",
-      "link": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html",
-      "published": "Wed, 16 Dec 2026 21:26:03 +0000",
-      "sentiment": 0.0
     }
   ]
 }
