@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 09:58:07 GMT",
+      "title": "Stock Market Today: Nasdaq Futures Jump on Tech Optimism",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 09:48:10 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "The Search for Value in the Stock Market Has Become Really Weird",
+      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.1
+    },
+    {
+      "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+      "link": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.25
     },
     {
       "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
@@ -28,18 +40,6 @@
       "title": "The Dollar Is On an AI-Fueled Bull Run",
       "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 17:55:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-      "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 17:08:00 GMT",
-      "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge",
-      "link": "https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 16:46:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -103,6 +103,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Global M&A Value Surges to $5.6 Trillion in 2026, Driven by AI Megadeals",
+      "link": "https://www.wsj.com/finance/investing/global-m-a-value-surges-to-5-6-trillion-in-2026-driven-by-ai-megadeals-2da8f7ce?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:05:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 09:46:00 GMT",
@@ -125,12 +131,6 @@
       "link": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 08:16:00 GMT",
       "sentiment": 0.4583333333333333
-    },
-    {
-      "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
-      "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 07:45:00 GMT",
-      "sentiment": 0.04727272727272727
     },
     {
       "title": "U.S. Stock Futures Rise, Putting Major Indexes Back on Course for 2026 Gains",
@@ -199,10 +199,22 @@
       "sentiment": 0.0
     },
     {
+      "title": "Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-is-headed-for-its-weakest-year-since-2013-heres-what-could-turn-it-around-fd4f9e9d?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.07500000000000001
+    },
+    {
       "title": "Oil Prices to Trend Lower as Supplies Grow",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 09:45:00 GMT",
       "sentiment": -0.1
+    },
+    {
+      "title": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project",
+      "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 07:45:00 GMT",
+      "sentiment": 0.04727272727272727
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
@@ -217,22 +229,10 @@
       "sentiment": 0.2
     },
     {
-      "title": "Crude Futures Rebound on Middle East Risks, U.S. Inventory Draw",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 20:55:00 GMT",
-      "sentiment": -0.11249999999999999
-    },
-    {
-      "title": "Gold Futures Fall As U.S. Dollar Gains, Yields Tick Up",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 19:14:00 GMT",
-      "sentiment": 0.22999999999999998
-    },
-    {
-      "title": "BOE Rate-Rise Expectations Could Support Sterling in Near Term",
+      "title": "Potential BOE Rate Hike Could Provide Limited Support to Sterling",
       "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 07:58:00 GMT",
-      "sentiment": 0.35
+      "published": "Thu, 17 Dec 2026 10:28:00 GMT",
+      "sentiment": 0.1142857142857143
     },
     {
       "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
@@ -259,6 +259,12 @@
       "sentiment": 0.07272727272727272
     },
     {
+      "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+      "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 17:08:00 GMT",
+      "sentiment": -0.16666666666666666
+    },
+    {
       "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
       "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 11:46:00 GMT",
@@ -283,9 +289,9 @@
       "sentiment": 0.11111111111111112
     },
     {
-      "title": "Wall Street Is Searching for Allies in the Changing Mix of the Democratic Party",
-      "link": "https://www.wsj.com/politics/policy/wall-street-is-searching-for-allies-in-the-changing-mix-of-the-democratic-party-93430306?mod=rss_markets_main",
-      "published": "Wed, 09 Dec 2026 02:00:00 GMT",
+      "title": "iHeartMedia Taps Restructuring Advisers as Its Debt Prices Plunge",
+      "link": "https://www.wsj.com/pro/bankruptcy/iheartmedia-taps-restructuring-advisers-as-its-debt-prices-plunge-d87d4add?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 16:46:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/investing/the-wild-bets-feeding-the-stock-market-frenzy-96c0685c?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 16:00:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "More Americans Are Raiding 401(k) Piggy Banks",
-      "link": "https://www.wsj.com/finance/investing/more-americans-are-raiding-401-k-piggy-banks-95061655?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 11:29:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Oracle Sits on an AI Knife-Edge",

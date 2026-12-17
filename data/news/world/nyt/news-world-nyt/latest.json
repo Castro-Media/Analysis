@@ -1,16 +1,34 @@
 {
   "entries": [
     {
-      "title": "Andy Burnham Lays Out 10 Year Plan for UK",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
-      "published": "Thu, 17 Dec 2026 09:35:02 +0000",
+      "title": "Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms",
+      "link": "https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html",
+      "published": "Thu, 17 Dec 2026 10:03:49 +0000",
+      "sentiment": -0.15555555555555556
+    },
+    {
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "published": "Thu, 17 Dec 2026 10:03:22 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+      "published": "Thu, 17 Dec 2026 10:08:23 +0000",
       "sentiment": 0.0
     },
     {
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "published": "Thu, 17 Dec 2026 09:44:20 +0000",
+      "published": "Thu, 17 Dec 2026 09:59:35 +0000",
       "sentiment": 0.0625
+    },
+    {
+      "title": "Andy Burnham Lays Out 10 Year Plan for UK",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-10-year-plan-uk.html",
+      "published": "Thu, 17 Dec 2026 10:03:07 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
@@ -67,22 +85,22 @@
       "sentiment": 0.012121212121212116
     },
     {
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "published": "Wed, 16 Dec 2026 23:18:04 +0000",
-      "sentiment": 0.05
+      "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+      "link": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+      "published": "Thu, 17 Dec 2026 10:04:18 +0000",
+      "sentiment": -0.012499999999999997
     },
     {
-      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-      "published": "Wed, 16 Dec 2026 14:44:03 +0000",
-      "sentiment": 0.06818181818181818
+      "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+      "link": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
+      "published": "Thu, 17 Dec 2026 10:02:32 +0000",
+      "sentiment": 0.004166666666666666
     },
     {
-      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-      "published": "Tue, 15 Dec 2026 16:29:07 +0000",
-      "sentiment": 0.06666666666666668
+      "title": "How the Ebola Response Collapsed in This Congolese Town",
+      "link": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
+      "published": "Thu, 17 Dec 2026 10:10:42 +0000",
+      "sentiment": 0.08727272727272728
     },
     {
       "title": "Iran War Pushed Global Coal Use to a Record High",
@@ -121,6 +139,12 @@
       "sentiment": 0.325
     },
     {
+      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "published": "Wed, 16 Dec 2026 14:44:03 +0000",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
       "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
       "published": "Wed, 16 Dec 2026 18:34:08 +0000",
@@ -137,6 +161,12 @@
       "link": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
       "published": "Thu, 17 Dec 2026 05:01:57 +0000",
       "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "published": "Wed, 16 Dec 2026 23:18:04 +0000",
+      "sentiment": 0.05
     },
     {
       "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
@@ -235,6 +265,12 @@
       "sentiment": -0.2333333333333333
     },
     {
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "link": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "published": "Tue, 15 Dec 2026 16:29:07 +0000",
+      "sentiment": 0.06666666666666668
+    },
+    {
       "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
       "link": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
       "published": "Tue, 15 Dec 2026 10:00:52 +0000",
@@ -305,42 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
       "published": "Mon, 14 Dec 2026 19:07:41 +0000",
       "sentiment": 0.41666666666666663
-    },
-    {
-      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-      "published": "Mon, 14 Dec 2026 10:24:59 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "published": "Tue, 15 Dec 2026 00:22:51 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-      "link": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-      "published": "Mon, 14 Dec 2026 15:53:19 +0000",
-      "sentiment": -0.3125
-    },
-    {
-      "title": "Born Into Yemen’s War",
-      "link": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-      "published": "Mon, 14 Dec 2026 11:29:13 +0000",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
-      "link": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
-      "published": "Mon, 14 Dec 2026 19:59:00 +0000",
-      "sentiment": 0.05
-    },
-    {
-      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
-      "link": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
-      "published": "Wed, 16 Dec 2026 16:08:29 +0000",
-      "sentiment": 0.2215909090909091
     }
   ]
 }
