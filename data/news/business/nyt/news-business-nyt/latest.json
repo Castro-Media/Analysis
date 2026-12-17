@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "published": "Thu, 17 Dec 2026 16:25:06 +0000",
+      "sentiment": -0.075
+    },
+    {
       "title": "European Central Bank Raises Rates for Third Time This Year",
       "link": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html",
       "published": "Thu, 17 Dec 2026 14:55:35 +0000",
@@ -15,7 +21,7 @@
     {
       "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
       "link": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-      "published": "Thu, 17 Dec 2026 11:45:05 +0000",
+      "published": "Thu, 17 Dec 2026 16:41:04 +0000",
       "sentiment": 0.3
     },
     {
@@ -85,10 +91,10 @@
       "sentiment": 0.03333333333333333
     },
     {
-      "title": "Restaurants and Diners Are Left in Limbo as Online Reservation System Goes Down",
+      "title": "Resy Says it Has Resolved Outage That Left Restaurants and Diners in Limbo",
       "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
-      "published": "Thu, 17 Dec 2026 13:30:16 +0000",
-      "sentiment": -0.018518518518518517
+      "published": "Thu, 17 Dec 2026 16:03:38 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "JPMorgan Closed Trump’s Accounts Over Jan. 6 Riot, Records Suggest, but Didn’t Break Law",
@@ -111,7 +117,7 @@
     {
       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "published": "Wed, 16 Dec 2026 20:56:02 +0000",
+      "published": "Thu, 17 Dec 2026 16:08:49 +0000",
       "sentiment": -0.6
     },
     {
@@ -293,12 +299,6 @@
       "link": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
       "published": "Tue, 15 Dec 2026 02:28:49 +0000",
       "sentiment": 0.1
-    },
-    {
-      "title": "The Internet Is Losing Its Mind Over This Bucket",
-      "link": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
-      "published": "Mon, 14 Dec 2026 23:35:46 +0000",
-      "sentiment": 0.016666666666666666
     }
   ]
 }

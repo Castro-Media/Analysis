@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Republican Senator accuses Lutnick of hurting Trump, U.S. by not stopping Nvidia chip smuggling",
+      "title": "Lutnick complains of 'unfair' treatment as U.S. senators grill him on Nvidia chip smuggling",
       "link": "https://www.cbc.ca/news/world/livestory/howard-lutnick-testifying-before-congress-nvidia-scandal-9.7464667?cmp=rss",
       "published": "Mon, 09 Nov 2026 08:48:50 EST",
-      "sentiment": 0.0
+      "sentiment": -0.5
+    },
+    {
+      "title": "House of Representatives overrides Trump veto on new Epstein bill",
+      "link": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss",
+      "published": "Thu, 17 Dec 2026 11:42:54 EST",
+      "sentiment": 0.08181818181818182
     },
     {
       "title": "U.K. will abolish Parliament's unelected 700-year-old House of Lords: prime minister",
@@ -113,12 +119,6 @@
       "link": "https://www.cbc.ca/news/world/belarus-russia-ukraine-swap-day2-witkoff-kushner-9.7463475?cmp=rss",
       "published": "Wed, 16 Dec 2026 08:16:12 EST",
       "sentiment": 0.05714285714285714
-    },
-    {
-      "title": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs",
-      "link": "https://www.cbc.ca/news/investigates/cross-border-pharmacy-arrests-9.7462312?cmp=rss",
-      "published": "Wed, 16 Dec 2026 04:00:00 EST",
-      "sentiment": 0.007936507936507933
     }
   ]
 }
