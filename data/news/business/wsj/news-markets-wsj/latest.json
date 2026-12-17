@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Jumps More Than 3% on Tech Optimism",
+      "title": "Stock Market Today: Nasdaq Jumps Almost 4% on Tech Optimism",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 09:48:10 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.0
     },
     {
       "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
@@ -73,6 +73,12 @@
       "sentiment": 0.125
     },
     {
+      "title": "Canada’s Bank Regulator Maintains Capital Buffer for Country’s Big Banks",
+      "link": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 16:53:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
       "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
       "published": "Mon, 14 Dec 2026 18:42:00 GMT",
@@ -97,13 +103,25 @@
       "sentiment": -0.09166666666666667
     },
     {
-      "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
-      "link": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416?mod=rss_markets_main",
-      "published": "Mon, 07 Dec 2026 10:00:00 GMT",
-      "sentiment": 0.0
+      "title": "Comex Gold Settles 2.67% Higher at $3714.30",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 18:44:00 GMT",
+      "sentiment": 0.21250000000000002
     },
     {
-      "title": "Micron to Invest $25B in Advanced Packing Site in New York",
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 17:25:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 17:24:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Micron to Invest $25 Billion in Advanced Packing Site in New York",
       "link": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 14:57:00 GMT",
       "sentiment": 0.2681818181818182
@@ -113,24 +131,6 @@
       "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 14:34:00 GMT",
       "sentiment": 0.275
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-18973d90?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 12:37:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-beb50e62?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 12:30:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 12:15:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "European Indexes Open Higher on Tech Rebound",
@@ -199,6 +199,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "Canada Producer Prices Drop 2.9% in November",
       "link": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 14:34:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/economy/u-s-import-prices-increased-in-november-c95cd72d?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 14:02:00 GMT",
       "sentiment": 0.19999999999999998
-    },
-    {
-      "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 12:19:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Gold Is Headed for Its Weakest Year Since 2013. Here’s What Could Turn It Around",

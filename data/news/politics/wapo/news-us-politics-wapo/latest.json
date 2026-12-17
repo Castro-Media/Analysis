@@ -1,9 +1,27 @@
 {
   "entries": [
     {
+      "title": "Democrats question DOJ’s use of antitrust lawyers on immigration cases",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/17/democrats-question-dojs-use-antitrust-lawyers-immigration-cases/",
+      "published": "Thu, 17 Dec 2026 18:31:36 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Harris warns Democrats against complacency after Republican rout",
+      "link": "https://www.washingtonpost.com/politics/2026/12/17/harris-warns-democrats-against-complacency-after-republican-rout/",
+      "published": "Thu, 17 Dec 2026 18:26:02 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE",
+      "link": "https://www.washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice/",
+      "published": "Thu, 17 Dec 2026 17:25:00 +0000",
+      "sentiment": 0.1715909090909091
+    },
+    {
       "title": "House votes to override Trump’s veto of Epstein bill in stunning rebuke",
       "link": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
-      "published": "Thu, 17 Dec 2026 16:41:21 +0000",
+      "published": "Thu, 17 Dec 2026 16:56:55 +0000",
       "sentiment": 0.16666666666666666
     },
     {
@@ -49,16 +67,16 @@
       "sentiment": 0.4
     },
     {
-      "title": "Maduro returns to court seeking to derail U.S. prosecution",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
-      "published": "Thu, 17 Dec 2026 10:00:00 +0000",
-      "sentiment": -0.125
-    },
-    {
       "title": "It reads like a Trump Truth Social post. It’s a Justice Dept. court filing.",
       "link": "https://www.washingtonpost.com/national-security/2026/12/17/trash-island-fake-justice-dept-filings-increasingly-sound-like-trump/",
       "published": "Thu, 17 Dec 2026 10:00:00 +0000",
       "sentiment": 0.02777777777777778
+    },
+    {
+      "title": "Maduro returns to court seeking to derail U.S. prosecution",
+      "link": "https://www.washingtonpost.com/national-security/2026/12/17/maduro-returns-court-seeking-derail-us-prosecution/",
+      "published": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "sentiment": -0.125
     },
     {
       "title": "Read Trump’s message vetoing bill to release more Epstein files",
@@ -169,16 +187,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Sen.-elect Talarico revives an old debate: Was Jesus an immigrant?",
-      "link": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/",
-      "published": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "sentiment": 0.19285714285714284
-    },
-    {
       "title": "Netanyahu is gone, but Democrats are still divided over Israel",
       "link": "https://www.washingtonpost.com/politics/2026/12/16/netanyahu-is-gone-democrats-are-still-divided-over-israel/",
       "published": "Wed, 16 Dec 2026 10:00:00 +0000",
       "sentiment": 0.1340909090909091
+    },
+    {
+      "title": "Sen.-elect Talarico revives an old debate: Was Jesus an immigrant?",
+      "link": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant/",
+      "published": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "sentiment": 0.19285714285714284
     },
     {
       "title": "Most Republicans still want GOP to follow Trump’s lead, even after midterm defeat",
@@ -257,48 +275,6 @@
       "link": "https://www.washingtonpost.com/politics/2026/12/15/5-questions-that-will-shape-2028-democratic-field/",
       "published": "Tue, 15 Dec 2026 19:20:04 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Progressive youth voter group founded by Tom Steyer to close amid funding crunch",
-      "link": "https://www.washingtonpost.com/politics/2026/12/15/nextgen-america-youth-voter-pac-founded-by-tom-steyer-close-lack-funding/",
-      "published": "Tue, 15 Dec 2026 18:48:34 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump talks up this G-20 while pondering the end of his term",
-      "link": "https://www.washingtonpost.com/politics/2026/12/15/g-20-meeting-trump-has-final-years-his-presidency-mind/",
-      "published": "Tue, 15 Dec 2026 18:43:50 +0000",
-      "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Johnson says goodbye as House speaker amid hints he may not complete next term",
-      "link": "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/",
-      "published": "Tue, 15 Dec 2026 18:10:31 +0000",
-      "sentiment": -0.18333333333333335
-    },
-    {
-      "title": "Incoming progressive House freshmen say they now back Jeffries for speaker",
-      "link": "https://www.washingtonpost.com/politics/2026/12/15/incoming-progressive-house-freshmen-say-they-now-back-jeffries-speaker/",
-      "published": "Tue, 15 Dec 2026 17:49:07 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Trump to sit for January deposition in BBC defamation case",
-      "link": "https://www.washingtonpost.com/business/2026/12/15/trump-sit-deposition-bbc-defamation-case-january/",
-      "published": "Tue, 15 Dec 2026 17:39:56 +0000",
-      "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "Not even Trump can keep Armenia’s extremely online leader from posting",
-      "link": "https://www.washingtonpost.com/politics/2026/12/15/armenian-leader-documents-g20-social-media/",
-      "published": "Tue, 15 Dec 2026 17:18:22 +0000",
-      "sentiment": -0.125
-    },
-    {
-      "title": "How Trump’s sweeping changes are remaking Washington",
-      "link": "https://www.washingtonpost.com/politics/interactive/2026/09/29/how-trumps-sweeping-changes-are-remaking-washington/",
-      "published": "Tue, 15 Dec 2026 17:06:36 +0000",
-      "sentiment": 0.13333333333333333
     }
   ]
 }
