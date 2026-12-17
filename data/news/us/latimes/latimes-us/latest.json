@@ -1,21 +1,9 @@
 {
   "entries": [
     {
-      "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
-      "link": "https://www.latimes.com/california/story/2026-12-17/orange-countys-long-delayed-much-maligned-rail-line-set-to-open-will-anyone-ride-it",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05
-    },
-    {
-      "title": "UCLA vice-chancellor likely threw objects, intimidated staff, report says. She denies claims",
-      "link": "https://www.latimes.com/california/story/2026-12-17/ucla-vice-chancellor-uc-policy-violations-investigation",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "'Death Row Inc.': How a condemned Mexican Mafia member used phones to grow his empire",
-      "link": "https://www.latimes.com/california/story/2026-12-17/mexican-mafia-member-ronnie-ayala-smuggled-phones",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "title": "Lopez: Kill the gas tax and charge drivers by the mile? Here's why I've got problems with that",
+      "link": "https://www.latimes.com/california/story/2026-12-17/kill-gas-tax-charge-drivers-by-mile-heres-why-ive-got-problems-with-that",
+      "published": "Thu, 17 Dec 2026 13:00:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -31,10 +19,28 @@
       "sentiment": 0.0
     },
     {
+      "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
+      "link": "https://www.latimes.com/california/story/2026-12-17/orange-countys-long-delayed-much-maligned-rail-line-set-to-open-will-anyone-ride-it",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05
+    },
+    {
+      "title": "'Death Row Inc.': How a condemned Mexican Mafia member used phones to grow his empire",
+      "link": "https://www.latimes.com/california/story/2026-12-17/mexican-mafia-member-ronnie-ayala-smuggled-phones",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
       "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
       "sentiment": 0.17777777777777778
+    },
+    {
+      "title": "UCLA vice-chancellor likely threw objects, intimidated staff, report says. She denies claims",
+      "link": "https://www.latimes.com/california/story/2026-12-17/ucla-vice-chancellor-uc-policy-violations-investigation",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "An O.C. sheriff's deputy shot her fiancée nine times. She said it was a tragic mistake",
@@ -109,10 +115,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
+      "sentiment": 0.3
     },
     {
       "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
@@ -121,16 +127,10 @@
       "sentiment": -0.5
     },
     {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
-      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.11607142857142856
+      "sentiment": 0.15000000000000002
     },
     {
       "title": "Calling the Shots: Smuggled phones in California state prisons",
@@ -139,16 +139,22 @@
       "sentiment": -0.3
     },
     {
-      "title": "What's next for California's death penalty? High court leaves Newsom few moves",
-      "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
+      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
+      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.024
+      "sentiment": -0.11607142857142856
     },
     {
       "title": "He bumped into one of LAPD's top cops — then faced a legal battle",
       "link": "https://www.latimes.com/california/story/2026-12-16/aidan-louie-german-hurtado-lapd-hallway-incident",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.2333333333333333
+    },
+    {
+      "title": "What's next for California's death penalty? High court leaves Newsom few moves",
+      "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.024
     },
     {
       "title": "L.A.'s beloved Last Bookstore says it's running out of money, asks for help to avoid closure",
@@ -217,30 +223,6 @@
       "sentiment": 0.15
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
-    },
-    {
-      "title": "Top attorney parts ways with Los Angeles police union without explanation",
-      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
-      "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1285714285714286
-    },
-    {
       "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
       "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -251,6 +233,30 @@
       "link": "https://www.latimes.com/california/story/2026-12-15/new-war-on-christmas-covering-your-car-with-thousands-of-holiday-lights",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": -0.12121212121212122
+    },
+    {
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15
+    },
+    {
+      "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
+      "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1285714285714286
+    },
+    {
+      "title": "Top attorney parts ways with Los Angeles police union without explanation",
+      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.055
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -343,16 +349,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
-      "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
-      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.024999999999999994
-    },
-    {
       "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
       "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
       "published": "Mon, 14 Dec 2026 11:00:00 GMT",
       "sentiment": 0.375
+    },
+    {
+      "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
+      "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.024999999999999994
     },
     {
       "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
@@ -445,24 +451,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
-    },
-    {
-      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
-      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1125
-    },
-    {
-      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
-      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.125
-    },
-    {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
       "link": "https://www.latimes.com/politics/story/2026-12-12/she-nearly-died-in-ice-detention-after-taking-unknown-pill-her-family-wants-answers",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -479,6 +467,24 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/california-flu-cases-early",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": -0.209375
+    },
+    {
+      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
+      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.1125
+    },
+    {
+      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
+      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
+      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
+      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.05803571428571429
     },
     {
       "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
@@ -551,12 +557,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-11/supreme-court-trump-administration-us-attorneys-case",
       "published": "Fri, 11 Dec 2026 21:16:27 GMT",
       "sentiment": 0.4125
-    },
-    {
-      "title": "L.A. rally planned for immigrant chef who was fatally attacked on NYC subway",
-      "link": "https://www.latimes.com/california/story/2026-12-11/la-rally-planned-for-immigrant-chef-who-was-slain-on-nyc-subway",
-      "published": "Fri, 11 Dec 2026 20:30:44 GMT",
-      "sentiment": 0.0
     }
   ]
 }
