@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Judge tosses discrimination lawsuit from ex-D.A. Gascón's chief of staff",
+      "link": "https://www.latimes.com/california/story/2026-12-18/tiffiny-blacknell-discrimination-lawsuit-george-gascon-chief-of-staff",
+      "published": "Fri, 18 Dec 2026 22:23:22 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "U.S. threatens to 'hunt down' protesters who projected image of hanging ICE agent",
+      "link": "https://www.latimes.com/california/story/2026-12-18/u-s-threatens-to-hunt-down-protesters-who-projected-image-of-hanging-ice-agent",
+      "published": "Fri, 18 Dec 2026 22:00:28 GMT",
+      "sentiment": -0.15555555555555556
+    },
+    {
+      "title": "Olivia Kim Quinn's family plans lawsuit as more details emerge about fatal shooting",
+      "link": "https://www.latimes.com/california/story/2026-12-18/olivia-kim-quinns-family-plans-lawsuit-as-more-details-emerge-about-fatal-shooting",
+      "published": "Fri, 18 Dec 2026 21:50:47 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "'Claremont lost a true champion.' Beloved elementary school principal dies after being hit by car",
       "link": "https://www.latimes.com/california/story/2026-12-18/claremont-principal-amy-stanger-dies-after-being-hit-by-car",
       "published": "Fri, 18 Dec 2026 20:33:33 GMT",
@@ -58,7 +76,7 @@
       "title": "State confirms cancer cluster in Ladera Ranch affecting children and teens",
       "link": "https://www.latimes.com/california/story/2026-12-17/state-confirms-cancer-cluster-in-ladera-ranch-affecting-children-teens",
       "published": "Fri, 18 Dec 2026 01:02:48 GMT",
-      "sentiment": 0.18333333333333335
+      "sentiment": 0.19999999999999998
     },
     {
       "title": "Guess who made the first confirmed trek across L.A.'s new wildlife crossing",
@@ -139,16 +157,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
-      "link": "https://www.latimes.com/california/story/2026-12-17/orange-countys-long-delayed-much-maligned-rail-line-set-to-open-will-anyone-ride-it",
+      "title": "An obsolete dam in Ventura County is finally coming down",
+      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.05
-    },
-    {
-      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
-      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.17777777777777778
+      "sentiment": -0.1037037037037037
     },
     {
       "title": "UCLA vice chancellor likely threw objects, intimidated staff, report says. She denies claims",
@@ -163,10 +175,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "An obsolete dam in Ventura County is finally coming down",
-      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
+      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
+      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.1037037037037037
+      "sentiment": 0.17777777777777778
+    },
+    {
+      "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
+      "link": "https://www.latimes.com/california/story/2026-12-17/orange-countys-long-delayed-much-maligned-rail-line-set-to-open-will-anyone-ride-it",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.05
     },
     {
       "title": "An O.C. sheriff's deputy shot her fiancée nine times. She said it was a tragic mistake",
@@ -241,6 +259,36 @@
       "sentiment": 0.0
     },
     {
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15000000000000002
+    },
+    {
+      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
+      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.3
+    },
+    {
+      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
+      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.11607142857142856
+    },
+    {
+      "title": "What's next for California's death penalty? High court leaves Newsom few moves",
+      "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.024
+    },
+    {
       "title": "Calling the Shots: Smuggled phones in California state prisons",
       "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
@@ -251,36 +299,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-16/aidan-louie-german-hurtado-lapd-hallway-incident",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
-      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.11607142857142856
-    },
-    {
-      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
-      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
-    },
-    {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "What's next for California's death penalty? High court leaves Newsom few moves",
-      "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.024
     },
     {
       "title": "L.A.'s beloved Last Bookstore says it's running out of money, asks for help to avoid closure",
@@ -349,18 +367,6 @@
       "sentiment": 0.15
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
-    },
-    {
       "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
       "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -373,6 +379,12 @@
       "sentiment": -0.12121212121212122
     },
     {
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.055
+    },
+    {
       "title": "Top attorney parts ways with Los Angeles police union without explanation",
       "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -383,6 +395,12 @@
       "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1285714285714286
+    },
+    {
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -475,16 +493,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
-      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
-      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.375
-    },
-    {
       "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
       "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
       "published": "Mon, 14 Dec 2026 11:00:00 GMT",
       "sentiment": 0.024999999999999994
+    },
+    {
+      "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
+      "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.375
     },
     {
       "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
@@ -527,24 +545,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured",
       "published": "Sun, 13 Dec 2026 03:35:46 GMT",
       "sentiment": -0.10833333333333334
-    },
-    {
-      "title": "Floating house inspired by 'Up' drifts over Southern California",
-      "link": "https://www.latimes.com/california/story/2026-12-12/floating-house-inspired-by-up-drifts-over-southern-california",
-      "published": "Sun, 13 Dec 2026 02:54:02 GMT",
-      "sentiment": 0.1
-    },
-    {
-      "title": "L.A. Councilmember Traci Park named nonvoting caretaker of Mayor Nithya Raman's district",
-      "link": "https://www.latimes.com/california/story/2026-12-12/la-councilmember-park-named-non-voting-caretaker-of-mayor-elect-ramans-district",
-      "published": "Sun, 13 Dec 2026 00:00:13 GMT",
-      "sentiment": -0.15555555555555556
-    },
-    {
-      "title": "Wife of The Killers' Dave Keuning leaps from window with baby during Brentwood break-in",
-      "link": "https://www.latimes.com/california/story/2026-12-12/robbers-target-brentwood-home-of-killers-dave-keuning",
-      "published": "Sat, 12 Dec 2026 23:44:07 GMT",
-      "sentiment": -0.3
     }
   ]
 }
