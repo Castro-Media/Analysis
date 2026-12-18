@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Schumer Demands StubHub Reverse New Arbitration Rules",
+      "link": "https://www.wsj.com/business/chuck-schumer-stubhub-user-agreement-24a42c01?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
+      "link": "https://www.wsj.com/business/autos/gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-0266a69a?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 12:57:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 12:31:00 GMT",
+      "sentiment": 0.4166666666666667
+    },
+    {
       "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
       "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 10:30:00 GMT",
@@ -14,27 +32,9 @@
     },
     {
       "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
-      "link": "https://www.wsj.com/business/media/how-a-top-cnbc-anchor-wound-up-in-warren-buffetts-will-702e0c44?mod=pls_whats_news_us_business_f",
+      "link": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 01:00:00 GMT",
       "sentiment": 0.2986111111111111
-    },
-    {
-      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 23:21:00 GMT",
-      "sentiment": -0.04999999999999999
-    },
-    {
-      "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
-      "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 23:10:00 GMT",
-      "sentiment": 0.19318181818181818
-    },
-    {
-      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
-      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 22:19:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Akzo Nobel Narrows in on Private Equity for Unit Sale",
@@ -67,9 +67,21 @@
       "sentiment": 0.4583333333333333
     },
     {
+      "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
+      "link": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 12:54:00 GMT",
+      "sentiment": 0.3833333333333333
+    },
+    {
       "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
       "link": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 22:22:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 22:19:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -83,18 +95,6 @@
       "link": "https://www.wsj.com/business/retail/activist-investor-elliott-ramps-up-pressure-on-pepsico-ed3a50c0?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 20:47:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "General Mills Says It Still Has Work to Do Despite Slight Sales Improvement",
-      "link": "https://www.wsj.com/business/earnings/general-mills-logs-lower-sales-amid-ongoing-turnaround-cd197215?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 15:58:00 GMT",
-      "sentiment": 0.02828282828282828
-    },
-    {
-      "title": "CarMax Profit Gains as Turnaround Continues",
-      "link": "https://www.wsj.com/business/retail/carmax-profit-gains-as-turnaround-continues-3d23baf7?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 12:42:00 GMT",
-      "sentiment": 0.125
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -115,16 +115,16 @@
       "sentiment": 0.25
     },
     {
+      "title": "General Mills Says It Still Has Work to Do Despite Slight Sales Improvement",
+      "link": "https://www.wsj.com/business/earnings/general-mills-logs-lower-sales-amid-ongoing-turnaround-cd197215?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 15:58:00 GMT",
+      "sentiment": 0.02828282828282828
+    },
+    {
       "title": "Accenture Revenue Rises on Continued AI, Cybersecurity Demand",
       "link": "https://www.wsj.com/business/earnings/accenture-posts-higher-revenue-as-bookings-climb-a143cd9b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 15:32:00 GMT",
       "sentiment": 0.375
-    },
-    {
-      "title": "Currys Shares Plunge on Subdued Sales Growth Ahead of Festive Shopping Rush",
-      "link": "https://www.wsj.com/business/retail/currys-shares-plunge-on-subdued-sales-growth-ahead-of-festive-shopping-rush-8beea8f9?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 12:27:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
@@ -253,6 +253,12 @@
       "sentiment": 0.07878787878787878
     },
     {
+      "title": "Transforming Rolls-Royce’s Business Lines",
+      "link": "https://www.wsj.com/cfo-journal/transforming-rolls-royces-business-lines-0ac02151?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 11:57:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
       "link": "https://www.wsj.com/cfo-journal/companies-are-revising-price-forecasts-more-often-contributing-to-inflations-stickiness-55d8d7b5?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 12:08:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/business/the-lesson-a-new-ceo-learned-fending-off-a-takeover-bid-92905a2a?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 10:52:00 GMT",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Best Advice to Drive AI Adoption; Goldman Sets Deal Fee Record",
-      "link": "https://www.wsj.com/cfo-journal/best-advice-to-drive-ai-adoption-goldman-sets-deal-fee-record-643974e8?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 12:23:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz",
@@ -343,6 +343,12 @@
       "sentiment": -0.3666666666666667
     },
     {
+      "title": "CMA CGM Plans $1 Billion Port of L.A. Terminal Expansion",
+      "link": "https://www.wsj.com/logistics-report/cma-cgm-plans-1-billion-port-of-l-a-terminal-expansion-c80d034f?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 12:06:00 GMT",
+      "sentiment": 0.043181818181818175
+    },
+    {
       "title": "Shipping Giant CMA CGM Plans $1 Billion Upgrade at Port of Los Angeles",
       "link": "https://www.wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 20:00:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/canada-mexico-and-brazil-to-launch-trade-group-to-curb-dependence-on-u-s-c70a3d42?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 12:04:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-16061797?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 15 Dec 2026 22:02:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -439,6 +439,18 @@
       "sentiment": -0.2
     },
     {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 23:21:00 GMT",
+      "sentiment": -0.04999999999999999
+    },
+    {
+      "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+      "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 23:10:00 GMT",
+      "sentiment": 0.19318181818181818
+    },
+    {
       "title": "House Panel to Probe Biggest Donor to Trump’s Inauguration",
       "link": "https://www.wsj.com/politics/policy/house-panel-to-probe-biggest-donor-to-trumps-inauguration-a4e1fd1e?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 02:00:00 GMT",
@@ -451,22 +463,16 @@
       "sentiment": 0.20833333333333334
     },
     {
-      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-      "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 22:28:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year",
-      "link": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 21:12:00 GMT",
-      "sentiment": -0.3
-    },
-    {
       "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
       "link": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 19:21:00 GMT",
       "sentiment": -0.3
+    },
+    {
+      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+      "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.07222222222222223
     },
     {
       "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
@@ -481,14 +487,8 @@
       "sentiment": -0.4
     },
     {
-      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-      "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.07222222222222223
-    },
-    {
       "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
-      "link": "https://www.wsj.com/business/media/how-a-top-cnbc-anchor-wound-up-in-warren-buffetts-will-702e0c44?mod=pls_whats_news_us_business_f",
+      "link": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 01:00:00 GMT",
       "sentiment": 0.2986111111111111
     },
