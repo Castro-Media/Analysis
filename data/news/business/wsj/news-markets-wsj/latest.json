@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 09:48:10 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 00:16:00 GMT",
+      "sentiment": 0.19642857142857142
     },
     {
       "title": "Tech Stocks Soar as Investors Rush Back in to AI",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 11:16:00 GMT",
       "sentiment": -0.5
-    },
-    {
-      "title": "The Search for Value in the Stock Market Has Become Really Weird",
-      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
-      "sentiment": -0.1
     },
     {
       "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
@@ -103,6 +103,18 @@
       "sentiment": 0.26666666666666666
     },
     {
+      "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+      "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 00:51:00 GMT",
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Rep. Ilhan Omar’s Husband Explains Overstated Wealth in Ethics Probe Interview",
+      "link": "https://www.wsj.com/politics/policy/rep-ilhan-omars-husband-explains-overstated-wealth-in-ethics-probe-interview-519bb656?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 00:35:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "See How Much Nvidia Stock Is Held by Members of Congress",
       "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 23:21:00 GMT",
@@ -121,22 +133,16 @@
       "sentiment": 0.25
     },
     {
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 21:19:00 GMT",
-      "sentiment": 0.15714285714285717
-    },
-    {
-      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 19:00:00 GMT",
-      "sentiment": -0.04166666666666666
-    },
-    {
       "title": "U.S. Stocks Surge as AI Optimism Rekindles",
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-surge-as-ai-optimism-rekindles-4ada0905?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 21:52:00 GMT",
       "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "The Search for Value in the Stock Market Has Become Really Weird",
+      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": -0.1
     },
     {
       "title": "European Indexes Open Higher on Tech Rebound",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 21:41:00 GMT",
       "sentiment": -0.03068181818181817
-    },
-    {
-      "title": "Tech Stocks Bounce Back",
-      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
@@ -205,6 +205,12 @@
       "sentiment": 0.25
     },
     {
+      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "sentiment": -0.04166666666666666
+    },
+    {
       "title": "Canada Producer Prices Drop 2.9% in November",
       "link": "https://www.wsj.com/economy/canada-producer-prices-drop-2-9-in-november-ed6866eb?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 14:34:00 GMT",
@@ -223,16 +229,16 @@
       "sentiment": -0.07500000000000001
     },
     {
-      "title": "Oil Prices to Trend Lower as Supplies Grow",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 09:45:00 GMT",
-      "sentiment": -0.1
-    },
-    {
       "title": "WSJ Dollar Index Falls 0.39% to 100.47",
       "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 22:53:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Tech Stocks Bounce Back",
+      "link": "https://www.wsj.com/finance/currencies/tech-stocks-bounce-back-b99008c0?mod=rss_markets_main",
+      "published": "Wed, 16 Dec 2026 21:13:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "The Dollar Is On an AI-Fueled Bull Run",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8?mod=rss_markets_main",
       "published": "Tue, 15 Dec 2026 22:21:00 GMT",
       "sentiment": 0.6
-    },
-    {
-      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-      "link": "https://www.wsj.com/finance/currencies/crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-20a86818?mod=rss_markets_main",
-      "published": "Tue, 15 Dec 2026 19:25:00 GMT",
-      "sentiment": 0.32
     },
     {
       "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
