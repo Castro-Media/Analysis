@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "New York City Says Goodbye to Jie Cai ‘Jacky’ Liang",
+      "link": "https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:29:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:04:00 GMT",
+      "sentiment": 0.325
+    },
+    {
       "title": "Designer Behind Trump’s Washington Golf Course Renovation Cuts Ties With Project",
       "link": "https://www.wsj.com/politics/policy/designer-behind-trumps-washington-golf-course-renovation-cuts-ties-with-project-40b6fd9d?mod=rss_usnews",
       "published": "Fri, 18 Dec 2026 14:44:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=rss_usnews",
       "published": "Fri, 18 Dec 2026 10:30:00 GMT",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Elizabeth Holmes Asks Court to Vacate Fraud Conviction",
-      "link": "https://www.wsj.com/us-news/law/elizabeth-holmes-asks-court-to-vacate-fraud-conviction-e1738f6a?mod=rss_usnews",
-      "published": "Fri, 18 Dec 2026 04:38:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
-      "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 23:10:00 GMT",
-      "sentiment": 0.19318181818181818
     },
     {
       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
@@ -67,15 +67,21 @@
       "sentiment": 0.0
     },
     {
+      "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
+      "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:31:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Trump Will ‘Make the Call’ on Fed’s Lisa Cook After Hearing She Skipped, Hassett Says",
       "link": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_usnews",
       "published": "Fri, 18 Dec 2026 16:22:00 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
-      "link": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=rss_usnews",
-      "published": "Fri, 18 Dec 2026 16:01:00 GMT",
+      "title": "Elizabeth Holmes Asks Court to Vacate Fraud Conviction",
+      "link": "https://www.wsj.com/us-news/law/elizabeth-holmes-asks-court-to-vacate-fraud-conviction-e1738f6a?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 04:38:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/us-news/law/senate-report-alleges-billing-abuses-by-a-big-methadone-clinic-operator-a48cc02f?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 12:00:00 GMT",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.03333333333333333
     },
     {
       "title": "Waves Are Crashing Into California’s Most Coveted Coastal Real Estate",
@@ -127,40 +127,46 @@
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "Opinion | Sam Altman Can Save Us From Himself",
-      "link": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 23:18:00 GMT",
+      "title": "Opinion | The Lesson of Macy Gilliam’s DIY Sweater",
+      "link": "https://www.wsj.com/opinion/the-lesson-of-macy-gilliams-diy-sweater-d8821db7?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:49:00 GMT",
+      "sentiment": 0.26666666666666666
+    },
+    {
+      "title": "Opinion | New Year’s Resolutions for Democrats",
+      "link": "https://www.wsj.com/opinion/new-years-resolutions-for-democrats-56d58449?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:48:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Opinion | Could ‘Airplane!’ Be Made Today?",
+      "link": "https://www.wsj.com/opinion/could-airplane-be-made-today-aba35f64?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:37:00 GMT",
+      "sentiment": 0.35
+    },
+    {
+      "title": "Opinion | Gavin Newsom and the War on the Death Penalty",
+      "link": "https://www.wsj.com/opinion/gavin-newsom-and-the-war-on-the-death-penalty-5e4cdd02?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 20:19:00 GMT",
+      "sentiment": 0.05000000000000002
+    },
+    {
+      "title": "Opinion | JD Vance Has Good Questions, Bad Solutions",
+      "link": "https://www.wsj.com/opinion/jd-vance-has-good-questions-bad-solutions-7aa3bbcf?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 19:45:00 GMT",
+      "sentiment": 0.1666666666666667
+    },
+    {
+      "title": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
+      "link": "https://www.wsj.com/opinion/the-feds-inflation-target-will-hurt-our-kids-6d87645c?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 19:42:00 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "Opinion | All Howard Lutnick’s Chip Diversions",
-      "link": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:59:00 GMT",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Opinion | The National Dysfunction Authorization Act",
-      "link": "https://www.wsj.com/opinion/ndaa-congress-republicans-national-defense-57d297cb?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:56:00 GMT",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Opinion | Amazon, Mamdani and the Socialist Method",
-      "link": "https://www.wsj.com/opinion/new-york-amazon-teamsters-zohran-mamdani-0ca35f67?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:50:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Jacky Liang’s Murder Was About Crime, Not Race",
-      "link": "https://www.wsj.com/opinion/jacky-liangs-murder-was-about-crime-not-race-32db4fba?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:48:00 GMT",
-      "sentiment": -0.26666666666666666
-    },
-    {
-      "title": "Opinion | Ukraine Is Our War, Like It or Not",
-      "link": "https://www.wsj.com/opinion/ukraine-is-our-war-like-it-or-not-577ff0a8?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 21:44:00 GMT",
-      "sentiment": 0.09999999999999999
+      "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+      "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 23:10:00 GMT",
+      "sentiment": 0.19318181818181818
     },
     {
       "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
@@ -181,16 +187,10 @@
       "sentiment": 0.09375
     },
     {
-      "title": "Deporting Witnesses and Withholding Evidence: How ICE Agents Are Shielded From Scrutiny",
-      "link": "https://www.wsj.com/us-news/ice-shootings-federal-immigration-agents-d2a13b41?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 01:58:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Prosecutors Bring Federal Charges in Two New York Subway Attacks",
-      "link": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 23:48:00 GMT",
-      "sentiment": -0.33181818181818185
+      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.03333333333333333
     },
     {
       "title": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
@@ -199,16 +199,16 @@
       "sentiment": -0.2
     },
     {
-      "title": "Cybercriminals Took an N.J. Town for $3.3 Million. Now Taxpayers Are on the Hook.",
-      "link": "https://www.wsj.com/us-news/cybercriminals-took-an-n-j-town-for-3-3-million-now-taxpayers-are-on-the-hook-0fe270d9?mod=rss_usnews",
-      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "sentiment": 0.08
-    },
-    {
       "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
       "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 22:19:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Cybercriminals Took an N.J. Town for $3.3 Million. Now Taxpayers Are on the Hook.",
+      "link": "https://www.wsj.com/us-news/cybercriminals-took-an-n-j-town-for-3-3-million-now-taxpayers-are-on-the-hook-0fe270d9?mod=rss_usnews",
+      "published": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "sentiment": 0.08
     },
     {
       "title": "Learjet Pilots Changed Course to Avoid Weather Before Crash",

@@ -103,6 +103,12 @@
       "sentiment": -0.02121212121212122
     },
     {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 19:00:00 GMT",
+      "sentiment": -0.04999999999999999
+    },
+    {
       "title": "U.S. Growth Forecast Looks Rosier, CBO Says",
       "link": "https://www.wsj.com/economy/u-s-growth-forecast-looks-rosier-cbo-says-e910a847?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 17:49:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 16:00:00 GMT",
       "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "U.S. Natural Gas Futures Extend Selling",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 13:52:00 GMT",
-      "sentiment": 0.011111111111111118
     },
     {
       "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
@@ -199,16 +199,22 @@
       "sentiment": 0.0
     },
     {
-      "title": "Crude Futures Mixed in Choppy Trade After Rally",
+      "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 14:01:00 GMT",
-      "sentiment": -0.11428571428571428
+      "published": "Fri, 18 Dec 2026 20:52:00 GMT",
+      "sentiment": -0.09
     },
     {
-      "title": "Gold on Track for Weekly Loss on Fed Rate-Hike Outlook",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 09:16:00 GMT",
+      "title": "U.S. Natural Gas Futures End Week With Losses",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-extend-selling-db3783e2?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 20:30:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Gold Gives Back Gains as Interest Rates Weigh",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 19:12:00 GMT",
+      "sentiment": -0.05555555555555555
     },
     {
       "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-311b6827?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 22:49:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Gold Futures Bounce Back As U.S. Dollar Relents",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-in-likely-technical-rebound-d041ae7a?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 19:00:00 GMT",
-      "sentiment": -0.04166666666666666
     },
     {
       "title": "Euro Could Stay Weak vs. Dollar in 2027",
@@ -259,12 +259,6 @@
       "sentiment": -0.05357142857142857
     },
     {
-      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 23:21:00 GMT",
-      "sentiment": -0.04999999999999999
-    },
-    {
       "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
       "link": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 17:08:00 GMT",
@@ -287,6 +281,12 @@
       "link": "https://www.wsj.com/finance/regulation/attorneys-general-sue-cftc-over-sports-betting-rule-9afe046b?mod=rss_markets_main",
       "published": "Mon, 14 Dec 2026 23:13:00 GMT",
       "sentiment": 0.017424242424242432
+    },
+    {
+      "title": "The Fed Finalizes Bank Capital Rules Over Rare Dissent",
+      "link": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "published": "Thu, 10 Dec 2026 17:38:00 GMT",
+      "sentiment": 0.11111111111111112
     },
     {
       "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
@@ -343,10 +343,10 @@
       "sentiment": -0.1
     },
     {
-      "title": "Goldman Sachs Sets Record With $134 Million Deal Fee",
-      "link": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
-      "published": "Mon, 14 Dec 2026 18:42:00 GMT",
-      "sentiment": -0.07142857142857142
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "link": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 00:16:00 GMT",
+      "sentiment": 0.19642857142857142
     },
     {
       "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",

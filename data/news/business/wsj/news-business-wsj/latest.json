@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 20:04:00 GMT",
+      "sentiment": 0.325
+    },
+    {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 19:00:00 GMT",
+      "sentiment": -0.04999999999999999
+    },
+    {
       "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
       "link": "https://www.wsj.com/business/autos/gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-0266a69a?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 16:39:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 12:31:00 GMT",
       "sentiment": 0.4166666666666667
-    },
-    {
-      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.07916666666666666
-    },
-    {
-      "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
-      "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
@@ -91,9 +91,9 @@
       "sentiment": 0.3833333333333333
     },
     {
-      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
-      "link": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 22:22:00 GMT",
+      "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+      "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -103,28 +103,28 @@
       "sentiment": 0.3416666666666667
     },
     {
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.07916666666666666
+    },
+    {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 22:50:00 GMT",
       "sentiment": 0.5
     },
     {
+      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue",
+      "link": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 22:22:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
       "link": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 21:43:00 GMT",
       "sentiment": -0.10000000000000002
-    },
-    {
-      "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion",
-      "link": "https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 21:34:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "General Mills Says It Still Has Work to Do Despite Slight Sales Improvement",
-      "link": "https://www.wsj.com/business/earnings/general-mills-logs-lower-sales-amid-ongoing-turnaround-cd197215?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 15:58:00 GMT",
-      "sentiment": 0.02828282828282828
     },
     {
       "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
@@ -157,6 +157,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Opinion | A Sports Mogul’s Bewildering Insurance Scandal",
+      "link": "https://www.wsj.com/opinion/a-sports-moguls-bewildering-insurance-scandal-7908cb3b?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 20:50:00 GMT",
+      "sentiment": 0.175
+    },
+    {
       "title": "Opinion | Amazon, Mamdani and the Socialist Method",
       "link": "https://www.wsj.com/opinion/new-york-amazon-teamsters-zohran-mamdani-0ca35f67?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 22:50:00 GMT",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/opinion/hollywood-tax-credits-donald-trump-adam-schiff-86faf217?mod=pls_whats_news_us_business_f",
       "published": "Mon, 14 Dec 2026 22:48:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Let Jensen Huang Win the AI Race",
-      "link": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 14 Dec 2026 22:21:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
@@ -433,12 +433,6 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
-      "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 23:21:00 GMT",
-      "sentiment": -0.04999999999999999
-    },
-    {
       "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
       "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 23:10:00 GMT",
@@ -463,6 +457,12 @@
       "sentiment": -0.3666666666666667
     },
     {
+      "title": "House Panel to Probe Biggest Donor to Trump’s Inauguration",
+      "link": "https://www.wsj.com/politics/policy/house-panel-to-probe-biggest-donor-to-trumps-inauguration-a4e1fd1e?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0625
+    },
+    {
       "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
       "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 02:00:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
-      "link": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 19:21:00 GMT",
-      "sentiment": -0.3
-    },
-    {
       "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
       "link": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 01:00:00 GMT",
       "sentiment": 0.2986111111111111
+    },
+    {
+      "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
+      "link": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 19:21:00 GMT",
+      "sentiment": -0.3
     },
     {
       "title": "Jeep Maker Stellantis Was in Disarray. Now It’s Getting Even Worse.",
