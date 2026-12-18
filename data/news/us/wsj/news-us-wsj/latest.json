@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
+      "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 23:10:00 GMT",
+      "sentiment": 0.19318181818181818
+    },
+    {
       "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
       "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 22:19:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/us-news/law/senate-report-alleges-billing-abuses-by-a-big-methadone-clinic-operator-a48cc02f?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 12:00:00 GMT",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.03333333333333333
     },
     {
       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+      "link": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.03333333333333333
+    },
+    {
       "title": "Deporting Witnesses and Withholding Evidence: How ICE Agents Are Shielded From Scrutiny",
       "link": "https://www.wsj.com/us-news/ice-shootings-federal-immigration-agents-d2a13b41?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 01:58:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/politics/policy/democrats-prepare-to-target-trumps-personal-lawyer-boris-epshteyn-371df489?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 19:55:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Supreme Court Takes Appeal of $83 Million E. Jean Carroll Verdict Against Trump",
-      "link": "https://www.wsj.com/us-news/law/supreme-court-to-hear-appeal-of-83-million-e-jean-carroll-verdict-against-trump-ef043eda?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 19:08:00 GMT",
-      "sentiment": 0.2
     },
     {
       "title": "Waves Are Crashing Into California’s Most Coveted Coastal Real Estate",
@@ -127,6 +127,24 @@
       "sentiment": 0.09999999999999999
     },
     {
+      "title": "Opinion | Sam Altman Can Save Us From Himself",
+      "link": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 23:18:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Opinion | All Howard Lutnick’s Chip Diversions",
+      "link": "https://www.wsj.com/opinion/howard-lutnick-congress-nvidia-china-chip-exports-c4131fa1?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 22:59:00 GMT",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Opinion | The National Dysfunction Authorization Act",
+      "link": "https://www.wsj.com/opinion/ndaa-congress-republicans-national-defense-57d297cb?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 22:56:00 GMT",
+      "sentiment": 0.2
+    },
+    {
       "title": "Opinion | Amazon, Mamdani and the Socialist Method",
       "link": "https://www.wsj.com/opinion/new-york-amazon-teamsters-zohran-mamdani-0ca35f67?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 22:50:00 GMT",
@@ -145,24 +163,6 @@
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "Opinion | Now Is the Time for Accreditors to Strip Bias",
-      "link": "https://www.wsj.com/opinion/now-is-the-time-for-accreditors-to-strip-bias-86f30637?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 19:46:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | New York Is in Need of a Broken Windows 2.0",
-      "link": "https://www.wsj.com/opinion/new-york-is-in-need-of-a-broken-windows-2-0-0334992f?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 19:45:00 GMT",
-      "sentiment": -0.08787878787878789
-    },
-    {
-      "title": "Opinion | JD Vance Wants to Europeanize the GOP",
-      "link": "https://www.wsj.com/opinion/jd-vance-wants-to-europeanize-the-gop-81660a73?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 18:36:00 GMT",
-      "sentiment": 0.07500000000000001
-    },
-    {
       "title": "Prosecutors Bring Federal Charges in Two New York Subway Attacks",
       "link": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 23:48:00 GMT",
@@ -175,6 +175,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Supreme Court Takes Appeal of $83 Million E. Jean Carroll Verdict Against Trump",
+      "link": "https://www.wsj.com/us-news/law/supreme-court-to-hear-appeal-of-83-million-e-jean-carroll-verdict-against-trump-ef043eda?mod=rss_usnews",
+      "published": "Wed, 16 Dec 2026 19:08:00 GMT",
+      "sentiment": 0.2
+    },
+    {
       "title": "Supreme Court to Hear Another Major Gun-Rights Case",
       "link": "https://www.wsj.com/us-news/law/supreme-court-to-hear-another-major-gun-rights-case-76cce71e?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 16:27:00 GMT",
@@ -185,12 +191,6 @@
       "link": "https://www.wsj.com/politics/policy/lutnicks-biggest-risk-a-code-red-moment-in-the-senate-0dd84c67?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 11:55:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "LaGuardia Air-Traffic Controllers Fired After Leaving Work Early Before Collision",
-      "link": "https://www.wsj.com/us-news/laguardia-air-traffic-controllers-fired-after-leaving-work-early-before-collision-838c2083?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 01:51:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
