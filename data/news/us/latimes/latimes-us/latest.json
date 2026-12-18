@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "L.A. man seen on video kicking ICE officer became a meme. Now he's the target of federal charges",
+      "link": "https://www.latimes.com/california/story/2026-12-17/video-la-man-kicked-ice-officer-in-face-federal-charges",
+      "published": "Fri, 18 Dec 2026 02:30:09 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Hundreds of oiled birds are showing up on the coast. Is an undersea culprit to blame?",
+      "link": "https://www.latimes.com/california/story/2026-12-17/why-are-hundreds-of-oiled-birds-showing-up-on-california-coast",
+      "published": "Fri, 18 Dec 2026 01:36:20 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "State confirms cancer cluster in Ladera Ranch affecting children and teens",
+      "link": "https://www.latimes.com/california/story/2026-12-17/state-confirms-cancer-cluster-in-ladera-ranch-affecting-children-teens",
+      "published": "Fri, 18 Dec 2026 01:02:48 GMT",
+      "sentiment": 0.18333333333333335
+    },
+    {
+      "title": "Guess who made the first confirmed trek across L.A.'s new wildlife crossing",
+      "link": "https://www.latimes.com/california/story/2026-12-17/first-animal-documented-using-annenberg-wildlife-crossing",
+      "published": "Fri, 18 Dec 2026 00:55:15 GMT",
+      "sentiment": 0.25378787878787873
+    },
+    {
       "title": "Former SoCal teacher used spycams to record girls undressing, authorities say",
       "link": "https://www.latimes.com/california/story/2026-12-17/bay-area-man-used-spycams-to-record-girls-undressing-feds-allege",
       "published": "Fri, 18 Dec 2026 00:28:45 GMT",
@@ -175,10 +199,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
+      "sentiment": 0.3
     },
     {
       "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
@@ -187,10 +211,10 @@
       "sentiment": -0.5
     },
     {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
+      "sentiment": 0.15000000000000002
     },
     {
       "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
@@ -295,16 +319,10 @@
       "sentiment": -0.12121212121212122
     },
     {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
-    },
-    {
-      "title": "Top attorney parts ways with Los Angeles police union without explanation",
-      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.15
     },
     {
       "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
@@ -313,10 +331,16 @@
       "sentiment": 0.1285714285714286
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "title": "Top attorney parts ways with Los Angeles police union without explanation",
+      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
+      "sentiment": 0.5
+    },
+    {
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.055
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -409,16 +433,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
-      "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
-      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.024999999999999994
-    },
-    {
       "title": "Food trucks, family and a Union Station after-party enliven Raman's inauguration",
       "link": "https://www.latimes.com/california/story/2026-12-14/food-trucks-family-union-station-after-party-enliven-ramans-inauguration",
       "published": "Mon, 14 Dec 2026 11:00:00 GMT",
       "sentiment": 0.375
+    },
+    {
+      "title": "Jake Reiner speaks out on parents' deaths, says there was 'no argument' at Conan O'Brien party",
+      "link": "https://www.latimes.com/california/story/2026-12-14/jake-reiner-interview-rob-reiner-nick-reiner-no-argument-conan-obrien-party",
+      "published": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.024999999999999994
     },
     {
       "title": "After California's soaking start to winter, here's where Christmas week storms are expected",
@@ -511,24 +535,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Inside the shadowy LAPD unit that sends officers deep undercover to bust fellow cops",
-      "link": "https://www.latimes.com/california/story/2026-12-12/lapd-special-operations-division",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.05803571428571429
-    },
-    {
-      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
-      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1125
-    },
-    {
-      "title": "Jose Ugarte brings Oaxacan roots, South Central upbringing to L.A. City Hall",
-      "link": "https://www.latimes.com/california/story/2026-12-12/jose-ugarte-brings-oaxacan-roots-south-central-upbringing-to-la-city-hall",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.125
-    },
-    {
       "title": "She nearly died in ICE detention after taking an unknown pill. Her family wants answers",
       "link": "https://www.latimes.com/politics/story/2026-12-12/she-nearly-died-in-ice-detention-after-taking-unknown-pill-her-family-wants-answers",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
@@ -539,18 +545,6 @@
       "link": "https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist",
       "published": "Sat, 12 Dec 2026 11:00:00 GMT",
       "sentiment": -0.39999999999999997
-    },
-    {
-      "title": "The flu is sickening, and killing, Californians earlier this year. Here's what you can do",
-      "link": "https://www.latimes.com/california/story/2026-12-12/california-flu-cases-early",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.209375
-    },
-    {
-      "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
-      "link": "https://www.latimes.com/california/story/2026-12-11/pasadena-police-will-use-ai-to-audit-body-cam-footage-after-officer-on-officer-horseplay-shooting",
-      "published": "Sat, 12 Dec 2026 04:09:25 GMT",
-      "sentiment": 0.0
     }
   ]
 }
