@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Arellano: 'We know how to resist': Inside a Coachella Valley Guadalupe celebration shadowed by ICE",
+      "link": "https://www.latimes.com/california/story/2026-12-18/virgin-of-guadalupe-pilgrimage-coachella-valley",
+      "published": "Fri, 18 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0625
+    },
+    {
       "title": "Sea lion winds up miles away from ocean on a couch at a California home",
       "link": "https://www.latimes.com/california/story/2026-12-17/sea-lion-winds-up-miles-away-from-ocean-on-couch-at-california-home",
       "published": "Fri, 18 Dec 2026 02:56:34 GMT",
@@ -109,16 +115,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "An obsolete dam in Ventura County is finally coming down",
+      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.1037037037037037
+    },
+    {
       "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
       "link": "https://www.latimes.com/california/story/2026-12-17/orange-countys-long-delayed-much-maligned-rail-line-set-to-open-will-anyone-ride-it",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
       "sentiment": -0.05
-    },
-    {
-      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
-      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.17777777777777778
     },
     {
       "title": "UCLA vice chancellor likely threw objects, intimidated staff, report says. She denies claims",
@@ -133,10 +139,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "An obsolete dam in Ventura County is finally coming down",
-      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
+      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
+      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.1037037037037037
+      "sentiment": 0.17777777777777778
     },
     {
       "title": "An O.C. sheriff's deputy shot her fiancée nine times. She said it was a tragic mistake",
@@ -211,10 +217,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
-      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.11607142857142856
+      "sentiment": 0.3
     },
     {
       "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
@@ -229,10 +235,10 @@
       "sentiment": 0.15000000000000002
     },
     {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
+      "link": "https://www.latimes.com/california/story/2026-12-16/so-blatant-corruption-scandal-shocks-huntington-park-residents",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
+      "sentiment": -0.11607142857142856
     },
     {
       "title": "What's next for California's death penalty? High court leaves Newsom few moves",
@@ -319,18 +325,6 @@
       "sentiment": 0.15
     },
     {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
-    },
-    {
       "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
       "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -343,16 +337,28 @@
       "sentiment": -0.12121212121212122
     },
     {
-      "title": "Top attorney parts ways with Los Angeles police union without explanation",
-      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.15
     },
     {
       "title": "California's next governor wants to give millions of people free electricity at noon. Could it work?",
       "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1285714285714286
+    },
+    {
+      "title": "Top attorney parts ways with Los Angeles police union without explanation",
+      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.055
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
@@ -539,18 +545,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-12/santa-monica-airport-is-set-to-close-does-trump-administration-have-other-ideas",
       "published": "Sat, 12 Dec 2026 13:00:00 GMT",
       "sentiment": 0.17500000000000002
-    },
-    {
-      "title": "Off-duty federal agent suspected in fatal San Francisco road-rage shooting, police say",
-      "link": "https://www.latimes.com/california/story/2026-12-12/off-duty-federal-agent-suspected-in-fatal-san-francisco-road-rage-shooting",
-      "published": "Sat, 12 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Worth Girvan returns to L.A. City Hall as council member for West San Fernando Valley",
-      "link": "https://www.latimes.com/california/story/2026-12-12/worth-girvan-returns-to-la-city-hall-as-council-member-for-west-san-fernando-valley",
-      "published": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.1125
     }
   ]
 }

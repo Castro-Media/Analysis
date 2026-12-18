@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
+      "link": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 11:06:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "America’s Suburbs Are Locked in an Epic Battle Over Leaf Blowers",
+      "link": "https://www.wsj.com/us-news/leaf-blower-ban-complaints-noise-cf49eee7?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.24999999999999997
+    },
+    {
+      "title": "See How the Massive Population Slowdown Played Out Across America",
+      "link": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=rss_usnews",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Elizabeth Holmes Asks Court to Vacate Fraud Conviction",
       "link": "https://www.wsj.com/us-news/law/elizabeth-holmes-asks-court-to-vacate-fraud-conviction-e1738f6a?mod=rss_usnews",
       "published": "Fri, 18 Dec 2026 04:38:00 GMT",
@@ -17,24 +35,6 @@
       "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 23:10:00 GMT",
       "sentiment": 0.19318181818181818
-    },
-    {
-      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
-      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:19:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Epstein Victims Sue Todd Blanche Under New Epstein Files Law",
-      "link": "https://www.wsj.com/us-news/law/epstein-victims-sue-todd-blanche-under-new-epstein-files-law-23abcccb?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 22:06:00 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "What We Know About the Fatal New York Subway Attack",
-      "link": "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews",
-      "published": "Thu, 17 Dec 2026 21:58:00 GMT",
-      "sentiment": 0.24545454545454545
     },
     {
       "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Epstein Victims Sue Todd Blanche Under New Epstein Files Law",
+      "link": "https://www.wsj.com/us-news/law/epstein-victims-sue-todd-blanche-under-new-epstein-files-law-23abcccb?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 22:06:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Senate Report Alleges Billing Abuses by a Big Methadone Clinic Operator",
       "link": "https://www.wsj.com/us-news/law/senate-report-alleges-billing-abuses-by-a-big-methadone-clinic-operator-a48cc02f?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 12:00:00 GMT",
@@ -89,12 +95,6 @@
       "link": "https://www.wsj.com/us-news/law/the-challenges-minnesota-prosecutors-face-convicting-a-federal-agent-of-murder-315afb68?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 23:30:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-      "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 22:49:00 GMT",
-      "sentiment": -0.014772727272727276
     },
     {
       "title": "Waves Are Crashing Into California’s Most Coveted Coastal Real Estate",
@@ -163,6 +163,18 @@
       "sentiment": 0.09999999999999999
     },
     {
+      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+      "link": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 22:19:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "What We Know About the Fatal New York Subway Attack",
+      "link": "https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=rss_usnews",
+      "published": "Thu, 17 Dec 2026 21:58:00 GMT",
+      "sentiment": 0.24545454545454545
+    },
+    {
       "title": "U.S. Population Growth Stalls as More People Leave Nation Than Arrive",
       "link": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=rss_usnews",
       "published": "Thu, 17 Dec 2026 18:06:00 GMT",
@@ -179,18 +191,6 @@
       "link": "https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=rss_usnews",
       "published": "Wed, 16 Dec 2026 21:50:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Supreme Court Takes Appeal of $83 Million E. Jean Carroll Verdict Against Trump",
-      "link": "https://www.wsj.com/us-news/law/supreme-court-to-hear-appeal-of-83-million-e-jean-carroll-verdict-against-trump-ef043eda?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 19:08:00 GMT",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Supreme Court to Hear Another Major Gun-Rights Case",
-      "link": "https://www.wsj.com/us-news/law/supreme-court-to-hear-another-major-gun-rights-case-76cce71e?mod=rss_usnews",
-      "published": "Wed, 16 Dec 2026 16:27:00 GMT",
-      "sentiment": 0.0625
     },
     {
       "title": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
