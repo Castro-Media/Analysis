@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+      "link": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 21:41:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Kroger Hires Former Walmart Executive To Pick Products And Set Prices",
+      "link": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 21:32:00 GMT",
+      "sentiment": -0.05
+    },
+    {
       "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
       "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 20:04:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 15:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Schumer Demands StubHub Reverse New Arbitration Rules",
-      "link": "https://www.wsj.com/business/chuck-schumer-stubhub-user-agreement-24a42c01?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 12:31:00 GMT",
-      "sentiment": 0.4166666666666667
     },
     {
       "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
@@ -67,12 +67,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 17:35:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
       "title": "Beyond Meat Founder Ethan Brown Ousted as President, CEO",
       "link": "https://www.wsj.com/business/beyond-meat-founder-ethan-brown-ousted-as-president-ceo-8f3ad31a?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 16:04:00 GMT",
@@ -85,6 +79,12 @@
       "sentiment": 0.35000000000000003
     },
     {
+      "title": "Schumer Demands StubHub Reverse New Arbitration Rules",
+      "link": "https://www.wsj.com/business/chuck-schumer-stubhub-user-agreement-24a42c01?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 13:00:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
       "link": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 12:54:00 GMT",
@@ -95,6 +95,12 @@
       "link": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 22:24:00 GMT",
+      "sentiment": 0.3333333333333333
     },
     {
       "title": "Carnival Sales Rise on Cruise Demand",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/earnings/blackberry-lifts-outlook-as-demand-fuels-jump-in-profit-revenue-cc03ab15?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 22:22:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Nike Sales, Profit Fall as Turnaround Continues at Slow Pace",
-      "link": "https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 21:43:00 GMT",
-      "sentiment": -0.10000000000000002
     },
     {
       "title": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
@@ -433,6 +433,12 @@
       "sentiment": -0.03333333333333333
     },
     {
+      "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 12:31:00 GMT",
+      "sentiment": 0.4166666666666667
+    },
+    {
       "title": "Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips",
       "link": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 23:10:00 GMT",
@@ -455,12 +461,6 @@
       "link": "https://www.wsj.com/business/media/ugly-fights-thin-skinbob-igers-emotionally-charged-leadership-1c528399?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 10:56:00 GMT",
       "sentiment": -0.3666666666666667
-    },
-    {
-      "title": "House Panel to Probe Biggest Donor to Trump’s Inauguration",
-      "link": "https://www.wsj.com/politics/policy/house-panel-to-probe-biggest-donor-to-trumps-inauguration-a4e1fd1e?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.0625
     },
     {
       "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",

@@ -1,22 +1,34 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Major Indexes Extend Gains",
+      "title": "Stock Market Today: Dow, S&P 500 Extend Gains",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 09:49:04 GMT",
-      "sentiment": 0.28125
+      "sentiment": 0.1
+    },
+    {
+      "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
+      "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 22:39:00 GMT",
+      "sentiment": -0.45
+    },
+    {
+      "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+      "link": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 21:32:00 GMT",
+      "sentiment": -0.13333333333333333
+    },
+    {
+      "title": "Stocks Gain To Close out the Week",
+      "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 21:31:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
       "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 14:00:00 GMT",
       "sentiment": -0.25055555555555553
-    },
-    {
-      "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-      "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 11:43:00 GMT",
-      "sentiment": -0.45
     },
     {
       "title": "The Year That AI Tanked the Corporate Bond Market",
@@ -29,18 +41,6 @@
       "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 10:30:00 GMT",
       "sentiment": 0.07916666666666666
-    },
-    {
-      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
-      "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 02:08:00 GMT",
-      "sentiment": -0.1
-    },
-    {
-      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-      "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.07222222222222223
     },
     {
       "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
@@ -103,6 +103,24 @@
       "sentiment": -0.02121212121212122
     },
     {
+      "title": "Luigi Mangione Sentenced in CEO Killing",
+      "link": "https://www.wsj.com/us-news/luigi-mangione-sentenced-in-ceo-killing-6966a479?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 22:52:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 22:24:00 GMT",
+      "sentiment": 0.3333333333333333
+    },
+    {
+      "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall",
+      "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 21:34:00 GMT",
+      "sentiment": -0.125
+    },
+    {
       "title": "See How Much Nvidia Stock Is Held by Members of Congress",
       "link": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 19:00:00 GMT",
@@ -115,22 +133,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 17:35:00 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "U.S. Treasury Yields Higher Before Shortened Holiday Week",
-      "link": "https://www.wsj.com/finance/jgbs-fall-ahead-of-boj-meeting-outcome-dff7ba24?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 16:00:00 GMT",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
-      "link": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 11:58:00 GMT",
-      "sentiment": -0.3
+      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment",
+      "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 21:49:00 GMT",
+      "sentiment": 0.04242424242424244
     },
     {
       "title": "European Stock Markets Mixed With Techs Falling after Micron Earnings",
@@ -155,12 +161,6 @@
       "link": "https://www.wsj.com/finance/stocks/tech-stocks-soar-as-investors-rush-back-in-to-ai-7e43c5a9?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 21:44:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Tech Stocks Surge",
-      "link": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 21:09:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Opinion | Time to Grab Putin’s Assets",
@@ -229,10 +229,16 @@
       "sentiment": 0.25
     },
     {
-      "title": "Euro Could Stay Weak vs. Dollar in 2027",
+      "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
       "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 15:27:00 GMT",
-      "sentiment": -0.1875
+      "published": "Fri, 18 Dec 2026 22:36:00 GMT",
+      "sentiment": 0.175
+    },
+    {
+      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+      "link": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 02:08:00 GMT",
+      "sentiment": -0.1
     },
     {
       "title": "WSJ Dollar Index Falls 0.39% to 100.47",
@@ -251,12 +257,6 @@
       "link": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
       "published": "Wed, 16 Dec 2026 17:55:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises",
-      "link": "https://www.wsj.com/finance/currencies/yen-consolidates-against-dollar-but-may-strengthen-before-boj-meeting-b2d92e42?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 15:15:00 GMT",
-      "sentiment": -0.05357142857142857
     },
     {
       "title": "Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
@@ -289,10 +289,22 @@
       "sentiment": 0.11111111111111112
     },
     {
+      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+      "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main",
+      "published": "Fri, 18 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.07222222222222223
+    },
+    {
       "title": "‘The Madness of Markets’ Review: The Psychology of Investors",
       "link": "https://www.wsj.com/finance/investing/the-madness-of-markets-review-the-psychology-of-investors-5294923b?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 21:33:00 GMT",
       "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "Tech Stocks Surge",
+      "link": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main",
+      "published": "Thu, 17 Dec 2026 21:09:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Blackstone’s Most Secret Deal of the Year Isn’t a Buyout. It’s a Holiday Video.",
@@ -305,18 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59?mod=rss_markets_main",
       "published": "Thu, 17 Dec 2026 11:16:00 GMT",
       "sentiment": -0.5
-    },
-    {
-      "title": "The Search for Value in the Stock Market Has Become Really Weird",
-      "link": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=rss_markets_main",
-      "published": "Thu, 17 Dec 2026 10:30:00 GMT",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
-      "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 20:46:00 GMT",
-      "sentiment": 0.2815656565656566
     },
     {
       "title": "Oracle Sits on an AI Knife-Edge",
