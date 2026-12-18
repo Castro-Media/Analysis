@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+      "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+      "published": "Fri, 18 Dec 2026 10:27:39 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+      "link": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+      "published": "Fri, 18 Dec 2026 11:51:48 +0000",
+      "sentiment": -0.13333333333333333
+    },
+    {
+      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "published": "Fri, 18 Dec 2026 09:02:25 +0000",
+      "sentiment": 0.0909090909090909
+    },
+    {
       "title": "Why Europe Struggles to Stop Russia’s Shadow War",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
       "published": "Fri, 18 Dec 2026 09:41:58 +0000",
@@ -9,13 +27,13 @@
     {
       "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-      "published": "Fri, 18 Dec 2026 09:51:14 +0000",
+      "published": "Fri, 18 Dec 2026 09:59:30 +0000",
       "sentiment": -0.045
     },
     {
       "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
       "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-      "published": "Fri, 18 Dec 2026 08:15:18 +0000",
+      "published": "Fri, 18 Dec 2026 10:57:16 +0000",
       "sentiment": -0.2333333333333333
     },
     {
@@ -29,12 +47,6 @@
       "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
       "published": "Fri, 18 Dec 2026 06:16:22 +0000",
       "sentiment": -0.2833333333333333
-    },
-    {
-      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "published": "Fri, 18 Dec 2026 09:02:25 +0000",
-      "sentiment": 0.0909090909090909
     },
     {
       "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
@@ -73,16 +85,22 @@
       "sentiment": 0.25
     },
     {
-      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
-      "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
-      "published": "Thu, 17 Dec 2026 17:34:05 +0000",
-      "sentiment": 0.049999999999999996
+      "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+      "published": "Fri, 18 Dec 2026 10:02:05 +0000",
+      "sentiment": -0.07037037037037037
     },
     {
-      "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-      "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-      "published": "Thu, 17 Dec 2026 20:35:57 +0000",
-      "sentiment": -0.17500000000000002
+      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+      "published": "Fri, 18 Dec 2026 11:52:58 +0000",
+      "sentiment": 0.01874999999999999
+    },
+    {
+      "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "published": "Fri, 18 Dec 2026 10:00:16 +0000",
+      "sentiment": 0.09999999999999999
     },
     {
       "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
@@ -101,6 +119,18 @@
       "link": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
       "published": "Thu, 17 Dec 2026 20:22:33 +0000",
       "sentiment": -0.08958333333333332
+    },
+    {
+      "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+      "link": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+      "published": "Thu, 17 Dec 2026 20:35:57 +0000",
+      "sentiment": -0.17500000000000002
+    },
+    {
+      "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+      "link": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+      "published": "Thu, 17 Dec 2026 17:34:05 +0000",
+      "sentiment": 0.049999999999999996
     },
     {
       "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
@@ -317,36 +347,6 @@
       "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
       "published": "Thu, 17 Dec 2026 16:52:55 +0000",
       "sentiment": -0.05
-    },
-    {
-      "title": "Why Modern Wars Last So Long",
-      "link": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
-      "published": "Wed, 16 Dec 2026 05:40:11 +0000",
-      "sentiment": 0.037500000000000006
-    },
-    {
-      "title": "When Disaster Aid Suddenly Stops",
-      "link": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
-      "published": "Tue, 15 Dec 2026 21:45:47 +0000",
-      "sentiment": 0.25
-    },
-    {
-      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
-      "published": "Tue, 15 Dec 2026 18:50:11 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Russia and Ukraine Swap Record Number of POWs",
-      "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-      "published": "Thu, 17 Dec 2026 02:52:25 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
-      "published": "Tue, 15 Dec 2026 19:56:31 +0000",
-      "sentiment": 0.0
     }
   ]
 }
