@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "published": "Sat, 19 Dec 2026 17:12:56 +0000",
+      "sentiment": -0.033333333333333326
+    },
+    {
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "published": "Sat, 19 Dec 2026 17:26:26 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
       "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
       "published": "Sat, 19 Dec 2026 15:37:06 +0000",
@@ -61,22 +73,10 @@
       "sentiment": 0.022272727272727267
     },
     {
-      "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-      "published": "Fri, 18 Dec 2026 09:59:30 +0000",
-      "sentiment": -0.045
-    },
-    {
       "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
       "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
       "published": "Fri, 18 Dec 2026 18:51:46 +0000",
       "sentiment": -0.2333333333333333
-    },
-    {
-      "title": "What to Know About the Air India Flight 171 Crash Investigation",
-      "link": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
-      "published": "Fri, 18 Dec 2026 06:48:20 +0000",
-      "sentiment": 0.028124999999999997
     },
     {
       "title": "Short Story",
@@ -99,8 +99,8 @@
     {
       "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-      "published": "Sat, 19 Dec 2026 08:25:08 +0000",
-      "sentiment": -0.0625
+      "published": "Sat, 19 Dec 2026 16:53:49 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "2026 in Pictures",
@@ -125,6 +125,18 @@
       "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
       "published": "Fri, 18 Dec 2026 22:19:43 +0000",
       "sentiment": 0.09999999999999999
+    },
+    {
+      "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+      "published": "Fri, 18 Dec 2026 09:59:30 +0000",
+      "sentiment": -0.045
+    },
+    {
+      "title": "What to Know About the Air India Flight 171 Crash Investigation",
+      "link": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+      "published": "Fri, 18 Dec 2026 06:48:20 +0000",
+      "sentiment": 0.028124999999999997
     },
     {
       "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
@@ -329,18 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
       "published": "Wed, 16 Dec 2026 14:44:03 +0000",
       "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-      "published": "Wed, 16 Dec 2026 18:34:08 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
-      "published": "Wed, 16 Dec 2026 12:14:46 +0000",
-      "sentiment": 0.07714285714285714
     }
   ]
 }
