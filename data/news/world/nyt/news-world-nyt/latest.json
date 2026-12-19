@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "published": "Sat, 19 Dec 2026 05:01:13 +0000",
+      "sentiment": 0.2833333333333334
+    },
+    {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "published": "Sat, 19 Dec 2026 05:01:06 +0000",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
       "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
       "published": "Fri, 18 Dec 2026 10:27:39 +0000",
@@ -67,34 +79,10 @@
       "sentiment": 0.028124999999999997
     },
     {
-      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
-      "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
-      "published": "Fri, 18 Dec 2026 20:46:49 +0000",
-      "sentiment": -0.2833333333333333
-    },
-    {
       "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
       "published": "Fri, 18 Dec 2026 05:01:12 +0000",
       "sentiment": 0.10000000000000002
-    },
-    {
-      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "published": "Thu, 17 Dec 2026 22:44:53 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
-      "link": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
-      "published": "Sat, 19 Dec 2026 05:01:13 +0000",
-      "sentiment": 0.2833333333333334
-    },
-    {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "published": "Sat, 19 Dec 2026 05:01:06 +0000",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
@@ -105,7 +93,7 @@
     {
       "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-      "published": "Fri, 18 Dec 2026 22:33:12 +0000",
+      "published": "Sat, 19 Dec 2026 08:25:08 +0000",
       "sentiment": -0.0625
     },
     {
@@ -131,6 +119,12 @@
       "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
       "published": "Fri, 18 Dec 2026 22:19:43 +0000",
       "sentiment": 0.09999999999999999
+    },
+    {
+      "title": "Australia Inquiry Finds Flawed Process Allowed Bondi Gunmen to Obtain Forearms",
+      "link": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html",
+      "published": "Fri, 18 Dec 2026 20:46:49 +0000",
+      "sentiment": -0.2833333333333333
     },
     {
       "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
@@ -235,6 +229,12 @@
       "sentiment": 0.1
     },
     {
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "published": "Thu, 17 Dec 2026 22:44:53 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
       "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
       "published": "Sat, 19 Dec 2026 07:46:10 +0000",
@@ -247,16 +247,16 @@
       "sentiment": 0.04
     },
     {
-      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
-      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
-      "published": "Thu, 17 Dec 2026 12:16:40 +0000",
-      "sentiment": -0.3
-    },
-    {
       "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
       "link": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
       "published": "Thu, 17 Dec 2026 05:01:05 +0000",
       "sentiment": -0.4666666666666666
+    },
+    {
+      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+      "link": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "published": "Thu, 17 Dec 2026 12:16:40 +0000",
+      "sentiment": -0.3
     },
     {
       "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
