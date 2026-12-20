@@ -1,9 +1,15 @@
 {
   "entries": [
     {
-      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "title": "Senators Ban Sexual Relationships With Their Employees",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+      "published": "Sun, 20 Dec 2026 16:21:34 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-      "published": "Sun, 20 Dec 2026 14:30:55 +0000",
+      "published": "Sun, 20 Dec 2026 16:23:06 +0000",
       "sentiment": 0.3
     },
     {
@@ -21,19 +27,19 @@
     {
       "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
       "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "published": "Sun, 20 Dec 2026 14:15:00 +0000",
+      "published": "Sun, 20 Dec 2026 14:15:01 +0000",
       "sentiment": -0.4
     },
     {
       "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "published": "Sun, 20 Dec 2026 10:01:23 +0000",
+      "published": "Sun, 20 Dec 2026 10:01:24 +0000",
       "sentiment": 0.225
     },
     {
       "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
       "link": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
-      "published": "Sun, 20 Dec 2026 10:00:57 +0000",
+      "published": "Sun, 20 Dec 2026 16:16:30 +0000",
       "sentiment": 0.25
     },
     {
@@ -49,9 +55,9 @@
       "sentiment": 0.0625
     },
     {
-      "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+      "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "published": "Sun, 20 Dec 2026 06:51:43 +0000",
+      "published": "Sun, 20 Dec 2026 15:52:07 +0000",
       "sentiment": 0.0
     },
     {
@@ -105,7 +111,7 @@
     {
       "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published": "Sun, 20 Dec 2026 07:56:49 +0000",
+      "published": "Sun, 20 Dec 2026 07:56:50 +0000",
       "sentiment": 0.4666666666666666
     },
     {
@@ -113,12 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html",
       "published": "Sat, 19 Dec 2026 13:27:54 +0000",
       "sentiment": 0.04545454545454545
-    },
-    {
-      "title": "How States Pick the Showcase Christmas Trees for Their Capitols",
-      "link": "https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html",
-      "published": "Sat, 19 Dec 2026 10:00:23 +0000",
-      "sentiment": -0.2972222222222222
     }
   ]
 }
