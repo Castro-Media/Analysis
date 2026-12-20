@@ -1,6 +1,54 @@
 {
   "entries": [
     {
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "published": "Sun, 20 Dec 2026 10:05:08 +0000",
+      "sentiment": 0.3
+    },
+    {
+      "title": "Man Faked Stabbing to Avoid Revealing He Wasn’t Graduating College, Police Say",
+      "link": "https://www.nytimes.com/2026/12/20/us/alabama-swatting-attack.html",
+      "published": "Sun, 20 Dec 2026 10:01:54 +0000",
+      "sentiment": -0.3888888888888889
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "published": "Sun, 20 Dec 2026 10:01:50 +0000",
+      "sentiment": -0.5625
+    },
+    {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "published": "Sun, 20 Dec 2026 10:01:38 +0000",
+      "sentiment": -0.4
+    },
+    {
+      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+      "published": "Sun, 20 Dec 2026 10:01:23 +0000",
+      "sentiment": 0.225
+    },
+    {
+      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+      "link": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+      "published": "Sun, 20 Dec 2026 10:00:57 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+      "published": "Sun, 20 Dec 2026 10:00:50 +0000",
+      "sentiment": -0.011111111111111108
+    },
+    {
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "published": "Sun, 20 Dec 2026 10:00:19 +0000",
+      "sentiment": 0.0625
+    },
+    {
       "title": "Congress Gives Final Approval to Landmark College Sports Bill",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
       "published": "Sun, 20 Dec 2026 06:51:42 +0000",
@@ -71,54 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html",
       "published": "Sat, 19 Dec 2026 10:00:23 +0000",
       "sentiment": -0.2972222222222222
-    },
-    {
-      "title": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-      "published": "Sat, 19 Dec 2026 22:55:39 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-      "published": "Sat, 19 Dec 2026 04:05:07 +0000",
-      "sentiment": -1.850371707708594e-17
-    },
-    {
-      "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
-      "link": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html",
-      "published": "Sat, 19 Dec 2026 02:54:23 +0000",
-      "sentiment": -0.06666666666666667
-    },
-    {
-      "title": "VA Mishandled Care of Man Who Later Killed 8 Children in Shreveport Shooting, Agency Finds",
-      "link": "https://www.nytimes.com/2026/12/18/us/va-shreveport-louisiana-shooting.html",
-      "published": "Sat, 19 Dec 2026 02:04:01 +0000",
-      "sentiment": 0.047272727272727265
-    },
-    {
-      "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
-      "published": "Sat, 19 Dec 2026 17:14:31 +0000",
-      "sentiment": 0.016287878787878785
-    },
-    {
-      "title": "Judge Scolds Justice Dept. for Delaying Admission of Failure to Indict Comey",
-      "link": "https://www.nytimes.com/2026/12/18/us/comey-justice-department-charges.html",
-      "published": "Sat, 19 Dec 2026 00:58:10 +0000",
-      "sentiment": -0.05416666666666667
-    },
-    {
-      "title": "Former ‘Scrubs’ Writer Is Convicted of 11 Felony Sexual Assault Counts",
-      "link": "https://www.nytimes.com/2026/12/18/us/eric-weinberg-sexual-assault-conviction-scrubs.html",
-      "published": "Sat, 19 Dec 2026 01:27:14 +0000",
-      "sentiment": 0.059999999999999984
-    },
-    {
-      "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
-      "published": "Sat, 19 Dec 2026 01:48:46 +0000",
-      "sentiment": 0.25
     }
   ]
 }

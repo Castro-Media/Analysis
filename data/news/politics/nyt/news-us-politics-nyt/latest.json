@@ -1,6 +1,42 @@
 {
   "entries": [
     {
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "published": "Sun, 20 Dec 2026 10:05:08 +0000",
+      "sentiment": 0.3
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "published": "Sun, 20 Dec 2026 10:01:50 +0000",
+      "sentiment": -0.5625
+    },
+    {
+      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+      "published": "Sun, 20 Dec 2026 10:01:23 +0000",
+      "sentiment": 0.225
+    },
+    {
+      "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+      "published": "Sun, 20 Dec 2026 10:00:50 +0000",
+      "sentiment": -0.011111111111111108
+    },
+    {
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "published": "Sun, 20 Dec 2026 10:00:38 +0000",
+      "sentiment": -0.005
+    },
+    {
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "published": "Sun, 20 Dec 2026 10:00:19 +0000",
+      "sentiment": 0.0625
+    },
+    {
       "title": "Congress Gives Final Approval to Landmark College Sports Bill",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
       "published": "Sun, 20 Dec 2026 06:51:42 +0000",
@@ -83,42 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
       "published": "Fri, 18 Dec 2026 21:20:52 +0000",
       "sentiment": 0.4
-    },
-    {
-      "title": "9 Ways Science Is Under Siege",
-      "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "published": "Fri, 18 Dec 2026 20:03:46 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
-      "published": "Fri, 18 Dec 2026 18:47:02 +0000",
-      "sentiment": 0.025000000000000005
-    },
-    {
-      "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-      "published": "Fri, 18 Dec 2026 17:27:15 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
-      "published": "Fri, 18 Dec 2026 22:14:50 +0000",
-      "sentiment": -0.125
-    },
-    {
-      "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
-      "published": "Fri, 18 Dec 2026 16:16:42 +0000",
-      "sentiment": 0.175
-    },
-    {
-      "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-      "published": "Fri, 18 Dec 2026 15:46:02 +0000",
-      "sentiment": 0.25
     }
   ]
 }
