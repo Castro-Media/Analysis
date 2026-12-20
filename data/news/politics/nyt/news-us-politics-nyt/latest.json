@@ -1,9 +1,15 @@
 {
   "entries": [
     {
-      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "title": "Senators Ban Sexual Relationships With Their Employees",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+      "published": "Sun, 20 Dec 2026 16:21:34 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-      "published": "Sun, 20 Dec 2026 14:30:55 +0000",
+      "published": "Sun, 20 Dec 2026 16:23:06 +0000",
       "sentiment": 0.3
     },
     {
@@ -15,7 +21,7 @@
     {
       "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "published": "Sun, 20 Dec 2026 10:01:23 +0000",
+      "published": "Sun, 20 Dec 2026 10:01:24 +0000",
       "sentiment": 0.225
     },
     {
@@ -39,7 +45,7 @@
     {
       "title": "Congress Approves Landmark College Sports Bill, Sending It to Trump",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "published": "Sun, 20 Dec 2026 14:53:39 +0000",
+      "published": "Sun, 20 Dec 2026 15:52:07 +0000",
       "sentiment": 0.0
     },
     {
@@ -69,7 +75,7 @@
     {
       "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "published": "Sun, 20 Dec 2026 07:56:49 +0000",
+      "published": "Sun, 20 Dec 2026 07:56:50 +0000",
       "sentiment": 0.4666666666666666
     },
     {
@@ -113,12 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
       "published": "Sat, 19 Dec 2026 00:01:43 +0000",
       "sentiment": 0.15
-    },
-    {
-      "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-      "published": "Fri, 18 Dec 2026 21:20:52 +0000",
-      "sentiment": 0.4
     }
   ]
 }
