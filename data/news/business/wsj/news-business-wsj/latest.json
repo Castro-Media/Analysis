@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
+      "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 19:25:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
+      "link": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 19:01:00 GMT",
+      "sentiment": 0.2090909090909091
+    },
+    {
       "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
       "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 13:48:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:00:00 GMT",
       "sentiment": -0.26666666666666666
-    },
-    {
-      "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
-      "link": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 10:54:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
-      "link": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 10:51:00 GMT",
-      "sentiment": -0.13181818181818183
     },
     {
       "title": "Imperial Brands Turns Down Altria, Japan Tobacco’s Sweetened $37 Billion Bid",
@@ -259,6 +259,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
+      "link": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 10:54:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Transforming Rolls-Royce’s Business Lines",
       "link": "https://www.wsj.com/cfo-journal/transforming-rolls-royces-business-lines-0ac02151?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 11:57:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/cfos-expect-to-raise-prices-4-4-in-2027-as-inflation-sticks-bcb60bec?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 12:30:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "Three Tips for CFOs Seeking the CEO Role",
-      "link": "https://www.wsj.com/cfo-journal/three-tips-for-cfos-seeking-the-ceo-role-2c8ac295?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 11:55:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95",
@@ -373,6 +373,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
+      "link": "https://www.wsj.com/business/telecom/at-t-to-spend-75-million-on-cybersecurity-after-fcc-probe-into-data-breach-89c18fc4?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 19:27:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "French Telecom Companies Sign Nearly $21.7 Billion Deal to Buy Drahi’s SFR",
       "link": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 08:08:00 GMT",
@@ -395,12 +401,6 @@
       "link": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 17:13:00 GMT",
       "sentiment": -0.10454545454545454
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-4bb45ab0?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 21:53:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Cognition to Triple Asia-Pacific Head Count as It Bets on AI Coding Demand",
@@ -433,6 +433,12 @@
       "sentiment": 0.07045454545454545
     },
     {
+      "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
+      "link": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 10:51:00 GMT",
+      "sentiment": -0.13181818181818183
+    },
+    {
       "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
       "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 02:21:00 GMT",
@@ -457,22 +463,10 @@
       "sentiment": 0.15
     },
     {
-      "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
-      "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 19 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
       "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 13:48:00 GMT",
       "sentiment": 0.55
-    },
-    {
-      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-      "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 20 Dec 2026 17:35:00 GMT",
-      "sentiment": 0.32999999999999996
     },
     {
       "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
@@ -481,16 +475,22 @@
       "sentiment": -0.26666666666666666
     },
     {
+      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+      "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
+      "published": "Sun, 20 Dec 2026 17:35:00 GMT",
+      "sentiment": 0.32999999999999996
+    },
+    {
       "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
       "link": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f",
       "published": "Sat, 19 Dec 2026 10:30:00 GMT",
       "sentiment": 0.19999999999999998
     },
     {
-      "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
-      "link": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 20 Dec 2026 10:30:00 GMT",
-      "sentiment": -0.16249999999999998
+      "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+      "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 19 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Best Small-Business Loans in December 2026",
