@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Winter welcome: Cold storm brings rain, wind, snow to Southern California",
+      "link": "https://www.latimes.com/california/story/2026-12-21/cold-storm-southern-california",
+      "published": "Mon, 21 Dec 2026 15:24:48 GMT",
+      "sentiment": -0.021428571428571415
+    },
+    {
       "title": "Shaikin: 2027 is the year for L.A. leaders to decide if a gondola fits their Dodger Stadium vision",
       "link": "https://www.latimes.com/sports/dodgers/story/2026-12-21/dodger-stadium-gondola-project-city-council-ed-reyes",
       "published": "Mon, 21 Dec 2026 12:00:00 GMT",
@@ -13,18 +19,6 @@
       "sentiment": 0.22499999999999998
     },
     {
-      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
-      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
-      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.23500000000000001
-    },
-    {
-      "title": "California bullet train faces yet another expensive setback: Soft soil under rail line",
-      "link": "https://www.latimes.com/california/story/2026-12-21/california-bullet-train-faces-yet-another-expensive-setback-soft-soil-under-rail-line",
-      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.016666666666666666
-    },
-    {
       "title": "Arellano: In San Diego, a Catholic bishop calls his flock to stand by immigrants",
       "link": "https://www.latimes.com/california/story/2026-12-21/bishop-michael-pham-san-diego-immigrant-rights",
       "published": "Mon, 21 Dec 2026 11:00:00 GMT",
@@ -35,6 +29,12 @@
       "link": "https://www.latimes.com/lifestyle/story/2026-12-21/most-popular-los-angeles-home-tours-of-2026",
       "published": "Mon, 21 Dec 2026 11:00:00 GMT",
       "sentiment": 0.4013888888888888
+    },
+    {
+      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
+      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
+      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.23500000000000001
     },
     {
       "title": "Motorcyclist killed in collision with Metro train in downtown L.A.",
@@ -125,12 +125,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
       "published": "Sat, 19 Dec 2026 11:00:00 GMT",
       "sentiment": 0.13333333333333333
-    },
-    {
-      "title": "A new breed of burglary ring targeting L.A.'s rich, police say",
-      "link": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
-      "published": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.2159090909090909
     },
     {
       "title": "Newport Beach cop used Flock cameras to track wife, teen daughter for 2 years, D.A. says",
@@ -545,12 +539,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.055
-    },
-    {
-      "title": "Top attorney parts ways with Los Angeles police union without explanation",
-      "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
     }
   ]
 }

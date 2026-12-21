@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Tech Stocks Look Poised to Extend Rally",
+      "title": "Stock Market Today: Stocks Extend Winning Streak, But AI Jitters Persist",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 10:02:57 GMT",
-      "sentiment": 0.0
+      "sentiment": 0.5
     },
     {
       "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
@@ -103,6 +103,12 @@
       "sentiment": -0.014772727272727276
     },
     {
+      "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
+      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
+      "published": "Mon, 21 Dec 2026 15:32:00 GMT",
+      "sentiment": 0.04583333333333333
+    },
+    {
       "title": "Financial Services Roundup: Market Talk",
       "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 12:17:00 GMT",
@@ -127,16 +133,10 @@
       "sentiment": 0.4444444444444445
     },
     {
-      "title": "U.S. PCE Inflation Data Could Move Treasury Yields, Dollar",
-      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 11:02:00 GMT",
-      "sentiment": -0.041666666666666664
-    },
-    {
-      "title": "Stock Futures Edge Higher Ahead of Holiday-Shortened Week",
+      "title": "Nasdaq Leads the Way as Stocks Extend Winning Streak",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 13:01:00 GMT",
-      "sentiment": 0.25
+      "published": "Mon, 21 Dec 2026 14:51:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "European Indexes Start Shortened Holiday Week Mostly Higher",
@@ -199,22 +199,22 @@
       "sentiment": 0.3333333333333333
     },
     {
+      "title": "Gold Futures Fall as Middle East Attacks Keep Inflation Risks High",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
+      "published": "Mon, 21 Dec 2026 15:22:00 GMT",
+      "sentiment": 0.064
+    },
+    {
+      "title": "Crude Futures Rise As Middle East Tensions Persist",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
+      "published": "Mon, 21 Dec 2026 14:42:00 GMT",
+      "sentiment": -0.15
+    },
+    {
       "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 12:12:00 GMT",
       "sentiment": 0.2
-    },
-    {
-      "title": "Goldman Says It Is Uncertain Whether Oil Market Is in Surplus",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 11:07:00 GMT",
-      "sentiment": -0.26666666666666666
-    },
-    {
-      "title": "Gold Falls Ahead of U.S. Inflation Data",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 09:11:00 GMT",
-      "sentiment": -0.0625
     },
     {
       "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
@@ -351,7 +351,7 @@
     {
       "title": "11 of the Best Financial Advisor Companies: Well-Known Fiduciary Investment Firms to Consider",
       "link": "https://www.wsj.com/buyside/personal-finance/financial-advisors/best-financial-advisors?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 14:09:00 GMT",
+      "published": "Mon, 21 Dec 2026 14:01:00 GMT",
       "sentiment": 0.32857142857142857
     },
     {
