@@ -13,12 +13,6 @@
       "sentiment": -0.22121212121212122
     },
     {
-      "title": "These Objects Defined Culture in 2026. How Many Do You Remember?",
-      "link": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=rss_worldnews",
-      "published": "Sun, 20 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
       "link": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
       "published": "Sun, 20 Dec 2026 02:00:00 GMT",
@@ -35,6 +29,18 @@
       "link": "https://www.wsj.com/world/americas/trump-familys-emirati-business-partner-accused-of-getting-a-leg-up-in-fight-for-venezuelan-gold-mine-1acad80e?mod=rss_worldnews",
       "published": "Sat, 19 Dec 2026 18:43:00 GMT",
       "sentiment": 0.15
+    },
+    {
+      "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
+      "link": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews",
+      "published": "Sat, 19 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "These Objects Defined Culture in 2026. How Many Do You Remember?",
+      "link": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=rss_worldnews",
+      "published": "Sun, 20 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
@@ -59,12 +65,6 @@
       "link": "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews",
       "published": "Thu, 17 Dec 2026 22:50:00 GMT",
       "sentiment": -0.1875
-    },
-    {
-      "title": "Saudi-Owned Vessel Attacked Off East Africa",
-      "link": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews",
-      "published": "Thu, 17 Dec 2026 21:40:00 GMT",
-      "sentiment": -0.125
     },
     {
       "title": "Why U.S. Allies Want Nuclear-Powered Subs",
@@ -193,12 +193,6 @@
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
-      "link": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=rss_worldnews",
-      "published": "Sat, 19 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
       "link": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
       "published": "Fri, 18 Dec 2026 21:37:00 GMT",
@@ -221,6 +215,12 @@
       "link": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c?mod=rss_worldnews",
       "published": "Thu, 17 Dec 2026 14:52:00 GMT",
       "sentiment": 0.11333333333333333
+    },
+    {
+      "title": "He Couldn’t Watch His Men Die, So He Jumped in His Truck and Hit the Gas",
+      "link": "https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "sentiment": -0.07500000000000001
     },
     {
       "title": "Missed Warnings and Lax Oversight Put Lutnick in the Hot Seat",
@@ -385,16 +385,16 @@
       "sentiment": 0.07500000000000001
     },
     {
-      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
-      "link": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
-      "published": "Tue, 15 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.025
-    },
-    {
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
       "link": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=rss_worldnews",
       "published": "Sun, 20 Dec 2026 02:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+      "link": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
+      "published": "Tue, 15 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.025
     },
     {
       "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
@@ -403,16 +403,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
-      "link": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf?mod=rss_worldnews",
-      "published": "Sat, 12 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.2
+      "title": "The G-20 Summit Was the Trump Show—but Some World Leaders Tuned Out",
+      "link": "https://www.wsj.com/world/the-g-20-summit-was-the-trump-showbut-some-world-leaders-tuned-out-d461c8d0?mod=rss_worldnews",
+      "published": "Wed, 16 Dec 2026 02:50:00 GMT",
+      "sentiment": 0.0
     },
     {
-      "title": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
-      "link": "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c?mod=rss_worldnews",
-      "published": "Mon, 14 Dec 2026 01:00:00 GMT",
-      "sentiment": -0.16787878787878788
+      "title": "He Couldn’t Watch His Men Die, So He Jumped in His Truck and Hit the Gas",
+      "link": "https://www.wsj.com/world/ukraine-commander-rescue-07ac56dd?mod=rss_worldnews",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "sentiment": -0.07500000000000001
     },
     {
       "title": "How to Refinance a Car Loan in 6 Steps",
