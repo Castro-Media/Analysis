@@ -31,16 +31,16 @@
       "sentiment": 0.25
     },
     {
+      "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "published": "Mon, 21 Dec 2026 14:52:19 +0000",
+      "sentiment": 0.175
+    },
+    {
       "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
       "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
       "published": "Mon, 21 Dec 2026 08:45:38 +0000",
       "sentiment": -0.0063973063973064015
-    },
-    {
-      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-      "published": "Mon, 21 Dec 2026 10:52:00 +0000",
-      "sentiment": 0.19047619047619047
     },
     {
       "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
@@ -53,6 +53,12 @@
       "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
       "published": "Mon, 21 Dec 2026 10:14:39 +0000",
       "sentiment": 0.008838383838383833
+    },
+    {
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+      "published": "Mon, 21 Dec 2026 10:52:00 +0000",
+      "sentiment": 0.19047619047619047
     },
     {
       "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
@@ -79,12 +85,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "published": "Sun, 20 Dec 2026 08:53:31 +0000",
-      "sentiment": -0.15
-    },
-    {
       "title": "The Irreplaceable Eyewitness",
       "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
       "published": "Mon, 21 Dec 2026 10:03:09 +0000",
@@ -99,7 +99,7 @@
     {
       "title": "What If Dark Matter Doesn’t Actually Exist?",
       "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-      "published": "Mon, 21 Dec 2026 10:00:07 +0000",
+      "published": "Mon, 21 Dec 2026 14:24:14 +0000",
       "sentiment": 0.039999999999999994
     },
     {
@@ -137,6 +137,12 @@
       "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
       "published": "Sun, 20 Dec 2026 18:45:50 +0000",
       "sentiment": -0.2
+    },
+    {
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "published": "Sun, 20 Dec 2026 08:53:31 +0000",
+      "sentiment": -0.15
     },
     {
       "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
@@ -213,7 +219,7 @@
     {
       "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-      "published": "Fri, 18 Dec 2026 16:34:17 +0000",
+      "published": "Mon, 21 Dec 2026 14:26:26 +0000",
       "sentiment": 0.06875
     },
     {
@@ -335,18 +341,6 @@
       "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
       "published": "Thu, 17 Dec 2026 20:57:09 +0000",
       "sentiment": 0.027777777777777776
-    },
-    {
-      "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
-      "published": "Thu, 17 Dec 2026 22:05:02 +0000",
-      "sentiment": 0.09545454545454546
-    },
-    {
-      "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-      "published": "Thu, 17 Dec 2026 15:03:20 +0000",
-      "sentiment": 0.13636363636363635
     }
   ]
 }
