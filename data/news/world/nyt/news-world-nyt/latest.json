@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+      "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+      "published": "Mon, 21 Dec 2026 05:01:06 +0000",
+      "sentiment": 0.08484848484848484
+    },
+    {
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+      "published": "Mon, 21 Dec 2026 08:45:38 +0000",
+      "sentiment": -0.0063973063973064015
+    },
+    {
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+      "published": "Mon, 21 Dec 2026 05:01:09 +0000",
+      "sentiment": 0.19047619047619047
+    },
+    {
       "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
       "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
       "published": "Sun, 20 Dec 2026 18:41:30 +0000",
@@ -61,42 +79,6 @@
       "sentiment": 0.2833333333333334
     },
     {
-      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-      "published": "Sat, 19 Dec 2026 19:21:34 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "published": "Fri, 18 Dec 2026 13:58:02 +0000",
-      "sentiment": 0.0909090909090909
-    },
-    {
-      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-      "published": "Fri, 18 Dec 2026 16:34:17 +0000",
-      "sentiment": 0.06875
-    },
-    {
-      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-      "published": "Mon, 21 Dec 2026 05:01:15 +0000",
-      "sentiment": -0.0063973063973064015
-    },
-    {
-      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-      "published": "Mon, 21 Dec 2026 05:01:09 +0000",
-      "sentiment": 0.19047619047619047
-    },
-    {
-      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-      "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-      "published": "Mon, 21 Dec 2026 05:01:06 +0000",
-      "sentiment": 0.08484848484848484
-    },
-    {
       "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
       "link": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
       "published": "Sun, 20 Dec 2026 23:39:24 +0000",
@@ -139,6 +121,12 @@
       "sentiment": 0.6
     },
     {
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "published": "Sat, 19 Dec 2026 19:21:34 +0000",
+      "sentiment": -0.1
+    },
+    {
       "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
       "published": "Sun, 20 Dec 2026 17:24:19 +0000",
@@ -173,6 +161,12 @@
       "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
       "published": "Fri, 18 Dec 2026 16:21:49 +0000",
       "sentiment": 0.022272727272727267
+    },
+    {
+      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "published": "Fri, 18 Dec 2026 16:34:17 +0000",
+      "sentiment": 0.06875
     },
     {
       "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
@@ -239,6 +233,12 @@
       "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
       "published": "Fri, 18 Dec 2026 05:01:12 +0000",
       "sentiment": 0.10000000000000002
+    },
+    {
+      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "published": "Fri, 18 Dec 2026 13:58:02 +0000",
+      "sentiment": 0.0909090909090909
     },
     {
       "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
