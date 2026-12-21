@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 13:48:00 GMT",
+      "sentiment": 0.55
+    },
+    {
+      "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
+      "link": "https://www.wsj.com/business/autos/capital-one-nears-deal-for-vehicle-shopping-site-cars-com-d781fcb6?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 13:30:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:39:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
+      "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.26666666666666666
+    },
+    {
       "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
       "link": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 10:54:00 GMT",
@@ -13,28 +37,16 @@
       "sentiment": -0.13181818181818183
     },
     {
-      "title": "The Biggest Celebrity Divas Are Corporate Mascots",
-      "link": "https://www.wsj.com/business/media/the-biggest-celebrity-divas-are-corporate-mascots-acfe22e8?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.18888888888888888
-    },
-    {
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 02:21:00 GMT",
+      "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
+      "link": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 13:05:00 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
-      "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.05
-    },
-    {
-      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.55
+      "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
+      "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:01:00 GMT",
+      "sentiment": -0.2
     },
     {
       "title": "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion",
@@ -53,18 +65,6 @@
       "link": "https://www.wsj.com/business/telecom/french-telecom-companies-sign-nearly-21-7-billion-deal-to-buy-drahis-sfr-313fb437?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 08:08:00 GMT",
       "sentiment": 0.025
-    },
-    {
-      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-      "link": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
-      "link": "https://www.wsj.com/business/deals/german-aircraft-engine-supplier-mtu-aero-weighs-bid-for-u-k-s-melrose-81a307be?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 17:04:00 GMT",
-      "sentiment": 0.1
     },
     {
       "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
@@ -223,6 +223,12 @@
       "sentiment": 0.5
     },
     {
+      "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
+      "link": "https://www.wsj.com/business/deals/german-aircraft-engine-supplier-mtu-aero-weighs-bid-for-u-k-s-melrose-81a307be?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 17:04:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "LaGuardia Controllers Suspended, Not Fired, for Leaving Work Before Deadly Crash",
       "link": "https://www.wsj.com/business/airlines/laguardia-controllers-suspended-not-fired-for-leaving-work-before-deadly-crash-3ad2d959?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 21:01:00 GMT",
@@ -247,10 +253,10 @@
       "sentiment": -0.0875
     },
     {
-      "title": "American Airlines Is Creating a New Bottom Rung on Its Loyalty Ladder",
-      "link": "https://www.wsj.com/business/airlines/american-airlines-is-creating-a-new-bottom-rung-on-its-loyalty-ladder-690f3d1d?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 14:00:00 GMT",
-      "sentiment": 0.07878787878787878
+      "title": "We Asked CFOs About the Big Risks Facing the Economy. Here’s What They Said.",
+      "link": "https://www.wsj.com/cfo-journal/we-asked-cfos-about-the-big-risks-facing-the-economy-heres-what-they-said-9b44be1f?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:02:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Transforming Rolls-Royce’s Business Lines",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/three-tips-for-cfos-seeking-the-ceo-role-2c8ac295?mod=pls_whats_news_us_business_f",
       "published": "Wed, 16 Dec 2026 11:55:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "The Lesson a New CEO Learned Fending Off a Takeover Bid",
-      "link": "https://www.wsj.com/business/the-lesson-a-new-ceo-learned-fending-off-a-takeover-bid-92905a2a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 10:52:00 GMT",
-      "sentiment": 0.13636363636363635
     },
     {
       "title": "Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95",
@@ -313,6 +313,12 @@
       "sentiment": 0.04545454545454545
     },
     {
+      "title": "The Secret Inner Lives of Corporate Mascots",
+      "link": "https://www.wsj.com/business/media/the-biggest-celebrity-divas-are-corporate-mascots-acfe22e8?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.03333333333333334
+    },
+    {
       "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
       "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
       "published": "Sun, 20 Dec 2026 17:35:00 GMT",
@@ -337,9 +343,9 @@
       "sentiment": 0.35000000000000003
     },
     {
-      "title": "The Ex-CEO Who Saved Marvel From Doomsday",
-      "link": "https://www.wsj.com/articles/the-ex-ceo-who-saved-marvel-from-doomsday-6d28303b?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 11:06:00 GMT",
+      "title": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
+      "link": "https://www.wsj.com/logistics-report/nycs-amazon-bill-leaves-delivery-firms-in-limbo-d7e59073?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:14:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 20:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Last-Minute Import Surge Pushes Busiest U.S. Ports Toward Record Year",
-      "link": "https://www.wsj.com/logistics-report/last-minute-import-surge-pushes-busiest-u-s-ports-toward-record-year-03b8fce6?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 18:49:00 GMT",
-      "sentiment": 0.05
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
@@ -433,6 +433,18 @@
       "sentiment": 0.07045454545454545
     },
     {
+      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
+      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 02:21:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+      "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.05
+    },
+    {
       "title": "First, Don’t Bury Anyone Alive—U.S. Firm Comes to Grips With Its New Congo Mine",
       "link": "https://www.wsj.com/business/first-dont-bury-anyone-aliveu-s-firm-gets-to-grips-with-its-new-congo-mine-33fcecac?mod=pls_whats_news_us_business_f",
       "published": "Sun, 20 Dec 2026 17:00:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
-      "link": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 21:41:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-      "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 20:04:00 GMT",
-      "sentiment": 0.325
-    },
-    {
       "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
       "link": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=pls_whats_news_us_business_f",
       "published": "Sun, 20 Dec 2026 17:35:00 GMT",
@@ -475,6 +475,12 @@
       "sentiment": 0.19999999999999998
     },
     {
+      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 13:48:00 GMT",
+      "sentiment": 0.55
+    },
+    {
       "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
       "link": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=pls_whats_news_us_business_f",
       "published": "Sun, 20 Dec 2026 10:30:00 GMT",
@@ -485,12 +491,6 @@
       "link": "https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?mod=pls_whats_news_us_business_f",
       "published": "Sat, 19 Dec 2026 02:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.55
     },
     {
       "title": "Best Small-Business Loans in December 2026",
