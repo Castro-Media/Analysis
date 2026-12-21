@@ -283,10 +283,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "An obsolete dam in Ventura County is finally coming down",
-      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
+      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
+      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.1037037037037037
+      "sentiment": 0.17777777777777778
     },
     {
       "title": "UCLA vice chancellor likely threw objects, intimidated staff, report says. She denies claims",
@@ -301,10 +301,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
-      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
+      "title": "An obsolete dam in Ventura County is finally coming down",
+      "link": "https://www.latimes.com/environment/story/2026-12-17/matilija-dam-removal",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.17777777777777778
+      "sentiment": -0.1037037037037037
     },
     {
       "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
@@ -385,28 +385,16 @@
       "sentiment": 0.0
     },
     {
+      "title": "Calling the Shots: Smuggled phones in California state prisons",
+      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.3
+    },
+    {
       "title": "He bumped into one of LAPD's top cops — then faced a legal battle",
       "link": "https://www.latimes.com/california/story/2026-12-16/aidan-louie-german-hurtado-lapd-hallway-incident",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
-    },
-    {
-      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
-      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
@@ -415,16 +403,28 @@
       "sentiment": -0.11607142857142856
     },
     {
+      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
+      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15000000000000002
+    },
+    {
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "What's next for California's death penalty? High court leaves Newsom few moves",
       "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.024
-    },
-    {
-      "title": "Calling the Shots: Smuggled phones in California state prisons",
-      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.3
     },
     {
       "title": "L.A.'s beloved Last Bookstore says it's running out of money, asks for help to avoid closure",
@@ -493,6 +493,18 @@
       "sentiment": 0.15
     },
     {
+      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
+      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15
+    },
+    {
+      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
+      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.055
+    },
+    {
       "title": "LAUSD board sticks with deep cuts, will revisit in January amid expected state funding boost",
       "link": "https://www.latimes.com/california/story/2026-12-15/lausd-budget-deficit-dilemma-cuts-union-clash",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -505,12 +517,6 @@
       "sentiment": -0.12121212121212122
     },
     {
-      "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-      "link": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.055
-    },
-    {
       "title": "Top attorney parts ways with Los Angeles police union without explanation",
       "link": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
@@ -521,12 +527,6 @@
       "link": "https://www.latimes.com/environment/story/2026-12-15/becerra-wants-to-give-californians-free-electricity-at-noon-could-it-work",
       "published": "Tue, 15 Dec 2026 11:00:00 GMT",
       "sentiment": 0.1285714285714286
-    },
-    {
-      "title": "Chabria: They call it a 'prediction market.' It's still sports betting",
-      "link": "https://www.latimes.com/california/story/2026-12-15/players-win-lose-money-how-are-prediction-markets-not-gambling",
-      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15
     },
     {
       "title": "Dave Keuning says wife broke both feet in leap from window to protect infant during break-in",
