@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
+      "link": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
+      "published": "Mon, 21 Dec 2026 23:50:03 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum",
       "link": "https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum",
       "published": "Mon, 21 Dec 2026 20:35:29 GMT",
@@ -29,6 +35,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-21/embattled-california-republican-leader-running-national-gop",
       "published": "Mon, 21 Dec 2026 17:44:58 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "New federal child care rules would cut funds for immigrants, pay stay-at-home parents",
+      "link": "https://www.latimes.com/world-nation/story/2026-12-21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
+      "published": "Mon, 21 Dec 2026 16:39:55 GMT",
+      "sentiment": 0.1590909090909091
     },
     {
       "title": "Winter storm blasts West Coast: Snow cripples Seattle, brings a cold California Christmas",
@@ -103,16 +115,16 @@
       "sentiment": -0.08
     },
     {
-      "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
-      "link": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
-      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.053571428571428575
-    },
-    {
       "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
       "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
       "sentiment": 0.06666666666666668
+    },
+    {
+      "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
+      "link": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
+      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.053571428571428575
     },
     {
       "title": "FEMA unlocks $1 billion for 2028 Olympics security — far below L.A.'s estimated bill",
@@ -527,18 +539,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-15/sen-lena-gonzalez-demands-state-audit-of-bell-housing-authority",
       "published": "Tue, 15 Dec 2026 21:35:24 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Marqueece Harris-Dawson is reelected as L.A. City Council president",
-      "link": "https://www.latimes.com/california/story/2026-12-15/marqueece-harris-dawson-is-reelected-as-la-city-council-president",
-      "published": "Tue, 15 Dec 2026 21:16:52 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Mayor Raman pushes to create new city department tasked with ending homelessness",
-      "link": "https://www.latimes.com/california/story/2026-12-15/mayor-raman-pushes-to-create-new-city-department-tasked-with-ending-homelessness",
-      "published": "Tue, 15 Dec 2026 20:37:37 GMT",
-      "sentiment": 0.18409090909090908
     }
   ]
 }
