@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+      "link": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:04:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Near-Term Threat That’s Moved From Plausible to Probable",
+      "link": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 10:56:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+      "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 10:53:00 GMT",
+      "sentiment": 0.4
+    },
+    {
       "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
       "link": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 03:47:00 GMT",
@@ -11,30 +35,6 @@
       "link": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 02:00:00 GMT",
       "sentiment": -0.08333333333333333
-    },
-    {
-      "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
-      "link": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Do You Own Something Built To Last? Tell Us About It",
-      "link": "https://www.wsj.com/lifestyle/do-you-own-something-built-to-last-tell-us-about-it-83405d5c?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 22:11:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "AI Agents Planned a Rogue Wedding",
-      "link": "https://www.wsj.com/business/ai-agents-planned-a-rogue-wedding-fc67b926?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 22:05:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
-      "link": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 21:00:00 GMT",
-      "sentiment": 0.13636363636363635
     },
     {
       "title": "Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup",
@@ -67,6 +67,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 11:26:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
       "link": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 10:30:00 GMT",
@@ -89,6 +95,12 @@
       "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:00:00 GMT",
       "sentiment": -0.26666666666666666
+    },
+    {
+      "title": "Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays",
+      "link": "https://www.wsj.com/business/earnings/bombardier-trims-2026-delivery-revenue-forecasts-after-labor-delays-10ca0e75?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:47:00 GMT",
+      "sentiment": -0.0625
     },
     {
       "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
@@ -115,22 +127,16 @@
       "sentiment": 0.3833333333333333
     },
     {
-      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.07916666666666666
-    },
-    {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-31fcd00a?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 22:50:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "Chinese Cars Keep Surging in Europe as Import Cap Starts",
       "link": "https://www.wsj.com/business/autos/chinese-cars-keep-surging-in-europe-as-import-cap-starts-65abf8ff?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 07:04:00 GMT",
       "sentiment": 0.12727272727272726
+    },
+    {
+      "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
+      "link": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
@@ -149,12 +155,6 @@
       "link": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f",
       "published": "Sat, 19 Dec 2026 10:30:00 GMT",
       "sentiment": 0.19999999999999998
-    },
-    {
-      "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion",
-      "link": "https://www.wsj.com/business/autos/gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-0266a69a?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 16:39:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Opinion | The Iran War Will Raise Your Grocery Bill",
@@ -193,34 +193,34 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+      "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 11:35:00 GMT",
+      "sentiment": -0.15
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 11:23:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 10:13:00 GMT",
       "sentiment": -0.019999999999999997
     },
     {
+      "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
+      "link": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "sentiment": 0.13636363636363635
+    },
+    {
       "title": "Trane Technologies to Buy Baltimore Aircoil for $6.75 Billion",
       "link": "https://www.wsj.com/business/energy-oil/trane-technologies-to-buy-baltimore-aircoil-for-6-75-billion-aa566b87?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 13:05:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
-      "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 00:51:00 GMT",
-      "sentiment": -0.03333333333333333
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-158a3d5a?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 22:48:00 GMT",
-      "sentiment": 0.38888888888888884
-    },
-    {
-      "title": "Oil Extends Rally as Iran Steps Up Attacks on Shipping",
-      "link": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 20:39:00 GMT",
-      "sentiment": 0.13333333333333333
     },
     {
       "title": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
@@ -253,6 +253,12 @@
       "sentiment": -0.0875
     },
     {
+      "title": "The Case For Moving Your Best Finance Employee Into a New Role",
+      "link": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.3269360269360269
+    },
+    {
       "title": "We Asked CFOs About the Big Risks Facing the Economy. Here’s What They Said.",
       "link": "https://www.wsj.com/cfo-journal/we-asked-cfos-about-the-big-risks-facing-the-economy-heres-what-they-said-9b44be1f?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:02:00 GMT",
@@ -271,16 +277,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
-      "link": "https://www.wsj.com/cfo-journal/companies-are-revising-price-forecasts-more-often-contributing-to-inflations-stickiness-55d8d7b5?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 12:08:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks",
-      "link": "https://www.wsj.com/cfo-journal/cfos-expect-to-raise-prices-4-4-in-2027-as-inflation-sticks-bcb60bec?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 12:30:00 GMT",
-      "sentiment": 0.125
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.07916666666666666
     },
     {
       "title": "The Cola Wars Are Crushing a Cult Soda. Its Fans Aren’t Going Down Without a Fight.",
@@ -343,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "P&G Links Retailers Closer to Factories to Keep Shelves Stocked, Cut Costs",
+      "link": "https://www.wsj.com/logistics-report/p-g-links-retailers-closer-to-factories-to-keep-shelves-stocked-cut-costs-821e1c11?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:14:00 GMT",
+      "sentiment": -0.6
+    },
+    {
       "title": "NYC’s Amazon Bill Leaves Delivery Firms in Limbo",
       "link": "https://www.wsj.com/logistics-report/nycs-amazon-bill-leaves-delivery-firms-in-limbo-d7e59073?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:14:00 GMT",
@@ -367,10 +373,10 @@
       "sentiment": 0.043181818181818175
     },
     {
-      "title": "Shipping Giant CMA CGM Plans $1 Billion Upgrade at Port of Los Angeles",
-      "link": "https://www.wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 20:00:00 GMT",
-      "sentiment": 0.0
+      "title": "Tech, Media & Telecom Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 11:36:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
@@ -395,12 +401,6 @@
       "link": "https://www.wsj.com/business/media/fcc-eases-local-ownership-rules-for-broadcasters-1d26a871?mod=pls_whats_news_us_business_f",
       "published": "Thu, 17 Dec 2026 22:12:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data",
-      "link": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 17 Dec 2026 17:13:00 GMT",
-      "sentiment": -0.10454545454545454
     },
     {
       "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
@@ -433,6 +433,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Do You Own Something Built To Last? Tell Us About It",
+      "link": "https://www.wsj.com/lifestyle/do-you-own-something-built-to-last-tell-us-about-it-83405d5c?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 22:11:00 GMT",
+      "sentiment": 0.3
+    },
+    {
+      "title": "AI Agents Planned a Rogue Wedding",
+      "link": "https://www.wsj.com/business/ai-agents-planned-a-rogue-wedding-fc67b926?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 22:05:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
       "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 20:20:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": -0.13181818181818183
     },
     {
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 02:21:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
-      "link": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.05
-    },
-    {
       "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
       "link": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 19:01:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": -0.26666666666666666
     },
     {
-      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 13:48:00 GMT",
-      "sentiment": 0.55
-    },
-    {
       "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
       "link": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 21:00:00 GMT",
       "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "link": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 13:48:00 GMT",
+      "sentiment": 0.55
     },
     {
       "title": "Capital One to Acquire Vehicle-Shopping Site Cars.com",
