@@ -7,6 +7,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+      "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 22:01:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
       "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 11:35:00 GMT",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 12:06:00 GMT",
       "sentiment": -0.3333333333333333
-    },
-    {
-      "title": "The Mighty Dollar Will Dent Corporate Profits",
-      "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 11:41:00 GMT",
-      "sentiment": 0.16666666666666666
     },
     {
       "title": "America’s Drugmakers Can’t Quit China",
@@ -105,13 +105,19 @@
     {
       "title": "Auto & Transport Roundup: Market Talk",
       "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 17:33:00 GMT",
+      "published": "Tue, 22 Dec 2026 22:03:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 21:55:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
       "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 17:33:00 GMT",
+      "published": "Tue, 22 Dec 2026 21:54:00 GMT",
       "sentiment": 0.5
     },
     {
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 17:26:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 17:26:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -199,6 +199,12 @@
       "sentiment": 0.31666666666666665
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 21:58:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "Oil Futures Extend Gains As Middle East Attacks Multiply",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 21:03:00 GMT",
@@ -218,27 +224,21 @@
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 17:29:00 GMT",
-      "sentiment": 0.14285714285714285
-    },
-    {
-      "title": "Basic Materials Roundup: Market Talk",
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-519c5117?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 22:04:00 GMT",
       "sentiment": 0.2
+    },
+    {
+      "title": "The WSJ Dollar Index Falls 0.02% to 100.39",
+      "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 22:47:00 GMT",
+      "sentiment": -0.15555555555555556
     },
     {
       "title": "Dollar on Track for Best Year Since 2015",
       "link": "https://www.wsj.com/finance/currencies/dollar-on-track-for-best-year-since-2015-44f027f9?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 16:30:00 GMT",
       "sentiment": 1.0
-    },
-    {
-      "title": "Dollar Overbought, But Limited Appetite for Profit-Taking",
-      "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 13:25:00 GMT",
-      "sentiment": -0.0018707482993197213
     },
     {
       "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
@@ -289,6 +289,12 @@
       "sentiment": -0.16666666666666666
     },
     {
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
+      "published": "Mon, 21 Dec 2026 11:41:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
       "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
       "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 10:30:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 21:31:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
-      "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 14:00:00 GMT",
-      "sentiment": -0.25055555555555553
     },
     {
       "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
