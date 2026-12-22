@@ -55,28 +55,28 @@
       "sentiment": -0.19
     },
     {
-      "title": "Shaikin: 2027 is the year for L.A. leaders to decide if a gondola fits their Dodger Stadium vision",
-      "link": "https://www.latimes.com/sports/dodgers/story/2026-12-21/dodger-stadium-gondola-project-city-council-ed-reyes",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.020833333333333332
-    },
-    {
       "title": "Palisades' Santa Ynez Reservoir refilled after years of repairs",
       "link": "https://www.latimes.com/california/story/2026-12-21/palisades-santa-ynez-reservoir-refilled-after-years-of-repairs",
       "published": "Mon, 21 Dec 2026 12:00:00 GMT",
       "sentiment": 0.22499999999999998
     },
     {
-      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
-      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
-      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.23500000000000001
+      "title": "Shaikin: 2027 is the year for L.A. leaders to decide if a gondola fits their Dodger Stadium vision",
+      "link": "https://www.latimes.com/sports/dodgers/story/2026-12-21/dodger-stadium-gondola-project-city-council-ed-reyes",
+      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.020833333333333332
     },
     {
       "title": "Maximalism, Craftsman charm and clever ADUs: 18 of L.A.'s most unique homes in 2026",
       "link": "https://www.latimes.com/lifestyle/story/2026-12-21/most-popular-los-angeles-home-tours-of-2026",
       "published": "Mon, 21 Dec 2026 11:00:00 GMT",
       "sentiment": 0.4013888888888888
+    },
+    {
+      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
+      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
+      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.23500000000000001
     },
     {
       "title": "Arellano: How a San Diego bishop stared down immigration agents and sparked a faith revival",
@@ -109,12 +109,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
-      "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
-      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06666666666666668
-    },
-    {
       "title": "Raman puts pragmatism over politics in her first week as L.A. mayor",
       "link": "https://www.latimes.com/california/story/2026-12-20/raman-puts-pragmatism-over-politics-in-her-first-week-as-la-mayor",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
@@ -125,6 +119,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-20/trump-college-accreditation-changes-california-law-medical-schools",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08
+    },
+    {
+      "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
+      "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
+      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06666666666666668
     },
     {
       "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
@@ -463,10 +463,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
+      "sentiment": 0.3
     },
     {
       "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
@@ -475,10 +475,10 @@
       "sentiment": -0.5
     },
     {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
+      "sentiment": 0.15000000000000002
     },
     {
       "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
