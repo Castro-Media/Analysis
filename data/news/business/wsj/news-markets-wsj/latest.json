@@ -1,10 +1,16 @@
 {
   "entries": [
     {
-      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
-      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 10:02:57 GMT",
-      "sentiment": 0.5
+      "title": "Stock Market Today:  Chip Restrictions Send Tech Stocks Lower",
+      "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 09:56:07 GMT",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+      "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:35:00 GMT",
+      "sentiment": -0.15
     },
     {
       "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 11:41:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-      "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "America’s Drugmakers Can’t Quit China",
@@ -103,39 +103,39 @@
       "sentiment": -0.014772727272727276
     },
     {
-      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
-      "link": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.26666666666666666
-    },
-    {
       "title": "Financial Services Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-69daf746?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 22:06:00 GMT",
+      "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-106feace?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:42:00 GMT",
       "sentiment": 0.25
     },
     {
       "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-a689017a?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 22:04:00 GMT",
-      "sentiment": 0.3333333333333333
+      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:36:00 GMT",
+      "sentiment": 0.5
     },
     {
-      "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
-      "link": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 15:32:00 GMT",
-      "sentiment": 0.04583333333333333
+      "title": "Credit Markets Lack of Enthusiasm Worries Stock Investors",
+      "link": "https://www.wsj.com/finance/investing/credit-markets-lack-of-enthusiasm-worries-stock-investors-badd26be?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:31:00 GMT",
+      "sentiment": 0.75
     },
     {
-      "title": "DuPont to Acquire Healthcare Packaging Firm Nelipak From Kohlberg for $1.63 Billion",
-      "link": "https://www.wsj.com/business/dupont-to-acquire-healthcare-packaging-firm-nelipak-from-kohlberg-for-1-63-billion-be91d272?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 12:01:00 GMT",
-      "sentiment": -0.2
+      "title": "Health Care Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/health-care-roundup-market-talk-32134d0b?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:31:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Auto & Transport Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:26:00 GMT",
+      "sentiment": 0.5
     },
     {
       "title": "Nasdaq Futures Fall as Congress Moves to Restrict Chip Exports",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 09:37:00 GMT",
+      "published": "Tue, 22 Dec 2026 12:47:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -199,6 +199,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-adf7ee09?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:50:00 GMT",
+      "sentiment": 0.14285714285714285
+    },
+    {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:23:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Still Biggest Swing Factor for Asian Macro Outlook",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 09:49:00 GMT",
@@ -217,22 +229,10 @@
       "sentiment": 0.2
     },
     {
-      "title": "Crude Futures Settle Higher in Choppy Trade",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 20:37:00 GMT",
-      "sentiment": -0.07999999999999999
-    },
-    {
-      "title": "Gold Futures Settle Lower As Yields Rise",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 19:32:00 GMT",
-      "sentiment": -0.08333333333333333
-    },
-    {
-      "title": "Singapore Dollar Consolidates Ahead of Key U.S. Data",
+      "title": "Dollar Trades Steady Ahead of U.S. Data",
       "link": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 02:39:00 GMT",
-      "sentiment": 0.0
+      "published": "Tue, 22 Dec 2026 12:16:00 GMT",
+      "sentiment": 0.059722222222222225
     },
     {
       "title": "Euro Could Struggle Against Dollar Due to Strong U.S. Economy",
@@ -259,6 +259,12 @@
       "sentiment": -0.1
     },
     {
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 12:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
       "link": "https://www.wsj.com/finance/regulation/bank-of-america-jpmorgan-capital-requirements-left-unchanged-ahead-of-new-rule-75ce5c1f?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 22:36:00 GMT",
@@ -283,10 +289,10 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "Companies Tied to Dodgers Owner Mark Walter Get Reprieve in Federal Criminal Probe",
-      "link": "https://www.wsj.com/finance/regulation/guggenheim-walter-insurers-are-told-they-are-no-longer-target-subject-in-criminal-probe-8ab6a1a2?mod=rss_markets_main",
-      "published": "Wed, 16 Dec 2026 11:46:00 GMT",
-      "sentiment": -0.4
+      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+      "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
+      "published": "Mon, 21 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=rss_markets_main",
       "published": "Fri, 18 Dec 2026 14:00:00 GMT",
       "sentiment": -0.25055555555555553
-    },
-    {
-      "title": "The Year That AI Tanked the Corporate Bond Market",
-      "link": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.125
     },
     {
       "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
