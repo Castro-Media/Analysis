@@ -1,12 +1,6 @@
 {
   "entries": [
     {
-      "title": "Arellano: Cigars, bare-knuckle politics and communion: Inside the dual life of Downey's political kingmaker",
-      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
       "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
       "link": "https://www.latimes.com/california/story/2026-12-22/donald-trump-chessmaster",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
@@ -23,6 +17,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-22/trove-of-documents-released-60-years-after-ruben-salazar-killing",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.3333333333333333
+    },
+    {
+      "title": "Arellano: Cigars, bare-knuckle politics and communion: Inside the dual life of Downey's political kingmaker",
+      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "'Love Island' stars adopt peacock-palling turkey from Pasadena shelter",
@@ -385,6 +385,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
+      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
+      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.17777777777777778
+    },
+    {
       "title": "UCLA vice chancellor likely threw objects, intimidated staff, report says. She denies claims",
       "link": "https://www.latimes.com/california/story/2026-12-17/ucla-vice-chancellor-uc-policy-violations-investigation",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
@@ -395,12 +401,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-17/california-sues-chino-valley-unified-transgender-sports-ban",
       "published": "Thu, 17 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Trump won't be on 2027 parks pass. It's putting one California woman out of business, and she's thrilled",
-      "link": "https://www.latimes.com/california/story/2026-12-17/trump-wont-be-on-2027-parks-pass-its-putting-one-california-woman-out-of-business-shes-thrilled",
-      "published": "Thu, 17 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.17777777777777778
     },
     {
       "title": "Orange County's long-delayed, much-maligned rail line set to open. Will anyone ride it?",
@@ -487,22 +487,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
-      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "title": "Calling the Shots: Smuggled phones in California state prisons",
+      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.15000000000000002
-    },
-    {
-      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
-      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
-      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.3
+      "sentiment": -0.3
     },
     {
       "title": "'They robbed us in plain sight': Corruption scandal shocks residents for its alleged brazenness",
@@ -511,16 +499,28 @@
       "sentiment": -0.11607142857142856
     },
     {
+      "title": "Sheriff's Department is reviewing how it handles restraining orders, Luna says",
+      "link": "https://www.latimes.com/california/story/2026-12-16/sheriffs-dept-is-reviewing-how-it-handles-restraining-orders-luna-says",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.5
+    },
+    {
+      "title": "Congress approves U.S.-minted silver and gold coins for L.A. Summer Olympics",
+      "link": "https://www.latimes.com/california/story/2026-12-16/congress-oks-u-s-minted-silver-gold-coins-for-la-summer-olympics",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.15000000000000002
+    },
+    {
+      "title": "Car crashes have taken more lives than homicides in L.A. this year, report shows",
+      "link": "https://www.latimes.com/california/story/2026-12-16/traffic-deaths-on-pace-to-outnumber-homicides-los-angeles-report",
+      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "What's next for California's death penalty? High court leaves Newsom few moves",
       "link": "https://www.latimes.com/california/story/2026-12-16/newsom-death-penalty-next-move",
       "published": "Wed, 16 Dec 2026 11:00:00 GMT",
       "sentiment": 0.024
-    },
-    {
-      "title": "Calling the Shots: Smuggled phones in California state prisons",
-      "link": "https://www.latimes.com/california/story/2026-12-16/calling-shots-smuggled-phones-in-california-state-prisons",
-      "published": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.3
     },
     {
       "title": "He bumped into one of LAPD's top cops — then faced a legal battle",

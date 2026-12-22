@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "S&P Lowers Nvidia’s Credit Rating",
+      "link": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 17:47:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "How JetBlue’s $3.6 Billion Bet on Spirit Airlines Backfired",
+      "link": "https://www.wsj.com/business/airlines/how-jetblues-3-6-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 17:24:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
       "link": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 13:24:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 10:53:00 GMT",
       "sentiment": 0.4
-    },
-    {
-      "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
-      "link": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 03:47:00 GMT",
-      "sentiment": -0.03333333333333333
-    },
-    {
-      "title": "Corporate America’s Hidden Army of Executives With National-Security Clearances",
-      "link": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 02:00:00 GMT",
-      "sentiment": -0.08333333333333333
     },
     {
       "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -67,12 +67,6 @@
       "sentiment": -0.15555555555555556
     },
     {
-      "title": "Auto & Transport Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-ccb0514d?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 11:26:00 GMT",
-      "sentiment": 0.5
-    },
-    {
       "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
       "link": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 10:30:00 GMT",
@@ -97,16 +91,16 @@
       "sentiment": -0.26666666666666666
     },
     {
-      "title": "Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays",
-      "link": "https://www.wsj.com/business/earnings/bombardier-trims-2026-delivery-revenue-forecasts-after-labor-delays-10ca0e75?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 12:47:00 GMT",
-      "sentiment": -0.0625
-    },
-    {
       "title": "Kering to Take $1.28 Billion Hit From Valentino Stake Write-Down",
       "link": "https://www.wsj.com/business/retail/kering-to-take-1-28-billion-hit-from-valentino-stake-write-down-0c3ad2d8?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 07:23:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "Bombardier Trims 2026 Delivery, Revenue Forecasts After Labor Delays",
+      "link": "https://www.wsj.com/business/earnings/bombardier-trims-2026-delivery-revenue-forecasts-after-labor-delays-10ca0e75?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:47:00 GMT",
+      "sentiment": -0.0625
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -125,6 +119,12 @@
       "link": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 12:54:00 GMT",
       "sentiment": 0.3833333333333333
+    },
+    {
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.07916666666666666
     },
     {
       "title": "Chinese Cars Keep Surging in Europe as Import Cap Starts",
@@ -193,9 +193,15 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 17:32:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
       "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 15:16:00 GMT",
+      "published": "Tue, 22 Dec 2026 16:35:00 GMT",
       "sentiment": -0.019999999999999997
     },
     {
@@ -203,12 +209,6 @@
       "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 11:35:00 GMT",
       "sentiment": -0.15
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 11:23:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
@@ -277,10 +277,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.07916666666666666
+      "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
+      "link": "https://www.wsj.com/cfo-journal/companies-are-revising-price-forecasts-more-often-contributing-to-inflations-stickiness-55d8d7b5?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 17 Dec 2026 12:08:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "The Cola Wars Are Crushing a Cult Soda. Its Fans Aren’t Going Down Without a Fight.",
@@ -373,10 +373,10 @@
       "sentiment": 0.043181818181818175
     },
     {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 11:36:00 GMT",
-      "sentiment": 0.5
+      "title": "Microsoft Says Xbox Outage Taking Longer Than Expected to Resolve",
+      "link": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 16:53:00 GMT",
+      "sentiment": 0.021590909090909084
     },
     {
       "title": "AT&T to Spend $75 Million on Cybersecurity After FCC Probe Into Data Breach",
@@ -433,6 +433,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
+      "link": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 03:47:00 GMT",
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "Corporate America’s Hidden Army of Executives With National-Security Clearances",
+      "link": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.08333333333333333
+    },
+    {
       "title": "Do You Own Something Built To Last? Tell Us About It",
       "link": "https://www.wsj.com/lifestyle/do-you-own-something-built-to-last-tell-us-about-it-83405d5c?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 22:11:00 GMT",
@@ -451,18 +463,6 @@
       "sentiment": 0.25
     },
     {
-      "title": "The Morning Risk Report: Nvidia’s China Boom Relied on Compliance Shortcuts, Lax Oversight",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 12:39:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia Supercharged Southeast Asia Sales Through Firms Tied to China",
-      "link": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 10:51:00 GMT",
-      "sentiment": -0.13181818181818183
-    },
-    {
       "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
       "link": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 19:01:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": 0.13636363636363635
     },
     {
-      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
-      "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
-      "sentiment": -0.26666666666666666
-    },
-    {
       "title": "Corporate America’s Hidden Army of Executives With National-Security Clearances",
       "link": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 02:00:00 GMT",
       "sentiment": -0.08333333333333333
+    },
+    {
+      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
+      "link": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.26666666666666666
     },
     {
       "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
