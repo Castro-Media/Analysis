@@ -1,10 +1,52 @@
 {
   "entries": [
     {
-      "title": "Chicago cook left mistress with blood-curdling injuries during grisly homicide: prosecutors",
+      "title": "Three dead, including 10-year-old, in horrific California crash with speeding teens: cops",
+      "link": "https://nypost.com/2026/12/23/us-news/elk-grove-teen-car-crash-leaves-2-women-child-dead-ahead-of-holidays/",
+      "published": "Wed, 23 Dec 2026 10:51:06 -0500",
+      "sentiment": -0.44166666666666665
+    },
+    {
+      "title": "Amazon, Uber score legal victory as judge blocks Adams-era NYC law protecting delivery workers",
+      "link": "https://nypost.com/2026/12/23/business/amazon-uber-score-legal-victory-as-judge-blocks-adams-era-nyc-law-protecting-delivery-workers/",
+      "published": "Wed, 23 Dec 2026 10:35:35 -0500",
+      "sentiment": 0.375
+    },
+    {
+      "title": "Tornado in Texas kills at least one person as massive storm system slams 35 states ahead of holidays",
+      "link": "https://nypost.com/2026/12/23/us-news/tornado-ravages-east-texas-as-fatal-christmas-week-storm-targets-over-35-states/",
+      "published": "Wed, 23 Dec 2026 10:22:46 -0500",
+      "sentiment": -0.15
+    },
+    {
+      "title": "No Christmas plans? How to have a holly jolly time in NYC — whether you celebrate or not",
+      "link": "https://nypost.com/2026/12/23/lifestyle/affordable-nyc-things-to-do-on-christmas-eve-and-christmas-day/",
+      "published": "Wed, 23 Dec 2026 10:22:07 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Christa Pike’s botched execution left her with rotten and dissolved flesh, sister reveals",
+      "link": "https://nypost.com/2026/12/23/us-news/gruesome-aftermath-of-christa-pikes-botched-execution-revealed-by-her-sister/",
+      "published": "Wed, 23 Dec 2026 10:21:22 -0500",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Trump shares Clint Eastwood’s 2012 RNC ‘empty chair’ roast of Obama in tribute to late actor",
+      "link": "https://nypost.com/2026/12/23/us-news/trump-shares-clint-eastwoods-2012-rnc-empty-chair-roast-of-obama-in-tribute-to-late-actor/",
+      "published": "Wed, 23 Dec 2026 10:20:40 -0500",
+      "sentiment": -0.04999999999999999
+    },
+    {
+      "title": "Iconic SoCal surf spot closed after beach collapse leaves man with serious injuries — as family reveals terrifying moment cliff gave way",
+      "link": "https://nypost.com/2026/12/23/us-news/san-onofre-embankment-collapse-injures-surfer-cole-gonia-closes-surf-beach/",
+      "published": "Wed, 23 Dec 2026 10:00:00 -0500",
+      "sentiment": -0.23333333333333334
+    },
+    {
+      "title": "Grisly details about slain mistress’s body revealed as Chicago stadium cook charged with murder",
       "link": "https://nypost.com/2026/12/23/us-news/chicago-cook-left-mistress-with-blood-curdling-injuries-during-grisly-homicide-prosecutors/",
       "published": "Wed, 23 Dec 2026 09:54:58 -0500",
-      "sentiment": -0.5
+      "sentiment": -1.0
     },
     {
       "title": "Blood-soaked woman tries to escape SUV in LA as man beats her, then speeds off with her still inside",
@@ -71,48 +113,6 @@
       "link": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
       "published": "Wed, 23 Dec 2026 07:54:03 -0500",
       "sentiment": -0.05793650793650794
-    },
-    {
-      "title": "DHS boss Mullin orders Somali refugees to self-deport by Feb. 15 or be forced home",
-      "link": "https://nypost.com/2026/12/23/us-news/dhs-boss-mullin-orders-somali-refugees-to-self-deport-by-feb-15-or-be-forced-home/",
-      "published": "Wed, 23 Dec 2026 07:01:17 -0500",
-      "sentiment": -0.30000000000000004
-    },
-    {
-      "title": "New Yorkers cannot settle for a subway that’s dirty, unsafe and frightening — not to mention expensive",
-      "link": "https://nypost.com/2026/12/23/lifestyle/new-yorkers-cannot-settle-for-a-subway-thats-dirty-unsafe-and-frightening-not-to-mention-expensive/",
-      "published": "Wed, 23 Dec 2026 06:00:00 -0500",
-      "sentiment": -0.2212121212121212
-    },
-    {
-      "title": "The Post’s 225 icons: The Naked Cowboy bares it all for NYC",
-      "link": "https://nypost.com/2026/12/23/us-news/the-posts-225-icons-the-naked-cowboy-bares-it-all-for-nyc/",
-      "published": "Wed, 23 Dec 2026 06:00:00 -0500",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Residents of NYC affordable housing hit with 28% hikes — and Mamdani’s ‘rent freeze’ can’t help them",
-      "link": "https://nypost.com/2026/12/23/us-news/nyc-affordable-housing-residents-hit-with-28-hikes-and-mamdanis-rent-freeze-cant-help/",
-      "published": "Wed, 23 Dec 2026 06:00:00 -0500",
-      "sentiment": 0.08
-    },
-    {
-      "title": "TSA discovers knife concealed inside knee guards at Baltimore airport",
-      "link": "https://nypost.com/2026/12/23/us-news/tsa-discovers-knife-concealed-inside-knee-guards-at-airport-at-baltimore-airport/",
-      "published": "Wed, 23 Dec 2026 05:15:00 -0500",
-      "sentiment": -0.1875
-    },
-    {
-      "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
-      "link": "https://nypost.com/2026/12/23/us-news/pulitzer-winning-novelist-william-kennedy-master-of-albany-tales-dead-at-98/",
-      "published": "Wed, 23 Dec 2026 04:33:08 -0500",
-      "sentiment": 0.6666666666666666
-    },
-    {
-      "title": "Chicago stadium cook charged with murdering, dismembering woman he was having affair with before FaceTiming wife",
-      "link": "https://nypost.com/2026/12/23/us-news/chicago-man-melvin-hathorn-arrested-year-after-allegedly-murdering-mistress-jenna-thompson/",
-      "published": "Wed, 23 Dec 2026 02:55:42 -0500",
-      "sentiment": 0.0
     }
   ]
 }
