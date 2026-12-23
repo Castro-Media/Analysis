@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
+      "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 17:03:00 GMT",
+      "sentiment": 0.4
+    },
+    {
       "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 12:44:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 01:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-      "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 01:00:00 GMT",
-      "sentiment": -0.1
     },
     {
       "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
@@ -193,22 +193,22 @@
       "sentiment": -0.04999999999999999
     },
     {
+      "title": "Energy & Utilities Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-217ad817?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 17:28:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 17:10:00 GMT",
+      "sentiment": 0.004761904761904765
+    },
+    {
       "title": "U.S. Crude Oil Supplies Post Weekly Increase",
       "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-supplies-post-weekly-increase-c4ad62f8?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 16:18:00 GMT",
       "sentiment": -0.05833333333333333
-    },
-    {
-      "title": "Oil Prices Fall After Trump Rules out Immediate Military Action Against Iran",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 13:25:00 GMT",
-      "sentiment": 0.004761904761904765
-    },
-    {
-      "title": "Energy & Utilities Roundup: Market Talk",
-      "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-217ad817?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 11:50:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Energy & Utilities Roundup: Market Talk",
@@ -343,6 +343,12 @@
       "sentiment": 0.32999999999999996
     },
     {
+      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+      "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.1
+    },
+    {
       "title": "P&G Links Retailers Closer to Factories to Keep Shelves Stocked, Cut Costs",
       "link": "https://www.wsj.com/logistics-report/p-g-links-retailers-closer-to-factories-to-keep-shelves-stocked-cut-costs-821e1c11?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 12:14:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 18:17:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "CMA CGM Plans $1 Billion Port of L.A. Terminal Expansion",
-      "link": "https://www.wsj.com/logistics-report/cma-cgm-plans-1-billion-port-of-l-a-terminal-expansion-c80d034f?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 12:06:00 GMT",
-      "sentiment": 0.043181818181818175
     },
     {
       "title": "Microsoft Resolves Xbox Outage, Citing Server Issue",
