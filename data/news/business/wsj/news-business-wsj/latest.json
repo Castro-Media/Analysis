@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "title": "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids",
+      "link": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.0975
+    },
+    {
+      "title": "Klaus Schwab Left a Year Ago, but Is Still Trying to Steer the World Economic Forum",
+      "link": "https://www.wsj.com/business/klaus-schwab-left-a-year-ago-but-is-still-trying-to-steer-the-world-economic-forum-fae5a6a4?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.05000000000000001
+    },
+    {
+      "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
+      "link": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+      "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.1
+    },
+    {
       "title": "S&P Lowers Nvidia’s Credit Rating",
       "link": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 21:45:00 GMT",
@@ -11,30 +35,6 @@
       "link": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 17:24:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-      "link": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 13:24:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 12:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Near-Term Threat That’s Moved From Plausible to Probable",
-      "link": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 10:56:00 GMT",
-      "sentiment": 0.5
-    },
-    {
-      "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
-      "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 10:53:00 GMT",
-      "sentiment": 0.4
     },
     {
       "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
@@ -259,6 +259,12 @@
       "sentiment": 0.3269360269360269
     },
     {
+      "title": "The Near-Term Threat That’s Moved From Plausible to Probable",
+      "link": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 10:56:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "We Asked CFOs About the Big Risks Facing the Economy. Here’s What They Said.",
       "link": "https://www.wsj.com/cfo-journal/we-asked-cfos-about-the-big-risks-facing-the-economy-heres-what-they-said-9b44be1f?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:02:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/transforming-rolls-royces-business-lines-0ac02151?mod=pls_whats_news_us_business_f",
       "published": "Fri, 18 Dec 2026 11:57:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-      "link": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=pls_whats_news_us_business_f",
-      "published": "Fri, 18 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.07916666666666666
     },
     {
       "title": "The Cola Wars Are Crushing a Cult Soda. Its Fans Aren’t Going Down Without a Fight.",
@@ -433,6 +433,24 @@
       "sentiment": 0.0
     },
     {
+      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+      "link": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 13:24:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 12:34:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
+      "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 22 Dec 2026 10:53:00 GMT",
+      "sentiment": 0.4
+    },
+    {
       "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
       "link": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 03:47:00 GMT",
@@ -443,24 +461,6 @@
       "link": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 02:00:00 GMT",
       "sentiment": -0.08333333333333333
-    },
-    {
-      "title": "Do You Own Something Built To Last? Tell Us About It",
-      "link": "https://www.wsj.com/lifestyle/do-you-own-something-built-to-last-tell-us-about-it-83405d5c?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 22:11:00 GMT",
-      "sentiment": 0.3
-    },
-    {
-      "title": "AI Agents Planned a Rogue Wedding",
-      "link": "https://www.wsj.com/business/ai-agents-planned-a-rogue-wedding-fc67b926?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 22:05:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
-      "link": "https://www.wsj.com/politics/policy/spacex-stock-trump-accounts-4f020580?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 20:20:00 GMT",
-      "sentiment": 0.25
     },
     {
       "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
@@ -481,16 +481,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
-      "link": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 21:00:00 GMT",
-      "sentiment": 0.13636363636363635
-    },
-    {
       "title": "How JetBlue’s $3.8 Billion Bet on Spirit Airlines Backfired",
       "link": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 17:24:00 GMT",
       "sentiment": 0.0
+    },
+    {
+      "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
+      "link": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 21 Dec 2026 21:00:00 GMT",
+      "sentiment": 0.13636363636363635
     },
     {
       "title": "Best Small-Business Loans in December 2026",
