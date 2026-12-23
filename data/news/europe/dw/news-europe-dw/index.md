@@ -9,7 +9,7 @@ folder: news-europe-dw
 url: https://rss.dw.com/rdf/rss-en-eu
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-23T00:57
+last_fetched: 2026-12-23T02:54
 description: Europe News from Deutsche Welle
 link: https://www.dw.com
 ---
