@@ -3,12 +3,12 @@
     {
       "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
-      "published": "Wed, 23 Dec 2026 10:12:22 +0000",
+      "published": "Wed, 23 Dec 2026 11:21:00 +0000",
       "sentiment": -0.05
     },
     {
       "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/for-decades-he-unclogged-mexico-citys-sewers-no-one-wants-to-replace-him.html",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
       "published": "Wed, 23 Dec 2026 05:00:21 +0000",
       "sentiment": 0.1
     },
@@ -23,6 +23,24 @@
       "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
       "published": "Wed, 23 Dec 2026 05:01:07 +0000",
       "sentiment": 0.22000000000000003
+    },
+    {
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "published": "Wed, 23 Dec 2026 10:50:00 +0000",
+      "sentiment": 0.12878787878787878
+    },
+    {
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "published": "Wed, 23 Dec 2026 10:59:23 +0000",
+      "sentiment": -0.1625
+    },
+    {
+      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "published": "Wed, 23 Dec 2026 11:01:04 +0000",
+      "sentiment": -0.18888888888888888
     },
     {
       "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
@@ -43,12 +61,6 @@
       "sentiment": 0.005681818181818177
     },
     {
-      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "published": "Wed, 23 Dec 2026 10:16:02 +0000",
-      "sentiment": 0.03409090909090909
-    },
-    {
       "title": "What to Know About the Anti-Government Protests in Israel",
       "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
       "published": "Wed, 23 Dec 2026 09:50:53 +0000",
@@ -56,21 +68,9 @@
     },
     {
       "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/that-name-brand-jewelry-under-the-christmas-tree-might-be-pawnshop-gold.html",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
       "published": "Wed, 23 Dec 2026 10:02:09 +0000",
       "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "published": "Tue, 22 Dec 2026 13:04:17 +0000",
-      "sentiment": -0.03749999999999999
-    },
-    {
-      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
-      "published": "Tue, 22 Dec 2026 10:00:39 +0000",
-      "sentiment": 0.5
     },
     {
       "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
@@ -85,12 +85,6 @@
       "sentiment": -0.19090909090909092
     },
     {
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-      "published": "Wed, 23 Dec 2026 10:50:00 +0000",
-      "sentiment": 0.12878787878787878
-    },
-    {
       "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
       "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
       "published": "Wed, 23 Dec 2026 10:27:36 +0000",
@@ -101,6 +95,12 @@
       "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
       "published": "Tue, 22 Dec 2026 21:00:05 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "published": "Wed, 23 Dec 2026 10:16:02 +0000",
+      "sentiment": 0.03409090909090909
     },
     {
       "title": "A.I. vs. a Killer Disease",
@@ -139,6 +139,12 @@
       "sentiment": -0.08333333333333333
     },
     {
+      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "published": "Tue, 22 Dec 2026 13:04:17 +0000",
+      "sentiment": -0.03749999999999999
+    },
+    {
       "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
       "link": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
       "published": "Tue, 22 Dec 2026 10:01:41 +0000",
@@ -155,6 +161,12 @@
       "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
       "published": "Tue, 22 Dec 2026 19:28:12 +0000",
       "sentiment": 0.2
+    },
+    {
+      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+      "published": "Tue, 22 Dec 2026 10:00:39 +0000",
+      "sentiment": 0.5
     },
     {
       "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
@@ -335,12 +347,6 @@
       "link": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
       "published": "Sun, 20 Dec 2026 18:45:50 +0000",
       "sentiment": -0.2
-    },
-    {
-      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "published": "Sun, 20 Dec 2026 08:53:31 +0000",
-      "sentiment": -0.15
     }
   ]
 }
