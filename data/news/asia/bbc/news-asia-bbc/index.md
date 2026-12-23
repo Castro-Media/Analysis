@@ -9,7 +9,7 @@ folder: news-asia-bbc
 url: http://feeds.bbci.co.uk/news/world/asia/rss.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-22T22:55
+last_fetched: 2026-12-23T00:57
 description: BBC News Asia
 link: http://bbc.co.uk
 ---
