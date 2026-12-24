@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "SpaceX acknowledged it throttled some Ukrainian drone forces, and Anthropic’s staff is struggling to keep up with AI agents. Read more in today’s What’s News newsletter:",
+      "link": "https://www.wsj.com/politics/policy/spacex-confirms-it-was-behind-starlink-slowdowns-in-ukraine-117d41a0?mod=rss_socialeconomyfeed",
+      "published": "Wed, 23 Dec 2026 23:01:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-largely-steady-ahead-of-u-s-inflation-data-4beba572?mod=rss_socialeconomyfeed",
       "published": "Wed, 23 Dec 2026 19:40:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed",
       "published": "Wed, 23 Dec 2026 15:03:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "U.S. Jobless Claims Were Unchanged Last Week",
-      "link": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-were-unchanged-last-week-09da0e4e?mod=rss_socialeconomyfeed",
-      "published": "Wed, 23 Dec 2026 14:06:00 GMT",
-      "sentiment": 0.04545454545454545
     },
     {
       "title": "U.S., Europe Falter as Asia Prospers, Business Surveys Show",
@@ -187,6 +187,12 @@
       "sentiment": -0.16666666666666666
     },
     {
+      "title": "U.S. Jobless Claims Were Unchanged Last Week",
+      "link": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-were-unchanged-last-week-09da0e4e?mod=rss_socialeconomyfeed",
+      "published": "Wed, 23 Dec 2026 14:06:00 GMT",
+      "sentiment": 0.04545454545454545
+    },
+    {
       "title": "U.S. Jobless Claims Drop",
       "link": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-drop-2752b601?mod=rss_socialeconomyfeed",
       "published": "Thu, 17 Dec 2026 14:17:00 GMT",
@@ -209,12 +215,6 @@
       "link": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed",
       "published": "Fri, 04 Dec 2026 17:09:00 GMT",
       "sentiment": 0.09166666666666667
-    },
-    {
-      "title": "Canada Unemployment Rate Drops to 6.4% in November",
-      "link": "https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c?mod=rss_socialeconomyfeed",
-      "published": "Fri, 04 Dec 2026 16:44:00 GMT",
-      "sentiment": 0.05
     }
   ]
 }
