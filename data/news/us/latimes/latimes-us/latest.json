@@ -1,22 +1,22 @@
 {
   "entries": [
     {
-      "title": "Veterinarian says Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
-      "link": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.18333333333333335
-    },
-    {
-      "title": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
-      "link": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03333333333333333
-    },
-    {
       "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
       "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31666666666666665
+    },
+    {
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+      "link": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.18333333333333335
     },
     {
       "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
@@ -25,10 +25,10 @@
       "sentiment": 0.5
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "title": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
+      "link": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
+      "sentiment": -0.03333333333333333
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -109,12 +109,6 @@
       "sentiment": -0.5
     },
     {
-      "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
-      "link": "https://www.latimes.com/california/story/2026-12-23/bloody-christmas-lapd-scandal-that-became-turning-point-for-department",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.6000000000000001
-    },
-    {
       "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
       "link": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
@@ -137,6 +131,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": 0.00909090909090908
+    },
+    {
+      "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
+      "link": "https://www.latimes.com/california/story/2026-12-23/bloody-christmas-lapd-scandal-that-became-turning-point-for-department",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.6000000000000001
     },
     {
       "title": "Clint Eastwood's complicated, colorful political history in California",
