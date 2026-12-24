@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
+      "link": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 24 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Amazon Made One of the Year’s Buzziest Movies—Then Refused to Release It",
+      "link": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 24 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.39999999999999997
+    },
+    {
+      "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
+      "link": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 24 Dec 2026 01:00:00 GMT",
+      "sentiment": -0.2916666666666667
+    },
+    {
       "title": "California’s Long-Dormant Oil Patch Is Showing Signs of Life",
       "link": "https://www.wsj.com/business/energy-oil/californias-long-dormant-oil-patch-is-showing-signs-of-life-e7dd8e13?mod=pls_whats_news_us_business_f",
       "published": "Thu, 24 Dec 2026 00:00:00 GMT",
@@ -17,24 +35,6 @@
       "link": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 20:12:00 GMT",
       "sentiment": -0.20000000000000004
-    },
-    {
-      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
-      "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 17:03:00 GMT",
-      "sentiment": 0.4
-    },
-    {
-      "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 12:44:00 GMT",
-      "sentiment": 0.1875
-    },
-    {
-      "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
-      "link": "https://www.wsj.com/business/a-fire-brought-gofundmes-ceo-closer-to-his-customers-6793523e?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 10:52:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
@@ -259,6 +259,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "A Fire Brought GoFundMe’s CEO Closer to His Customers",
+      "link": "https://www.wsj.com/business/a-fire-brought-gofundmes-ceo-closer-to-his-customers-6793523e?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 10:52:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "The Case For Moving Your Best Finance Employee Into a New Role",
       "link": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/we-asked-cfos-about-the-big-risks-facing-the-economy-heres-what-they-said-9b44be1f?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 12:02:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "AI, M&A, the Economy: What More Than 400 CEOs Expect in 2027",
-      "link": "https://www.wsj.com/cio-journal/ai-m-a-the-economy-what-more-than-400-ceos-expect-in-2027-511a0230?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 21 Dec 2026 10:54:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "The Cola Wars Are Crushing a Cult Soda. Its Fans Aren’t Going Down Without a Fight.",
@@ -433,6 +433,18 @@
       "sentiment": 0.0
     },
     {
+      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
+      "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 17:03:00 GMT",
+      "sentiment": 0.4
+    },
+    {
+      "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 12:44:00 GMT",
+      "sentiment": 0.1875
+    },
+    {
       "title": "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids",
       "link": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 02:00:00 GMT",
@@ -451,28 +463,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-      "link": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 13:24:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "The Morning Risk Report: Congress Passes Chip Export Controls",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-congress-passes-chip-export-controls-a4c9f735?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 12:34:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
       "link": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=pls_whats_news_us_business_f",
       "published": "Wed, 23 Dec 2026 01:00:00 GMT",
       "sentiment": -0.1
-    },
-    {
-      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
-      "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 23 Dec 2026 17:03:00 GMT",
-      "sentiment": 0.4
     },
     {
       "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
@@ -481,16 +475,22 @@
       "sentiment": -0.20000000000000004
     },
     {
+      "title": "Why Cyclists Pay $30,000 for These One-of-a-Kind Bikes",
+      "link": "https://www.wsj.com/articles/why-cyclists-pay-30-000-for-these-one-of-a-kind-bikes-ccf93ca1?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 17:03:00 GMT",
+      "sentiment": 0.4
+    },
+    {
       "title": "How JetBlue’s $3.8 Billion Bet on Spirit Airlines Backfired",
       "link": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 17:24:00 GMT",
       "sentiment": 0.0
     },
     {
-      "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
-      "link": "https://www.wsj.com/health/healthcare/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-49f11778?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 21:13:00 GMT",
-      "sentiment": 0.2722222222222222
+      "title": "The New Shopping Scam: Fake Websites",
+      "link": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 23 Dec 2026 23:00:00 GMT",
+      "sentiment": -0.10272727272727274
     },
     {
       "title": "Best Small-Business Loans in December 2026",
