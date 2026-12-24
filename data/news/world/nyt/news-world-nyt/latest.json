@@ -15,8 +15,20 @@
     {
       "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
       "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-      "published": "Thu, 24 Dec 2026 10:27:31 +0000",
+      "published": "Thu, 24 Dec 2026 15:47:45 +0000",
       "sentiment": 0.2
+    },
+    {
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "published": "Thu, 24 Dec 2026 14:43:45 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "link": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "published": "Thu, 24 Dec 2026 15:05:28 +0000",
+      "sentiment": -0.3
     },
     {
       "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
@@ -31,6 +43,12 @@
       "sentiment": 0.1
     },
     {
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "published": "Wed, 23 Dec 2026 15:46:51 +0000",
+      "sentiment": 0.22000000000000003
+    },
+    {
       "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
       "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
       "published": "Thu, 24 Dec 2026 08:58:13 +0000",
@@ -41,12 +59,6 @@
       "link": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
       "published": "Thu, 24 Dec 2026 10:00:21 +0000",
       "sentiment": -0.022222222222222237
-    },
-    {
-      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-      "published": "Wed, 23 Dec 2026 15:46:51 +0000",
-      "sentiment": 0.22000000000000003
     },
     {
       "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
@@ -73,24 +85,6 @@
       "sentiment": 0.03333333333333333
     },
     {
-      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-      "published": "Wed, 23 Dec 2026 16:35:58 +0000",
-      "sentiment": -0.18888888888888888
-    },
-    {
-      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
-      "published": "Wed, 23 Dec 2026 17:23:30 +0000",
-      "sentiment": -0.21111111111111105
-    },
-    {
-      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-      "published": "Thu, 24 Dec 2026 14:43:45 +0000",
-      "sentiment": 0.2
-    },
-    {
       "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
       "link": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
       "published": "Thu, 24 Dec 2026 10:03:23 +0000",
@@ -109,6 +103,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+      "published": "Wed, 23 Dec 2026 17:23:30 +0000",
+      "sentiment": -0.21111111111111105
+    },
+    {
       "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
       "link": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
       "published": "Wed, 23 Dec 2026 16:31:44 +0000",
@@ -119,6 +119,12 @@
       "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
       "published": "Wed, 23 Dec 2026 14:35:45 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "published": "Wed, 23 Dec 2026 16:35:58 +0000",
+      "sentiment": -0.18888888888888888
     },
     {
       "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
@@ -323,12 +329,6 @@
       "link": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
       "published": "Mon, 21 Dec 2026 10:03:09 +0000",
       "sentiment": 0.42499999999999993
-    },
-    {
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-      "published": "Tue, 22 Dec 2026 14:13:49 +0000",
-      "sentiment": -0.05
     }
   ]
 }
