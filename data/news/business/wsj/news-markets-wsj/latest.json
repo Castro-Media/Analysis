@@ -7,6 +7,18 @@
       "sentiment": 0.075
     },
     {
+      "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+      "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+      "published": "Thu, 24 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.26666666666666666
+    },
+    {
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main",
+      "published": "Thu, 24 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.26227272727272727
+    },
+    {
       "title": "Chip Stocks Swing On Trump Question",
       "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
       "published": "Wed, 23 Dec 2026 21:26:00 GMT",
@@ -29,18 +41,6 @@
       "link": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main",
       "published": "Wed, 23 Dec 2026 10:30:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
-      "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 22:01:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
-      "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
-      "published": "Tue, 22 Dec 2026 11:35:00 GMT",
-      "sentiment": -0.15
     },
     {
       "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
@@ -105,8 +105,14 @@
     {
       "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
       "link": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main",
-      "published": "Thu, 24 Dec 2026 09:44:00 GMT",
+      "published": "Thu, 24 Dec 2026 10:44:00 GMT",
       "sentiment": 0.5333333333333333
+    },
+    {
+      "title": "Basic Materials Roundup: Market Talk",
+      "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
+      "published": "Thu, 24 Dec 2026 10:18:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Auto & Transport Roundup: Market Talk",
@@ -125,12 +131,6 @@
       "link": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main",
       "published": "Wed, 23 Dec 2026 15:03:00 GMT",
       "sentiment": 0.3
-    },
-    {
-      "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
-      "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_markets_main",
-      "published": "Wed, 23 Dec 2026 10:50:00 GMT",
-      "sentiment": 0.04444444444444443
     },
     {
       "title": "Stock Futures Edge Higher After U.S., China Extend Trade Truce",
@@ -229,10 +229,10 @@
       "sentiment": -0.07499999999999998
     },
     {
-      "title": "Euro Stays Weak Against Dollar on Expectations of January Fed Rate Hike",
+      "title": "Dollar Holds Near 21-Month High on January Fed Hike Bets",
       "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-      "published": "Thu, 24 Dec 2026 09:13:00 GMT",
-      "sentiment": -0.11928571428571429
+      "published": "Thu, 24 Dec 2026 10:09:00 GMT",
+      "sentiment": 0.079
     },
     {
       "title": "Dollar Rises After U.S. Inflation Data",
@@ -289,6 +289,18 @@
       "sentiment": -0.014772727272727276
     },
     {
+      "title": "Wall Street’s Greatest Fear for 2027? AI-Powered Cyberattacks",
+      "link": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 22:01:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+      "link": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main",
+      "published": "Tue, 22 Dec 2026 11:35:00 GMT",
+      "sentiment": -0.15
+    },
+    {
       "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
       "link": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main",
       "published": "Tue, 22 Dec 2026 10:53:00 GMT",
@@ -305,18 +317,6 @@
       "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
       "published": "Mon, 21 Dec 2026 12:06:00 GMT",
       "sentiment": -0.3333333333333333
-    },
-    {
-      "title": "The Mighty Dollar Will Dent Corporate Profits",
-      "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 11:41:00 GMT",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-      "link": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=rss_markets_main",
-      "published": "Mon, 21 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
