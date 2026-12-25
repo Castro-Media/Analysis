@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Rain on the Rose Parade is likely again, with major storm expected next week",
+      "link": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
+      "published": "Fri, 25 Dec 2026 21:37:36 GMT",
+      "sentiment": 0.030357142857142857
+    },
+    {
       "title": "Landslide shuts down Pacific Coast Highway near Malibu",
       "link": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu",
       "published": "Fri, 25 Dec 2026 17:57:07 GMT",
@@ -91,16 +97,16 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
       "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
       "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.31666666666666665
+    },
+    {
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14375
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -545,12 +551,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-17/california-advances-quartz-countertop-ban-to-fight-silicosis-epidemic",
       "published": "Fri, 18 Dec 2026 02:43:35 GMT",
       "sentiment": -0.17499999999999996
-    },
-    {
-      "title": "Feds swarm home of man accused of kicking ICE officer in the face, post social media taunt",
-      "link": "https://www.latimes.com/california/story/2026-12-17/video-la-man-kicked-ice-officer-in-face-federal-charges",
-      "published": "Fri, 18 Dec 2026 02:30:09 GMT",
-      "sentiment": 0.26666666666666666
     }
   ]
 }
