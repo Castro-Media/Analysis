@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "link": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886?mod=rss_worldnews",
+      "published": "Fri, 25 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.15000000000000002
+    },
+    {
+      "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+      "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+      "published": "Fri, 25 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Europe Races to Guard Its Energy Grid From Attack",
       "link": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3?mod=rss_worldnews",
       "published": "Thu, 24 Dec 2026 16:50:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/world/trump-weighs-military-force-in-cuba-as-top-advisers-warn-of-risks-bda5339d?mod=rss_worldnews",
       "published": "Thu, 24 Dec 2026 11:01:00 GMT",
       "sentiment": 0.2
-    },
-    {
-      "title": "U.S. Extends Trade Truce With China to July",
-      "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
-      "published": "Thu, 24 Dec 2026 07:08:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-      "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
-      "sentiment": 0.4166666666666667
     },
     {
       "title": "Iraq Feels the Squeeze as American Pressure on Iran Builds",
@@ -103,6 +103,12 @@
       "sentiment": -0.0625
     },
     {
+      "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+      "link": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
+      "published": "Thu, 24 Dec 2026 04:29:00 GMT",
+      "sentiment": 0.4166666666666667
+    },
+    {
       "title": "Latin America Is Running Out of Workers to Feed the World",
       "link": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade?mod=rss_worldnews",
       "published": "Thu, 24 Dec 2026 03:00:00 GMT",
@@ -119,12 +125,6 @@
       "link": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
       "published": "Tue, 22 Dec 2026 18:55:00 GMT",
       "sentiment": -0.0625
-    },
-    {
-      "title": "See How Mexico’s Cartels Broke Into Pieces—and Came Back Deadlier",
-      "link": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846?mod=rss_worldnews",
-      "published": "Tue, 22 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.15
     },
     {
       "title": "U.K. Government Cut Borrowing in November",
@@ -235,6 +235,12 @@
       "sentiment": 0.16
     },
     {
+      "title": "U.S. Extends Trade Truce With China to July",
+      "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+      "published": "Thu, 24 Dec 2026 07:08:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles",
       "link": "https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews",
       "published": "Wed, 23 Dec 2026 04:00:00 GMT",
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43?mod=rss_worldnews",
       "published": "Wed, 23 Dec 2026 02:00:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
-      "link": "https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews",
-      "published": "Tue, 22 Dec 2026 11:55:00 GMT",
-      "sentiment": -0.25
     },
     {
       "title": "U.S. Envoys Say Prisoner Swap Is Sign of Progress in Talks to End Ukraine War",
@@ -383,12 +383,6 @@
       "link": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_worldnews",
       "published": "Wed, 23 Dec 2026 10:50:00 GMT",
       "sentiment": 0.04444444444444443
-    },
-    {
-      "title": "Allies and Rivals Unite Against U.S. Chip Crackdown",
-      "link": "https://www.wsj.com/politics/policy/allies-and-rivals-unite-against-u-s-chip-crackdown-28b6a83c?mod=rss_worldnews",
-      "published": "Tue, 22 Dec 2026 22:19:00 GMT",
-      "sentiment": 0.45
     },
     {
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
