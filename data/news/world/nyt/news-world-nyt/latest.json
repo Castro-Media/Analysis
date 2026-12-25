@@ -7,10 +7,22 @@
       "sentiment": 0.024999999999999994
     },
     {
-      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
-      "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
-      "published": "Fri, 25 Dec 2026 05:01:20 +0000",
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "published": "Fri, 25 Dec 2026 05:01:31 +0000",
+      "sentiment": -0.013615319865319867
+    },
+    {
+      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+      "published": "Fri, 25 Dec 2026 05:01:28 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+      "published": "Fri, 25 Dec 2026 05:01:18 +0000",
+      "sentiment": 0.5
     },
     {
       "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
@@ -19,10 +31,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-      "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-      "published": "Fri, 25 Dec 2026 05:01:18 +0000",
-      "sentiment": 0.5
+      "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+      "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+      "published": "Fri, 25 Dec 2026 05:01:20 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "published": "Thu, 24 Dec 2026 18:10:23 +0000",
+      "sentiment": 0.225
     },
     {
       "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
@@ -35,12 +53,6 @@
       "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
       "published": "Thu, 24 Dec 2026 23:06:11 +0000",
       "sentiment": 0.2
-    },
-    {
-      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
-      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-      "published": "Thu, 24 Dec 2026 18:10:23 +0000",
-      "sentiment": 0.225
     },
     {
       "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
@@ -67,21 +79,15 @@
       "sentiment": 0.0
     },
     {
-      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
-      "published": "Fri, 25 Dec 2026 05:01:31 +0000",
-      "sentiment": -0.013615319865319867
-    },
-    {
-      "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-      "published": "Fri, 25 Dec 2026 05:01:28 +0000",
-      "sentiment": 0.0
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "published": "Wed, 23 Dec 2026 15:47:29 +0000",
+      "sentiment": 0.1
     },
     {
       "title": "Photos: Christmas Celebrations Around the World",
       "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "published": "Fri, 25 Dec 2026 06:04:33 +0000",
+      "published": "Fri, 25 Dec 2026 08:48:49 +0000",
       "sentiment": 0.35
     },
     {
@@ -205,12 +211,6 @@
       "sentiment": 0.22000000000000003
     },
     {
-      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "published": "Wed, 23 Dec 2026 15:47:29 +0000",
-      "sentiment": 0.1
-    },
-    {
       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
       "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
       "published": "Tue, 22 Dec 2026 21:00:05 +0000",
@@ -311,6 +311,24 @@
       "link": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
       "published": "Tue, 22 Dec 2026 10:01:37 +0000",
       "sentiment": 0.30000000000000004
+    },
+    {
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "published": "Tue, 22 Dec 2026 19:28:12 +0000",
+      "sentiment": 0.2
+    },
+    {
+      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+      "published": "Tue, 22 Dec 2026 10:00:39 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+      "published": "Tue, 22 Dec 2026 10:40:42 +0000",
+      "sentiment": 0.2066666666666667
     }
   ]
 }
