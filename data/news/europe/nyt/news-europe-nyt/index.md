@@ -9,7 +9,7 @@ folder: news-europe-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/Europe.xml
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-24T22:55
+last_fetched: 2026-12-25T00:56
 description: Europe News from the New York Times
 link: https://www.nytimes.com
 ---
