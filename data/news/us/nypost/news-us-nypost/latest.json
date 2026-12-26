@@ -1,6 +1,60 @@
 {
   "entries": [
     {
+      "title": "California’s iconic Rose Parade faces rare second straight soaking as powerful storm threatens New Years chaos",
+      "link": "https://nypost.com/2026/12/26/us-news/rose-parade-2027-faces-heavy-rain-as-atmospheric-river-threatens-southern-california/",
+      "published": "Sat, 26 Dec 2026 15:26:40 -0500",
+      "sentiment": 0.1575994318181818
+    },
+    {
+      "title": "Rare tornado warning issued for California coast as frightening storm sweeps in",
+      "link": "https://nypost.com/2026/12/26/us-news/tornado-warning-issued-for-bay-area-as-storm-settles-in/",
+      "published": "Sat, 26 Dec 2026 15:17:06 -0500",
+      "sentiment": -0.04583333333333334
+    },
+    {
+      "title": "‘Evil’ Texas aunt charged with shaking fussy niece to death",
+      "link": "https://nypost.com/2026/12/26/us-news/texas-caregiver-rosemary-rodriguez-accused-of-shaking-22-month-old-niece-to-death/",
+      "published": "Sat, 26 Dec 2026 15:10:03 -0500",
+      "sentiment": -0.7000000000000001
+    },
+    {
+      "title": "Coastal storm set to batter NYC, tri-state area with heavy rain, 50 mph wind gusts before giving way to clear NYE",
+      "link": "https://nypost.com/2026/12/26/us-news/coastal-storm-set-to-batter-nyc-with-heavy-rain-and-50-mph-wind-gusts-before-dry-nye/",
+      "published": "Sat, 26 Dec 2026 15:04:29 -0500",
+      "sentiment": -0.012727272727272743
+    },
+    {
+      "title": "Dozens of LA speed cameras shift into high gear with fines up to $500 — here’s how to spot them",
+      "link": "https://nypost.com/2026/12/26/lifestyle/la-speed-cameras-slapping-drivers-with-fines-of-up-to-500-heres-how-to-spot-them/",
+      "published": "Sat, 26 Dec 2026 14:52:10 -0500",
+      "sentiment": 0.08
+    },
+    {
+      "title": "Inside the 7 hours that turned JonBenét Ramsey’s disappearance into a 30-year-old mystery",
+      "link": "https://nypost.com/2026/12/26/us-news/inside-the-seven-hours-that-turned-jonbenet-ramseys-disappearance-into-a-mystery/",
+      "published": "Sat, 26 Dec 2026 14:49:44 -0500",
+      "sentiment": -0.2318181818181818
+    },
+    {
+      "title": "Why Bigfoot researchers believe bombshell file dump could lead to more deeply kept gov’t secrets",
+      "link": "https://nypost.com/2026/12/26/us-news/bigfoot-researchers-believe-file-dump-could-lead-to-deeply-kept-govt-secrets/",
+      "published": "Sat, 26 Dec 2026 14:48:04 -0500",
+      "sentiment": 0.125
+    },
+    {
+      "title": "Tiffany Haddish returns to LA comedy club that fed her when she was homeless 30 years ago",
+      "link": "https://nypost.com/2026/12/26/us-news/tiffany-haddish-returns-to-hollywood-laugh-factory-that-fed-her-while-homeless/",
+      "published": "Sat, 26 Dec 2026 14:17:02 -0500",
+      "sentiment": 0.275
+    },
+    {
+      "title": "Lake Tahoe hit with avalanche warning as fierce weekend storm unleashes heavy snow and howling winds",
+      "link": "https://nypost.com/2026/12/26/us-news/sierra-winter-storm-warning-avalanche-watch-issued-for-lake-tahoe-area/",
+      "published": "Sat, 26 Dec 2026 14:02:55 -0500",
+      "sentiment": 0.01874999999999999
+    },
+    {
       "title": "NYC pol moves to stop Mamdani’s sneaky contracts after Post exposé — as secret deals continue to pile up",
       "link": "https://nypost.com/2026/12/26/us-news/nyc-councilman-demands-audit-pushes-bill-after-post-exposes-27m-in-shady-mamdani-contracts/",
       "published": "Sat, 26 Dec 2026 13:50:51 -0500",
@@ -19,7 +73,7 @@
       "sentiment": 0.27499999999999997
     },
     {
-      "title": "Masked shoplifter hits same Queens Starbucks three times in a week with no repercussions: ‘Life in a Democratic city’",
+      "title": "Masked shoplifter in plastic poncho ransacks same NYC Starbucks 3 days in a row — with no repercussions: ‘Life in a Democratic city’",
       "link": "https://nypost.com/2026/12/26/us-news/masked-shoplifter-in-plastic-poncho-feasts-at-queens-starbucks-with-no-repercussions-life-in-a-democratic-city/",
       "published": "Sat, 26 Dec 2026 13:13:01 -0500",
       "sentiment": 0.0
@@ -65,60 +119,6 @@
       "link": "https://nypost.com/2026/12/26/us-news/cubas-communist-regime-falling-apart-white-house/",
       "published": "Sat, 26 Dec 2026 12:26:22 -0500",
       "sentiment": -0.1111111111111111
-    },
-    {
-      "title": "Wild video shows ICE agents chasing people through California train station — before fare gates stop them in their tracks",
-      "link": "https://nypost.com/2026/12/26/us-news/video-shows-apparent-ice-agents-struggling-with-fare-gates-at-california-bart-station/",
-      "published": "Sat, 26 Dec 2026 12:24:54 -0500",
-      "sentiment": -0.08333333333333333
-    },
-    {
-      "title": "‘Disoriented’ Arctic seabird found in Brooklyn after ‘mistaking wet pavement for water’",
-      "link": "https://nypost.com/2026/12/26/us-news/disoriented-arctic-seabird-found-in-brooklyn-after-mistaking-wet-pavement-for-water/",
-      "published": "Sat, 26 Dec 2026 12:08:37 -0500",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "NYC charter principal groomed, sexually abused 12-year-old — and school let him come back to work: suit",
-      "link": "https://nypost.com/2026/12/26/us-news/nyc-school-failed-to-protect-girl-from-alleged-sex-abuser/",
-      "published": "Sat, 26 Dec 2026 11:44:57 -0500",
-      "sentiment": -0.24000000000000005
-    },
-    {
-      "title": "California woman accused of repeatedly stabbing man in the head and neck as 2 kids sat in car on Christmas Eve",
-      "link": "https://nypost.com/2026/12/26/us-news/vallejo-woman-accused-of-stabbing-man-in-front-of-two-children-on-christmas-eve/",
-      "published": "Sat, 26 Dec 2026 11:33:14 -0500",
-      "sentiment": -0.35
-    },
-    {
-      "title": "Cardinal Justin Rigali, former Philadelphia archbishop, dies on Christmas Day at 91",
-      "link": "https://nypost.com/2026/12/26/us-news/cardinal-justin-rigali-former-archbishop-of-philadelphia-and-st-louis-dead-at-91/",
-      "published": "Sat, 26 Dec 2026 11:17:45 -0500",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump shares Post column while putting NYC subways on notice in pair of Christmas posts",
-      "link": "https://nypost.com/2026/12/26/us-news/trump-put-nyc-subways-on-notice-in-christmas-posts-including-post-column/",
-      "published": "Sat, 26 Dec 2026 10:41:07 -0500",
-      "sentiment": -0.39166666666666666
-    },
-    {
-      "title": "Mamdani gives boost to controversial mosque hosting hundreds of migrant delivery riders over concerns of locals",
-      "link": "https://nypost.com/2026/12/26/us-news/zohran-mamdani-gives-boost-to-controversial-nyc-mosque-over-concerns-of-locals/",
-      "published": "Sat, 26 Dec 2026 10:16:39 -0500",
-      "sentiment": 0.55
-    },
-    {
-      "title": "Iconic California thrill ride now faces the wrecking ball after string of horrifying injuries",
-      "link": "https://nypost.com/2026/12/26/us-news/six-flags-magic-mountain-appears-poised-to-demolish-x2-roller-coaster-linked-to-deaths-and-brain-injuries/",
-      "published": "Sat, 26 Dec 2026 10:00:00 -0500",
-      "sentiment": 0.033333333333333326
-    },
-    {
-      "title": "Famed California coastal highway closed indefinitely — here’s why cleanup will be a nightmare",
-      "link": "https://nypost.com/2026/12/26/us-news/malibu-pch-landslide-forces-indefinite-closure-as-unstable-cliffs-threaten-cleanup-crews/",
-      "published": "Sat, 26 Dec 2026 09:30:00 -0500",
-      "sentiment": -0.1
     }
   ]
 }
