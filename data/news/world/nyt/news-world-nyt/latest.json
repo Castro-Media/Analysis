@@ -7,10 +7,10 @@
       "sentiment": 0.25
     },
     {
-      "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "published": "Sat, 26 Dec 2026 20:26:42 +0000",
-      "sentiment": -0.010101010101010102
+      "published": "Sat, 26 Dec 2026 22:42:03 +0000",
+      "sentiment": 0.1497159090909091
     },
     {
       "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
@@ -39,7 +39,7 @@
     {
       "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
       "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "published": "Sat, 26 Dec 2026 10:54:18 +0000",
+      "published": "Sat, 26 Dec 2026 22:27:05 +0000",
       "sentiment": -0.15555555555555556
     },
     {
@@ -83,6 +83,12 @@
       "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
       "published": "Fri, 25 Dec 2026 05:01:28 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "published": "Sat, 26 Dec 2026 22:26:50 +0000",
+      "sentiment": -0.1
     },
     {
       "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
@@ -305,18 +311,6 @@
       "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
       "published": "Wed, 23 Dec 2026 18:31:57 +0000",
       "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
-      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
-      "published": "Wed, 23 Dec 2026 10:19:19 +0000",
-      "sentiment": 0.08125
-    },
-    {
-      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
-      "link": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
-      "published": "Wed, 23 Dec 2026 15:46:51 +0000",
-      "sentiment": 0.22000000000000003
     }
   ]
 }
