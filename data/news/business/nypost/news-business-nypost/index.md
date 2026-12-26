@@ -9,7 +9,7 @@ folder: news-business-nypost
 url: https://nypost.com/business/feed/
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-26T10:55
+last_fetched: 2026-12-26T11:56
 description: Business News from the New York Post
 link: null
 ---
