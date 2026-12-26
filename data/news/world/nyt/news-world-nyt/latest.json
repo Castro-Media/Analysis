@@ -7,16 +7,34 @@
       "sentiment": 0.25
     },
     {
-      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-      "published": "Fri, 25 Dec 2026 19:26:08 +0000",
-      "sentiment": 0.2
-    },
-    {
       "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
       "link": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
       "published": "Sat, 26 Dec 2026 05:01:08 +0000",
       "sentiment": 0.07619047619047618
+    },
+    {
+      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+      "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "published": "Sat, 26 Dec 2026 10:01:33 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+      "published": "Sat, 26 Dec 2026 10:01:56 +0000",
+      "sentiment": 0.12666666666666665
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "published": "Sat, 26 Dec 2026 10:08:14 +0000",
+      "sentiment": -0.15555555555555556
+    },
+    {
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "published": "Fri, 25 Dec 2026 19:26:08 +0000",
+      "sentiment": 0.2
     },
     {
       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
@@ -67,6 +85,18 @@
       "sentiment": 0.5
     },
     {
+      "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "published": "Sat, 26 Dec 2026 10:00:29 +0000",
+      "sentiment": 0.14444444444444446
+    },
+    {
+      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+      "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "published": "Fri, 25 Dec 2026 10:01:22 +0000",
+      "sentiment": 0.016666666666666663
+    },
+    {
       "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
       "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
       "published": "Fri, 25 Dec 2026 10:01:02 +0000",
@@ -83,12 +113,6 @@
       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
       "published": "Fri, 25 Dec 2026 05:01:20 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "published": "Fri, 25 Dec 2026 10:01:22 +0000",
-      "sentiment": 0.016666666666666663
     },
     {
       "title": "Photos: Christmas Celebrations Around the World",
@@ -299,30 +323,6 @@
       "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
       "published": "Tue, 22 Dec 2026 19:28:05 +0000",
       "sentiment": -0.08
-    },
-    {
-      "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
-      "published": "Sat, 26 Dec 2026 00:15:15 +0000",
-      "sentiment": -0.20000000000000004
-    },
-    {
-      "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-      "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-      "published": "Tue, 22 Dec 2026 21:00:49 +0000",
-      "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
-      "published": "Tue, 22 Dec 2026 17:41:30 +0000",
-      "sentiment": 0.1375
-    },
-    {
-      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
-      "published": "Tue, 22 Dec 2026 16:46:23 +0000",
-      "sentiment": 0.044444444444444446
     }
   ]
 }
