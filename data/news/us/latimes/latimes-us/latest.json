@@ -103,6 +103,18 @@
       "sentiment": 0.11875
     },
     {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
+    },
+    {
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14375
+    },
+    {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
       "link": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
@@ -119,18 +131,6 @@
       "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -229,16 +229,16 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
-      "link": "https://www.latimes.com/california/story/2026-12-23/bloody-christmas-lapd-scandal-that-became-turning-point-for-department",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.6000000000000001
-    },
-    {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
       "link": "https://www.latimes.com/environment/story/2026-12-23/deep-sea-robots-shocking-el-nino-climax",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": -0.5
+    },
+    {
+      "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
+      "link": "https://www.latimes.com/california/story/2026-12-23/bloody-christmas-lapd-scandal-that-became-turning-point-for-department",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.6000000000000001
     },
     {
       "title": "Clint Eastwood's complicated, colorful political history in California",
@@ -289,12 +289,6 @@
       "sentiment": 0.025000000000000005
     },
     {
-      "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
-      "link": "https://www.latimes.com/california/story/2026-12-22/donald-trump-chessmaster",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
       "title": "Trove of documents released decades after icon Ruben Salazar's slaying sparked outrage",
       "link": "https://www.latimes.com/california/story/2026-12-22/trove-of-documents-released-60-years-after-ruben-salazar-killing",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
@@ -311,6 +305,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08333333333333336
+    },
+    {
+      "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
+      "link": "https://www.latimes.com/california/story/2026-12-22/donald-trump-chessmaster",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "'Love Island' stars adopt peacock-palling turkey from Pasadena shelter",
