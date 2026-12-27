@@ -1,10 +1,22 @@
 {
   "entries": [
     {
-      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
-      "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
-      "published": "Sun, 27 Dec 2026 05:01:10 +0000",
-      "sentiment": 0.0
+      "title": "How Ukraine Is Fighting Russia Around the World",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+      "published": "Sun, 27 Dec 2026 10:00:59 +0000",
+      "sentiment": 0.11904761904761905
+    },
+    {
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "link": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+      "published": "Sun, 27 Dec 2026 10:01:57 +0000",
+      "sentiment": 0.19999999999999998
+    },
+    {
+      "title": "In Yemen, an Ancient Port City Girds for War",
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+      "published": "Sun, 27 Dec 2026 10:01:02 +0000",
+      "sentiment": -0.05
     },
     {
       "title": "Will Serbia’s New Government Take On Russia?",
@@ -16,6 +28,12 @@
       "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
       "link": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
       "published": "Sun, 27 Dec 2026 05:01:17 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+      "link": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+      "published": "Sun, 27 Dec 2026 05:01:10 +0000",
       "sentiment": 0.0
     },
     {
@@ -61,22 +79,10 @@
       "sentiment": 0.12666666666666665
     },
     {
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "published": "Sat, 26 Dec 2026 22:27:05 +0000",
-      "sentiment": -0.15555555555555556
-    },
-    {
       "title": "What to Know About the Anti-Government Protests in Israel",
       "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
       "published": "Sat, 26 Dec 2026 13:32:54 +0000",
       "sentiment": -0.8
-    },
-    {
-      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-      "published": "Sat, 26 Dec 2026 15:45:54 +0000",
-      "sentiment": -0.09523809523809523
     },
     {
       "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
@@ -97,10 +103,22 @@
       "sentiment": 0.712121212121212
     },
     {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "link": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "published": "Sat, 26 Dec 2026 22:27:05 +0000",
+      "sentiment": -0.15555555555555556
+    },
+    {
       "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
       "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
       "published": "Sat, 26 Dec 2026 20:18:06 +0000",
       "sentiment": 0.04545454545454545
+    },
+    {
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "published": "Sat, 26 Dec 2026 15:45:54 +0000",
+      "sentiment": -0.09523809523809523
     },
     {
       "title": "King Charles Warns of A.I. Dangers in Christmas Address",
@@ -299,18 +317,6 @@
       "link": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
       "published": "Wed, 23 Dec 2026 16:35:58 +0000",
       "sentiment": -0.18888888888888888
-    },
-    {
-      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
-      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
-      "published": "Thu, 24 Dec 2026 08:58:13 +0000",
-      "sentiment": -0.1625
-    },
-    {
-      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
-      "published": "Thu, 24 Dec 2026 02:24:32 +0000",
-      "sentiment": 0.12878787878787878
     }
   ]
 }
