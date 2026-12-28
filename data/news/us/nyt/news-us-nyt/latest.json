@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
+      "link": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
+      "published": "Mon, 28 Dec 2026 22:27:26 +0000",
+      "sentiment": -0.5
+    },
+    {
+      "title": "How an Evidence Sample and Genetic Genealogy Cracked a 1970 Killing",
+      "link": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
+      "published": "Mon, 28 Dec 2026 22:08:44 +0000",
+      "sentiment": 0.1375
+    },
+    {
+      "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
+      "link": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html",
+      "published": "Mon, 28 Dec 2026 22:09:50 +0000",
+      "sentiment": 0.21212121212121213
+    },
+    {
       "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
       "link": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
       "published": "Mon, 28 Dec 2026 21:23:12 +0000",
@@ -9,7 +27,7 @@
     {
       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
       "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "published": "Mon, 28 Dec 2026 21:29:53 +0000",
+      "published": "Mon, 28 Dec 2026 22:50:07 +0000",
       "sentiment": 0.03125
     },
     {
@@ -21,7 +39,7 @@
     {
       "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
       "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-      "published": "Mon, 28 Dec 2026 19:22:46 +0000",
+      "published": "Mon, 28 Dec 2026 21:56:22 +0000",
       "sentiment": 0.0
     },
     {
@@ -75,7 +93,7 @@
     {
       "title": "Residents in U.S. Virgin Islands Face Punishing Blackouts",
       "link": "https://www.nytimes.com/2026/12/28/us/usvi-power-outages-blackouts-wapa.html",
-      "published": "Mon, 28 Dec 2026 10:02:15 +0000",
+      "published": "Mon, 28 Dec 2026 21:53:44 +0000",
       "sentiment": 0.0
     },
     {
@@ -107,18 +125,6 @@
       "link": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
       "published": "Mon, 28 Dec 2026 12:09:25 +0000",
       "sentiment": 0.1
-    },
-    {
-      "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-      "link": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-      "published": "Mon, 28 Dec 2026 00:49:46 +0000",
-      "sentiment": 0.2
-    },
-    {
-      "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-      "link": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
-      "published": "Mon, 28 Dec 2026 01:13:15 +0000",
-      "sentiment": 0.0
     }
   ]
 }
