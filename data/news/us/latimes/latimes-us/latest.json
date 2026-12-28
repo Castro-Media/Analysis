@@ -1,10 +1,16 @@
 {
   "entries": [
     {
+      "title": "El Segundo hotel evacuated as more than a dozen guests show symptoms of carbon monoxide poisoning",
+      "link": "https://www.latimes.com/california/story/2026-12-27/18-guests-fairfield-marriott-hotel-el-segundo-signs-of-carbon-monoxide-poisoning",
+      "published": "Mon, 28 Dec 2026 02:41:24 GMT",
+      "sentiment": 0.35714285714285715
+    },
+    {
       "title": "SoCal teen was driving Hummer at 100 mph before fatal freeway crash, CHP says",
       "link": "https://www.latimes.com/california/story/2026-12-27/socal-teen-was-driving-hummer-at-100-mph-before-fatal-crash-chp-says",
       "published": "Mon, 28 Dec 2026 00:48:04 GMT",
-      "sentiment": 0.25
+      "sentiment": -0.06666666666666667
     },
     {
       "title": "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
@@ -37,12 +43,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Languishing in Russian prisons, Californians hope Trump phones his 'friend'",
-      "link": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.2
-    },
-    {
       "title": "Washington failed on AI safety all year. How Californians in Congress want to change that",
       "link": "https://www.latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety",
       "published": "Sun, 27 Dec 2026 11:00:00 GMT",
@@ -53,6 +53,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-27/how-do-we-protect-ourselves-from-ai-pause-it-claude-says",
       "published": "Sun, 27 Dec 2026 11:00:00 GMT",
       "sentiment": 0.14227272727272727
+    },
+    {
+      "title": "Languishing in Russian prisons, Californians hope Trump phones his 'friend'",
+      "link": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend",
+      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.2
     },
     {
       "title": "San Clemente priest arrested on suspicion of attempting to meet a minor for sex",
@@ -187,18 +193,6 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
       "link": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
@@ -215,6 +209,18 @@
       "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -283,16 +289,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
-      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
+      "title": "Newsom's school choice quandary: Take Trump's money or pass",
+      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.00909090909090908
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
@@ -307,10 +307,16 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "Newsom's school choice quandary: Take Trump's money or pass",
-      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
+      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
+      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06818181818181818
+      "sentiment": 0.2333333333333333
+    },
+    {
+      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.00909090909090908
     },
     {
       "title": "Commentary: 'Bloody Christmas': The LAPD scandal that became a turning point for the department",
@@ -379,16 +385,16 @@
       "sentiment": -0.3333333333333333
     },
     {
-      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
-      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
       "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
       "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08333333333333336
+    },
+    {
+      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
+      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
@@ -463,16 +469,16 @@
       "sentiment": 0.020833333333333332
     },
     {
-      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
-      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
-      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.23500000000000001
-    },
-    {
       "title": "Maximalism, Craftsman charm and clever ADUs: 18 of L.A.'s most unique homes in 2026",
       "link": "https://www.latimes.com/lifestyle/story/2026-12-21/most-popular-los-angeles-home-tours-of-2026",
       "published": "Mon, 21 Dec 2026 11:00:00 GMT",
       "sentiment": 0.4013888888888888
+    },
+    {
+      "title": "California's storms supercharged by 'off the charts' ocean temperatures",
+      "link": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
+      "published": "Mon, 21 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.23500000000000001
     },
     {
       "title": "Arellano: How a San Diego bishop stared down immigration agents and sparked a faith revival",
@@ -505,28 +511,28 @@
       "sentiment": 0.0
     },
     {
-      "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
-      "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
-      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06666666666666668
-    },
-    {
       "title": "Raman puts pragmatism over politics in her first week as L.A. mayor",
       "link": "https://www.latimes.com/california/story/2026-12-20/raman-puts-pragmatism-over-politics-in-her-first-week-as-la-mayor",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
       "sentiment": 0.09999999999999999
     },
     {
-      "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
-      "link": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
+      "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
+      "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.053571428571428575
+      "sentiment": 0.06666666666666668
     },
     {
       "title": "College accreditation is Trump's 'secret weapon.' Could medical and dental schools be next?",
       "link": "https://www.latimes.com/california/story/2026-12-20/trump-college-accreditation-changes-california-law-medical-schools",
       "published": "Sun, 20 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08
+    },
+    {
+      "title": "Commentary: 2026 in review: What went right, what went wrong and what's next",
+      "link": "https://www.latimes.com/california/story/2026-12-20/2026-year-in-review-politics-culture-chabria-barabak",
+      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.053571428571428575
     },
     {
       "title": "FEMA unlocks $1 billion for 2028 Olympics security — far below L.A.'s estimated bill",
@@ -551,12 +557,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-19/snow-high-tides-headed-to-southern-california-during-christmas-week",
       "published": "Sat, 19 Dec 2026 23:24:53 GMT",
       "sentiment": 0.00875
-    },
-    {
-      "title": "'Random, unprovoked' attack in West Hollywood leaves tourist with bloody injuries, officials say",
-      "link": "https://www.latimes.com/california/story/2026-12-19/random-unprovoked-attack-in-west-hollywood-leaves-tourist-with-bloody-injuries-officials-say",
-      "published": "Sat, 19 Dec 2026 19:49:40 GMT",
-      "sentiment": -0.3625
     }
   ]
 }
