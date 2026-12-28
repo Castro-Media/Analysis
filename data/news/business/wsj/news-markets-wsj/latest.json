@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+      "title": "Stock Market Today: Cuba Strikes, Chip Bill Send Nasdaq Lower",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 09:45:58 GMT",
       "sentiment": 0.0
@@ -103,6 +103,18 @@
       "sentiment": -0.13333333333333333
     },
     {
+      "title": "U.S. Treasury Yields Higher as Investors Seek Safer Assets",
+      "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+      "published": "Mon, 28 Dec 2026 14:15:00 GMT",
+      "sentiment": 0.275
+    },
+    {
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+      "link": "https://www.wsj.com/health/healthcare/surgery-partners-receives-unsolicited-takeover-bid-from-unitedhealth-group-6bd77835?mod=rss_markets_main",
+      "published": "Mon, 28 Dec 2026 13:29:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Profiting From Wild Swings in Asian Markets",
       "link": "https://www.wsj.com/finance/stocks/profiting-from-wild-swings-in-asian-markets-c1af3109?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 11:31:00 GMT",
@@ -121,22 +133,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-      "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
-      "published": "Sun, 27 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.05
-    },
-    {
-      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
-      "published": "Fri, 25 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Stock Futures Fall After Trump Says U.S. Struck Cuba",
+      "title": "Stocks Slip, Dollar Strengthens After U.S. Strikes Cuba",
       "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
-      "published": "Mon, 28 Dec 2026 12:03:00 GMT",
-      "sentiment": 0.0
+      "published": "Mon, 28 Dec 2026 14:45:00 GMT",
+      "sentiment": -0.018750000000000003
     },
     {
       "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
@@ -199,16 +199,22 @@
       "sentiment": 0.09523809523809523
     },
     {
+      "title": "U.S. Natural Gas Futures Fall on Warmer Weather Forecasts",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+      "published": "Mon, 28 Dec 2026 14:28:00 GMT",
+      "sentiment": 0.025000000000000005
+    },
+    {
+      "title": "Oil Futures Edge Up as U.S. Strike on Cuba Adds Some Risk",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
+      "published": "Mon, 28 Dec 2026 14:19:00 GMT",
+      "sentiment": -0.21666666666666667
+    },
+    {
       "title": "Oil Rises After U.S. Strike on Cuba",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 12:00:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Oil Edges Higher on U.S.-Iran Talks Report",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
-      "published": "Mon, 28 Dec 2026 08:04:00 GMT",
-      "sentiment": 0.12
     },
     {
       "title": "Gold Falls Amid Expectations for More Rate Hikes",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-0797332b?mod=rss_markets_main",
       "published": "Thu, 24 Dec 2026 22:32:00 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-      "published": "Thu, 24 Dec 2026 19:17:00 GMT",
-      "sentiment": -0.08124999999999999
     },
     {
       "title": "Dollar Strengthens After U.S. Announces Attack on Cuba",
@@ -289,9 +289,21 @@
       "sentiment": -0.014772727272727276
     },
     {
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "link": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e?mod=rss_markets_main",
+      "published": "Sun, 27 Dec 2026 10:30:00 GMT",
+      "sentiment": 0.05
+    },
+    {
       "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
       "link": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40?mod=rss_markets_main",
       "published": "Sun, 27 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+      "link": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf?mod=rss_markets_main",
+      "published": "Fri, 25 Dec 2026 10:30:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -304,18 +316,6 @@
       "title": "Four Charts That Defined Investing This Year",
       "link": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main",
       "published": "Thu, 24 Dec 2026 11:21:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
-      "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
-      "published": "Thu, 24 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Chip Stocks Swing On Trump Question",
-      "link": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-      "published": "Wed, 23 Dec 2026 21:26:00 GMT",
       "sentiment": 0.0
     },
     {
