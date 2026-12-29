@@ -1,10 +1,52 @@
 {
   "entries": [
     {
+      "title": "The Minnesota Star Tribune’s 2026 photos of the year",
+      "link": "https://www.startribune.com/the-minnesota-star-tribunes-2026-photos-of-the-year/601933593",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.1875
+    },
+    {
+      "title": "Peggy Flanagan will be one of seven moms in the Senate with kids still at home",
+      "link": "https://www.startribune.com/peggy-flanagan-will-be-one-of-seven-moms-in-the-senate-with-kids-still-at-home/601923455",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
       "link": "https://www.startribune.com/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/601955749",
       "published": "Tue, 29 Dec 2026 02:10:02 GMT",
       "sentiment": 0.08125
+    },
+    {
+      "title": "Online renewals could spell the end for some Minnesota DMV offices",
+      "link": "https://www.startribune.com/minnesota-dmv-online-in-person/601939315",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.175
+    },
+    {
+      "title": "Little Falls boys hockey team set to resume play amid hazing allegations",
+      "link": "https://www.startribune.com/little-falls-boys-hockey-team-set-to-resume-play-amid-hazing-allegations/601950750",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "sentiment": -0.1875
+    },
+    {
+      "title": "Yuen: Yia Vang’s wedding had Uncrustables, and Lloyd the turkey still struts",
+      "link": "https://www.startribune.com/yuen-columns-2026/601936206",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.7
+    },
+    {
+      "title": "Reusse: The glory days of Minnesota sports were just a few short weeks ago",
+      "link": "https://www.startribune.com/minnesota-vikings-timberwolves-wild-gophers-playoff-picture-2027-stanley-cup-patrick-reusse/601955625",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.037500000000000006
+    },
+    {
+      "title": "Useful distractions for those pretending to do office work this week",
+      "link": "https://www.startribune.com/useful-distractions-for-those-pretending-to-do-office-work-this-week/601953422",
+      "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+      "sentiment": 0.3333333333333333
     },
     {
       "title": "After an immigration arrest, he drove 2,900 miles to start over in El Salvador",
@@ -13,64 +55,10 @@
       "sentiment": 0.19166666666666668
     },
     {
-      "title": "New U branding erases greater Minnesota campus names from some logos",
-      "link": "https://www.startribune.com/rebranding-university-of-minnesota/601946931",
-      "published": "Mon, 28 Dec 2026 12:30:56 GMT",
-      "sentiment": 0.21212121212121213
-    },
-    {
-      "title": "Injury-ravaged Wolves pick up a key victory on the road in Denver",
-      "link": "https://www.startribune.com/minnesota-timberwolves-denver-nuggets-score-today-jonathan-kuminga-injury-update-lamelo-ball-stats/601946218",
-      "published": "Tue, 29 Dec 2026 06:39:03 GMT",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Minnesota tax agency breach may have exposed Social Security numbers",
-      "link": "https://www.startribune.com/minnesota-department-of-revenue-breach/601956182",
-      "published": "Mon, 28 Dec 2026 22:32:27 GMT",
-      "sentiment": 0.03333333333333333
-    },
-    {
-      "title": "Minnesota DHS whistleblower alleges years of retaliation, urges others to come forward",
-      "link": "https://www.startribune.com/minnesota-dhs-whistleblower-alleges-years-of-retaliation-after-warning-of-fraud-risks/601955433",
-      "published": "Mon, 28 Dec 2026 03:28:24 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "Ilhan Omar faces federal scrutiny but little political fallout at home",
-      "link": "https://www.startribune.com/ilhan-omar-faces-federal-scrutiny-but-little-political-fallout-at-home/601946247",
-      "published": "Mon, 28 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.0625
-    },
-    {
-      "title": "Minor crash preceded apparent road-rage shooting in Minnetonka, murder charge says",
-      "link": "https://www.startribune.com/minnetonka-police-identify-suspect-in-road-homicide/601955144",
-      "published": "Mon, 28 Dec 2026 21:15:44 GMT",
-      "sentiment": -0.018750000000000003
-    },
-    {
-      "title": "RandBall: Vikings fans are angry, and they have turned their ire on Kevin O’Connell",
-      "link": "https://www.startribune.com/minnesota-vikings-washington-commanders-kevin-oconnell-kirk-cousins-playoff-scenarios-fan-reactions/601955418",
-      "published": "Mon, 28 Dec 2026 11:30:00 GMT",
-      "sentiment": -0.25
-    },
-    {
-      "title": "People are skipping breakfast, and hog farmers are paying the price",
-      "link": "https://www.startribune.com/pork-prices/601932844",
-      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "title": "Cheers & Jeers: The 2026 Minnesota news quiz",
+      "link": "https://www.startribune.com/mn-news-roundup-2026-top-stories/601929314",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Simley senior Charli Raymond chases sixth wrestling title before playing college softball",
-      "link": "https://www.startribune.com/charli-raymond-simley-minnesota-record-wrestling-augustana-softball/601927592",
-      "published": "Mon, 28 Dec 2026 12:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Opinion | Trump’s Cuba bombing is senseless and cruel",
-      "link": "https://www.startribune.com/trump-military-strikes-cuba-weapons-program-threat/601956003",
-      "published": "Mon, 28 Dec 2026 18:21:41 GMT",
-      "sentiment": -1.0
     }
   ]
 }
