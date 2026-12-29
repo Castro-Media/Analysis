@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+      "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 29 Dec 2026 15:37:00 GMT",
+      "sentiment": 0.325
+    },
+    {
+      "title": "Starbucks Is Trying to Fix Its Afternoon Problem",
+      "link": "https://www.wsj.com/business/hospitality/starbucks-is-trying-to-fix-its-afternoon-problem-59fd2afc?mod=pls_whats_news_us_business_f",
+      "published": "Tue, 29 Dec 2026 14:40:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
       "link": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537?mod=pls_whats_news_us_business_f",
       "published": "Tue, 29 Dec 2026 02:00:00 GMT",
@@ -23,18 +35,6 @@
       "link": "https://www.wsj.com/business/an-affordable-youth-sport-becomes-a-gold-rush-for-private-equity-4637a10b?mod=pls_whats_news_us_business_f",
       "published": "Sun, 27 Dec 2026 12:18:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
-      "link": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
-      "link": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f",
-      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
-      "sentiment": -0.17500000000000002
     },
     {
       "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
@@ -253,6 +253,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
+      "link": "https://www.wsj.com/business/corporate-america-keeps-raising-pricesand-customers-are-paying-e4816587?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.25
+    },
+    {
       "title": "What We Learned About How CFOs Work With CEOs",
       "link": "https://www.wsj.com/cfo-journal/what-we-learned-about-how-cfos-work-with-ceos-669dc91b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 24 Dec 2026 12:09:00 GMT",
@@ -275,12 +281,6 @@
       "link": "https://www.wsj.com/cfo-journal/the-case-for-moving-your-best-finance-employee-into-a-new-role-91ff6c9f?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT",
       "sentiment": 0.3269360269360269
-    },
-    {
-      "title": "The Near-Term Threat That’s Moved From Plausible to Probable",
-      "link": "https://www.wsj.com/business/the-near-term-threat-thats-moved-from-plausible-to-probable-da788b88?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 10:56:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "The Cola Wars Are Crushing a Cult Soda. Its Fans Aren’t Going Down Without a Fight.",
@@ -415,6 +415,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
+      "link": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af?mod=pls_whats_news_us_business_f",
+      "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.17500000000000002
+    },
+    {
       "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
       "link": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 02:00:00 GMT",
@@ -425,12 +431,6 @@
       "link": "https://www.wsj.com/tech/cognition-to-triple-asia-pacific-head-count-as-it-bets-on-ai-coding-demand-8b45763a?mod=pls_whats_news_us_business_f",
       "published": "Mon, 21 Dec 2026 07:40:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "What Turns Americans Into Entrepreneurs",
-      "link": "https://www.wsj.com/business/entrepreneurship/what-turns-americans-into-entrepreneurs-cf49622a?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 16 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.3181818181818182
     },
     {
       "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
@@ -475,12 +475,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
-      "link": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=pls_whats_news_us_business_f",
-      "published": "Mon, 28 Dec 2026 02:00:00 GMT",
-      "sentiment": 0.037500000000000006
-    },
-    {
       "title": "The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field",
       "link": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431?mod=pls_whats_news_us_business_f",
       "published": "Sat, 26 Dec 2026 01:00:00 GMT",
@@ -491,6 +485,12 @@
       "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=pls_whats_news_us_business_f",
       "published": "Mon, 28 Dec 2026 17:31:00 GMT",
       "sentiment": -0.15
+    },
+    {
+      "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
+      "link": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63?mod=pls_whats_news_us_business_f",
+      "published": "Mon, 28 Dec 2026 02:00:00 GMT",
+      "sentiment": 0.037500000000000006
     },
     {
       "title": "Best Small-Business Loans in December 2026",
