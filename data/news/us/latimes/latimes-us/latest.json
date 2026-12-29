@@ -1,16 +1,28 @@
 {
   "entries": [
     {
+      "title": "Drones cited in Cuba attack pose little threat, experts say. One can even be purchased on EBay",
+      "link": "https://www.latimes.com/california/story/2026-12-28/drones-cited-in-cuba-attack-pose-little-threat-experts-say-one-can-even-be-purchased-on-ebay",
+      "published": "Mon, 28 Dec 2026 22:55:28 GMT",
+      "sentiment": 0.06916666666666667
+    },
+    {
+      "title": "'I cried': Cuban Americans in L.A. have mixed reaction to U.S. military strikes on Cuba",
+      "link": "https://www.latimes.com/california/story/2026-12-28/i-cried-cuban-americans-in-la-have-mixed-reaction-to-u-s-military-strikes-on-cuba",
+      "published": "Mon, 28 Dec 2026 22:50:56 GMT",
+      "sentiment": -0.05
+    },
+    {
+      "title": "L.A. County woman accused of threatening federal judge, FBI director and Gov. Newsom",
+      "link": "https://www.latimes.com/california/story/2026-12-28/kimberly-clisbee-palmdale-federal-charges-judge-threats",
+      "published": "Mon, 28 Dec 2026 22:50:42 GMT",
+      "sentiment": -0.21875
+    },
+    {
       "title": "See's Candies closes three outlets in California",
       "link": "https://www.latimes.com/business/story/2026-12-28/sees-candies-closes-three-outlets-in-california",
       "published": "Mon, 28 Dec 2026 21:54:03 GMT",
       "sentiment": 0.25
-    },
-    {
-      "title": "Pushing up daisies, literally: Human composting is coming to California",
-      "link": "https://www.latimes.com/california/story/2026-12-28/pushing-up-daisies-literally-human-composting-is-coming-to-california",
-      "published": "Mon, 28 Dec 2026 21:01:13 GMT",
-      "sentiment": 0.05833333333333334
     },
     {
       "title": "How the world's longest-running AIDS study went from heartbreaking to hopeful",
@@ -235,16 +247,10 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
+      "sentiment": 0.5
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -259,10 +265,16 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
-      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -331,6 +343,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "Newsom's school choice quandary: Take Trump's money or pass",
+      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
       "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
@@ -353,12 +371,6 @@
       "link": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "Newsom's school choice quandary: Take Trump's money or pass",
-      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06818181818181818
     },
     {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
@@ -551,18 +563,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-20/gilbert-padilla-dead",
       "published": "Sun, 20 Dec 2026 20:11:40 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "LAPD chief has found fault with only two officer shootings out of 74 cases, data show",
-      "link": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
-      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06666666666666668
-    },
-    {
-      "title": "Raman puts pragmatism over politics in her first week as L.A. mayor",
-      "link": "https://www.latimes.com/california/story/2026-12-20/raman-puts-pragmatism-over-politics-in-her-first-week-as-la-mayor",
-      "published": "Sun, 20 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.09999999999999999
     }
   ]
 }
