@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Cubans shaken by U.S. strikes fear getting caught up in a wider war",
+      "link": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
+      "published": "Tue, 29 Dec 2026 21:23:18 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
+      "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
+      "published": "Tue, 29 Dec 2026 20:37:42 +0000",
+      "sentiment": -0.3
+    },
+    {
       "title": "Photographer recounts the extreme poverty he witnessed in Cuba",
       "link": "https://www.washingtonpost.com/world/2026/12/29/photographer-recounts-extreme-poverty-he-witnessed-cuba/",
       "published": "Tue, 29 Dec 2026 19:00:00 +0000",
@@ -31,22 +43,10 @@
       "sentiment": 0.4666666666666667
     },
     {
-      "title": "As Cubans wait in uncertainty, their leaders stick to an old playbook",
-      "link": "https://www.washingtonpost.com/world/2026/12/29/cubans-wait-uncertainty-their-leaders-stick-an-old-playbook/",
-      "published": "Tue, 29 Dec 2026 12:28:53 +0000",
-      "sentiment": 0.1
-    },
-    {
       "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
       "link": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/",
       "published": "Tue, 29 Dec 2026 00:18:30 +0000",
       "sentiment": -0.012784090909090912
-    },
-    {
-      "title": "At least 8 buildings damaged after U.S. strikes at Havana Port, images show",
-      "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
-      "published": "Tue, 29 Dec 2026 00:14:15 +0000",
-      "sentiment": -0.3
     },
     {
       "title": "A timeline of the turbulent relations that preceded U.S. attack on Cuba",
@@ -89,12 +89,6 @@
       "link": "https://www.washingtonpost.com/world/2026/12/28/londons-cabbies-are-bracing-robotaxi-invasion/",
       "published": "Mon, 28 Dec 2026 10:00:00 +0000",
       "sentiment": 0.09999999999999998
-    },
-    {
-      "title": "Cuba’s president says any U.S. attack ‘would be unjustifiable’",
-      "link": "https://www.washingtonpost.com/world/2026/12/27/cubas-president-says-any-us-attack-would-be-unjustifiable/",
-      "published": "Sun, 27 Dec 2026 20:30:00 +0000",
-      "sentiment": -0.1
     }
   ]
 }
