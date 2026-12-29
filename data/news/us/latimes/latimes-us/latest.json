@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "The Rose Parade faces a 'life-threatening' storm, but organizers don't plan to postpone",
+      "link": "https://www.latimes.com/california/story/2026-12-29/la-me-rain-rose-parade",
+      "published": "Tue, 29 Dec 2026 22:29:45 GMT",
+      "sentiment": 0.2833333333333333
+    },
+    {
       "title": "Magic Mountain to demolish X2 coaster after deaths, injury lawsuits",
       "link": "https://www.latimes.com/entertainment-arts/business/story/2026-12-29/magic-mountain-x2-roller-coaster-demolition",
       "published": "Tue, 29 Dec 2026 20:29:03 GMT",
@@ -19,7 +25,7 @@
       "sentiment": -0.1
     },
     {
-      "title": "A new fence blocks iconic view of L.A. skyline. Is it a good thing?",
+      "title": "A new fence blocks an iconic view of the L.A. skyline. Is it a good thing?",
       "link": "https://www.latimes.com/california/story/2026-12-29/new-fence-blocks-iconic-view-of-la-skyline-is-it-good-thing",
       "published": "Tue, 29 Dec 2026 19:47:58 GMT",
       "sentiment": 0.39454545454545453
@@ -313,16 +319,10 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
+      "sentiment": 0.5
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -337,10 +337,16 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
-      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -415,18 +421,6 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
-      "link": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Fears of out-of-control AI mount as lawmakers head home for holidays without acting",
-      "link": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.16666666666666666
-    },
-    {
       "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
       "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
@@ -437,6 +431,18 @@
       "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": 0.00909090909090908
+    },
+    {
+      "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
+      "link": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "Fears of out-of-control AI mount as lawmakers head home for holidays without acting",
+      "link": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.16666666666666666
     },
     {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
@@ -505,16 +511,16 @@
       "sentiment": -0.3333333333333333
     },
     {
-      "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
-      "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.08333333333333336
-    },
-    {
       "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
       "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.025
+    },
+    {
+      "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
+      "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.08333333333333336
     },
     {
       "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
@@ -563,12 +569,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-21/embattled-california-republican-leader-running-national-gop",
       "published": "Mon, 21 Dec 2026 17:44:58 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "New federal child care rules would cut funds for immigrants, pay stay-at-home parents",
-      "link": "https://www.latimes.com/world-nation/story/2026-12-21/trump-administration-wants-to-pay-some-parents-to-stay-at-home-with-their-children",
-      "published": "Mon, 21 Dec 2026 16:39:55 GMT",
-      "sentiment": 0.1590909090909091
     }
   ]
 }
