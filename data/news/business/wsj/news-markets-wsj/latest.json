@@ -1,7 +1,7 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Treasury Yields Rise, Stock Futures Slip",
+      "title": "Stock Market Today: Treasury Yields Rise, Stocks Slip",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026?mod=rss_markets_main",
       "published": "Tue, 29 Dec 2026 09:59:19 GMT",
       "sentiment": 0.16
@@ -133,10 +133,10 @@
       "sentiment": -0.022222222222222216
     },
     {
-      "title": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+      "title": "Dow Opens Flat as Treasury Yields Rise",
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
-      "published": "Tue, 29 Dec 2026 11:49:00 GMT",
-      "sentiment": 0.33666666666666667
+      "published": "Tue, 29 Dec 2026 14:54:00 GMT",
+      "sentiment": 0.15833333333333333
     },
     {
       "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
@@ -199,16 +199,22 @@
       "sentiment": 0.09523809523809523
     },
     {
+      "title": "U.S. Natural Gas Futures Steady After Big Drop",
+      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-steady-after-big-drop-6cf3d1c0?mod=rss_markets_main",
+      "published": "Tue, 29 Dec 2026 15:08:00 GMT",
+      "sentiment": 0.018367346938775515
+    },
+    {
+      "title": "Crude Futures Steady in Light Holiday Trading",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
+      "published": "Tue, 29 Dec 2026 15:02:00 GMT",
+      "sentiment": 0.13333333333333333
+    },
+    {
       "title": "Comex Gold Futures Retain Bullish Bias on Daily Chart",
       "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
       "published": "Tue, 29 Dec 2026 06:42:00 GMT",
       "sentiment": 0.08333333333333333
-    },
-    {
-      "title": "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-      "published": "Tue, 29 Dec 2026 06:40:00 GMT",
-      "sentiment": 0.26666666666666666
     },
     {
       "title": "Basic Materials Roundup: Market Talk",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-amid-holiday-thinned-trade-but-may-be-supported-by-mideast-tensions-1971b7ff?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 20:24:00 GMT",
       "sentiment": -0.15833333333333333
-    },
-    {
-      "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
-      "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
-      "published": "Mon, 28 Dec 2026 20:22:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Holiday-Thinned Trade Could Exaggerate Dollar Moves",
