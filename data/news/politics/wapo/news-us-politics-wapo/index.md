@@ -9,7 +9,7 @@ folder: news-us-politics-wapo
 url: https://feeds.washingtonpost.com/rss/politics
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-29T03:01
+last_fetched: 2026-12-29T04:04
 description: US Politics News from the Washington Post
 link: https://www.washingtonpost.com
 ---
