@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Caltrans urges SoCal drivers to stay off roads, warns of particularly hazardous routes",
+      "link": "https://www.latimes.com/california/story/2026-12-29/caltrans-to-southern-california-drivers-try-avoid-driving-in-rain",
+      "published": "Wed, 30 Dec 2026 02:20:29 GMT",
+      "sentiment": 0.25284090909090906
+    },
+    {
+      "title": "Cause of death revealed for Vegas lawyer at center of Tupac Shakur murder trial",
+      "link": "https://www.latimes.com/california/story/2026-12-29/michael-sanft-cause-of-death-tupac-murder-trial-laywer",
+      "published": "Wed, 30 Dec 2026 01:35:59 GMT",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Rocket rolls through streets of Long Beach en route to space launch",
+      "link": "https://www.latimes.com/california/story/2026-12-29/rocket-rolls-through-streets-of-long-beach-en-route-to-space-launch",
+      "published": "Wed, 30 Dec 2026 00:56:17 GMT",
+      "sentiment": -0.075
+    },
+    {
       "title": "L.A. to provide shelter from oncoming storm at city recreation, senior centers",
       "link": "https://www.latimes.com/california/story/2026-12-29/la-to-provide-shelter-from-storm-at-city-recreation-senior-centers",
       "published": "Wed, 30 Dec 2026 00:19:34 GMT",
@@ -49,6 +67,12 @@
       "sentiment": 0.10181818181818181
     },
     {
+      "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
+      "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.275
+    },
+    {
       "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
       "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
@@ -59,12 +83,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": -0.03333333333333333
-    },
-    {
-      "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
-      "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.275
     },
     {
       "title": "Photos: Preparations underway for the 2027 Rose Parade",
@@ -107,6 +125,12 @@
       "link": "https://www.latimes.com/business/story/2026-12-28/sees-candies-closes-three-outlets-in-california",
       "published": "Mon, 28 Dec 2026 21:54:03 GMT",
       "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Pushing up daisies, literally: Human composting is coming to California",
+      "link": "https://www.latimes.com/california/story/2026-12-28/pushing-up-daisies-literally-human-composting-is-coming-to-california",
+      "published": "Mon, 28 Dec 2026 21:01:13 GMT",
+      "sentiment": 0.05833333333333334
     },
     {
       "title": "Nvidia chips are the new prize for cargo thieves in Southern California: 'It's an epidemic'",
@@ -331,16 +355,16 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
       "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
       "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -427,16 +451,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
-      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
+      "title": "Newsom's school choice quandary: Take Trump's money or pass",
+      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.00909090909090908
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
@@ -451,10 +469,16 @@
       "sentiment": -0.16666666666666666
     },
     {
-      "title": "Newsom's school choice quandary: Take Trump's money or pass",
-      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
+      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
+      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06818181818181818
+      "sentiment": 0.2333333333333333
+    },
+    {
+      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.00909090909090908
     },
     {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
@@ -523,16 +547,16 @@
       "sentiment": -0.3333333333333333
     },
     {
-      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
-      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
       "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
       "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08333333333333336
+    },
+    {
+      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
+      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
     },
     {
       "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
@@ -545,30 +569,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-21/love-island-stars-adopt-peacock-palling-turkey-from-pasadena-shelter",
       "published": "Tue, 22 Dec 2026 02:11:59 GMT",
       "sentiment": 0.175
-    },
-    {
-      "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
-      "link": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
-      "published": "Mon, 21 Dec 2026 23:50:03 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum",
-      "link": "https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum",
-      "published": "Mon, 21 Dec 2026 20:35:29 GMT",
-      "sentiment": -0.08272727272727273
-    },
-    {
-      "title": "California sues DraftKings, alleging it is operating an illegal sports gambling platform",
-      "link": "https://www.latimes.com/california/story/2026-12-21/california-sues-draftkings-alleging-it-operates-illegal-sports-gambling-platform",
-      "published": "Mon, 21 Dec 2026 19:42:52 GMT",
-      "sentiment": -0.5
-    },
-    {
-      "title": "Federal jury orders USC to pay more than $24.6 million over rigged college rankings",
-      "link": "https://www.latimes.com/california/story/2026-12-21/usc-rossier-rankings-fraud-verdict",
-      "published": "Mon, 21 Dec 2026 19:23:26 GMT",
-      "sentiment": 0.12499999999999999
     }
   ]
 }
