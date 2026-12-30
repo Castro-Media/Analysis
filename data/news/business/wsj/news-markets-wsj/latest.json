@@ -1,9 +1,15 @@
 {
   "entries": [
     {
-      "title": "Stock Market Today: Stocks Edge Lower Ahead of Fed Minutes",
+      "title": "Stock Market Today: Stocks Drop to Session Lows",
       "link": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main",
       "published": "Wed, 30 Dec 2026 10:08:56 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+      "link": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main",
+      "published": "Wed, 30 Dec 2026 16:29:00 GMT",
       "sentiment": 0.0
     },
     {
@@ -35,12 +41,6 @@
       "link": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main",
       "published": "Tue, 29 Dec 2026 10:30:00 GMT",
       "sentiment": -0.2
-    },
-    {
-      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
-      "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
-      "published": "Tue, 29 Dec 2026 03:00:00 GMT",
-      "sentiment": 0.07878787878787878
     },
     {
       "title": "These Chip Stocks Offer AI Rewards Without All the Risk",
@@ -199,6 +199,12 @@
       "sentiment": 0.38
     },
     {
+      "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+      "link": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main",
+      "published": "Wed, 30 Dec 2026 16:11:00 GMT",
+      "sentiment": -0.19795918367346937
+    },
+    {
       "title": "Oil Futures Fall on Reported Build in U.S. Inventories",
       "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
       "published": "Wed, 30 Dec 2026 14:47:00 GMT",
@@ -221,12 +227,6 @@
       "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
       "published": "Wed, 30 Dec 2026 03:00:00 GMT",
       "sentiment": -0.2333333333333333
-    },
-    {
-      "title": "Oil Futures Extend Decline With Market Focus on Middle East",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-diminished-prospects-of-u-s-iran-talks-to-end-conflict-d03b22ff?mod=rss_markets_main",
-      "published": "Tue, 29 Dec 2026 21:01:00 GMT",
-      "sentiment": -0.029166666666666664
     },
     {
       "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
@@ -289,6 +289,12 @@
       "sentiment": -0.014772727272727276
     },
     {
+      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+      "link": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main",
+      "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+      "sentiment": 0.07878787878787878
+    },
+    {
       "title": "Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
       "link": "https://www.wsj.com/pro/bankruptcy/trump-to-appoint-puerto-rico-board-members-as-utility-bankruptcy-lingers-9afb3321?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 18:31:00 GMT",
@@ -311,12 +317,6 @@
       "link": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88?mod=rss_markets_main",
       "published": "Mon, 28 Dec 2026 10:30:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "Megacap Tech Stocks Are Back on Top. Just Don’t Call Them the Magnificent Seven.",
-      "link": "https://www.wsj.com/articles/megacap-tech-stocks-are-back-on-top-just-dont-call-them-the-magnificent-seven-3b40554e?mod=rss_markets_main",
-      "published": "Sun, 27 Dec 2026 16:49:00 GMT",
-      "sentiment": 0.375
     },
     {
       "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
