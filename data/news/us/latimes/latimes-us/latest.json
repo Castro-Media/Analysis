@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Man who allegedly beat WeHo tourist with metal pipe is at large; help sought in his capture",
+      "link": "https://www.latimes.com/california/story/2026-12-29/man-who-allegedly-beat-west-hollywood-tourist-with-metal-pipe-is-at-large",
+      "published": "Wed, 30 Dec 2026 04:39:41 GMT",
+      "sentiment": -0.0630952380952381
+    },
+    {
       "title": "Caltrans urges SoCal drivers to stay off roads, warns of particularly hazardous routes",
       "link": "https://www.latimes.com/california/story/2026-12-29/caltrans-to-southern-california-drivers-try-avoid-driving-in-rain",
       "published": "Wed, 30 Dec 2026 02:20:29 GMT",
@@ -28,7 +34,7 @@
       "title": "Downtown L.A. party among SoCal New Year's Eve celebrations canceled due to incoming storms",
       "link": "https://www.latimes.com/california/story/2026-12-29/downtown-la-new-years-celebration-canceled-due-to-incoming-storms",
       "published": "Tue, 29 Dec 2026 23:20:44 GMT",
-      "sentiment": 0.17045454545454544
+      "sentiment": 0.22954545454545455
     },
     {
       "title": "Rose Parade faces a 'life-threatening' storm. Officials say they will decide on plans within 24 hours",
@@ -67,16 +73,16 @@
       "sentiment": 0.10181818181818181
     },
     {
-      "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
-      "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06000000000000001
-    },
-    {
       "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
       "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.275
+    },
+    {
+      "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
+      "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06000000000000001
     },
     {
       "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
@@ -133,12 +139,6 @@
       "sentiment": 0.05833333333333334
     },
     {
-      "title": "How the world's longest-running AIDS study went from heartbreaking to hopeful",
-      "link": "https://www.latimes.com/science/story/2026-12-28/how-worlds-longest-running-aids-study-went-from-heartbreaking-to-hopeful",
-      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.45
-    },
-    {
       "title": "Nvidia chips are the new prize for cargo thieves in Southern California: 'It's an epidemic'",
       "link": "https://www.latimes.com/california/story/2026-12-28/nvidia-chips-are-new-prize-for-cargo-thieves-in-southern-california-its-epidemic",
       "published": "Mon, 28 Dec 2026 11:00:00 GMT",
@@ -149,6 +149,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it",
       "published": "Mon, 28 Dec 2026 11:00:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "How the world's longest-running AIDS study went from heartbreaking to hopeful",
+      "link": "https://www.latimes.com/science/story/2026-12-28/how-worlds-longest-running-aids-study-went-from-heartbreaking-to-hopeful",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.45
     },
     {
       "title": "One dead after shooting erupts during festival at California Sikh temple; 5 remain hospitalized",
@@ -355,10 +361,16 @@
       "sentiment": 0.11875
     },
     {
-      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
-      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -373,16 +385,10 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
+      "sentiment": 0.5
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -457,18 +463,6 @@
       "sentiment": 0.06818181818181818
     },
     {
-      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
-      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.2333333333333333
-    },
-    {
-      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.00909090909090908
-    },
-    {
       "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
       "link": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
@@ -479,6 +473,18 @@
       "link": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16666666666666666
+    },
+    {
+      "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
+      "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.2333333333333333
+    },
+    {
+      "title": "New cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+      "link": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.00909090909090908
     },
     {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
@@ -547,28 +553,22 @@
       "sentiment": -0.3333333333333333
     },
     {
-      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
-      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
       "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
       "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": -0.08333333333333336
     },
     {
+      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
+      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
+      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.025
+    },
+    {
       "title": "Arellano: MAGA says Trump plays '5D chess.' Why does he keep checkmating himself?",
       "link": "https://www.latimes.com/california/story/2026-12-22/donald-trump-chessmaster",
       "published": "Tue, 22 Dec 2026 11:00:00 GMT",
       "sentiment": 0.0
-    },
-    {
-      "title": "'Love Island' stars adopt peacock-palling turkey from Pasadena shelter",
-      "link": "https://www.latimes.com/california/story/2026-12-21/love-island-stars-adopt-peacock-palling-turkey-from-pasadena-shelter",
-      "published": "Tue, 22 Dec 2026 02:11:59 GMT",
-      "sentiment": 0.175
     }
   ]
 }
