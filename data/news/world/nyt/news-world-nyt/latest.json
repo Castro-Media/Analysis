@@ -1,16 +1,40 @@
 {
   "entries": [
     {
-      "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-      "published": "Wed, 30 Dec 2026 07:20:57 +0000",
-      "sentiment": 0.08333333333333333
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "published": "Wed, 30 Dec 2026 05:01:06 +0000",
+      "sentiment": 0.040000000000000015
     },
     {
-      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-      "published": "Tue, 29 Dec 2026 15:51:46 +0000",
+      "title": "He Helped Beat Back Heroin but Worries About the Next Drug War",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+      "published": "Wed, 30 Dec 2026 10:16:19 +0000",
+      "sentiment": 0.16666666666666666
+    },
+    {
+      "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+      "published": "Wed, 30 Dec 2026 10:03:04 +0000",
+      "sentiment": -0.1125
+    },
+    {
+      "title": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+      "published": "Wed, 30 Dec 2026 10:01:20 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "published": "Wed, 30 Dec 2026 03:59:06 +0000",
+      "sentiment": 0.26666666666666666
+    },
+    {
+      "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+      "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+      "published": "Wed, 30 Dec 2026 10:00:07 +0000",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
@@ -23,6 +47,12 @@
       "link": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
       "published": "Wed, 30 Dec 2026 08:26:25 +0000",
       "sentiment": 0.02
+    },
+    {
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "published": "Tue, 29 Dec 2026 15:51:46 +0000",
+      "sentiment": 0.0
     },
     {
       "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
@@ -49,46 +79,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-      "published": "Tue, 29 Dec 2026 10:01:46 +0000",
-      "sentiment": -0.055555555555555546
-    },
-    {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-      "published": "Tue, 29 Dec 2026 21:17:54 +0000",
-      "sentiment": 0.05
-    },
-    {
       "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
       "published": "Tue, 29 Dec 2026 13:56:48 +0000",
       "sentiment": -0.02121212121212122
-    },
-    {
-      "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
-      "link": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
-      "published": "Mon, 28 Dec 2026 22:39:54 +0000",
-      "sentiment": 0.15
-    },
-    {
-      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-      "published": "Mon, 28 Dec 2026 22:15:01 +0000",
-      "sentiment": -0.024999999999999994
-    },
-    {
-      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-      "published": "Wed, 30 Dec 2026 05:01:06 +0000",
-      "sentiment": 0.040000000000000015
-    },
-    {
-      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
-      "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
-      "published": "Wed, 30 Dec 2026 03:59:06 +0000",
-      "sentiment": 0.26666666666666666
     },
     {
       "title": "Long Before Castro, Dictators Ruled Cuba",
@@ -199,6 +193,18 @@
       "sentiment": 0.5
     },
     {
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+      "published": "Tue, 29 Dec 2026 21:17:54 +0000",
+      "sentiment": 0.05
+    },
+    {
+      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+      "published": "Tue, 29 Dec 2026 10:01:46 +0000",
+      "sentiment": -0.055555555555555546
+    },
+    {
       "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
       "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
       "published": "Tue, 29 Dec 2026 13:35:23 +0000",
@@ -307,6 +313,12 @@
       "sentiment": 0.4
     },
     {
+      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "published": "Mon, 28 Dec 2026 22:15:01 +0000",
+      "sentiment": -0.024999999999999994
+    },
+    {
       "title": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
       "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
       "published": "Mon, 28 Dec 2026 14:40:07 +0000",
@@ -335,12 +347,6 @@
       "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html",
       "published": "Mon, 28 Dec 2026 19:30:56 +0000",
       "sentiment": 0.05
-    },
-    {
-      "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
-      "published": "Mon, 28 Dec 2026 14:27:45 +0000",
-      "sentiment": 0.06818181818181818
     }
   ]
 }
