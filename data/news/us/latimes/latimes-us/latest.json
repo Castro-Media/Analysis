@@ -1,10 +1,34 @@
 {
   "entries": [
     {
-      "title": "Storm slams northern part of state as SoCal forecast becomes more dire",
+      "title": "Arellano: These books about Black L.A.'s past explain the community today",
+      "link": "https://www.latimes.com/california/story/2026-12-30/books-about-black-los-angeles-2026",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.020833333333333315
+    },
+    {
+      "title": "L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show",
+      "link": "https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.5
+    },
+    {
+      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
+      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.020833333333333332
+    },
+    {
+      "title": "L.A.'s film permit agency comes under scrutiny as location shoots continue to decline",
+      "link": "https://www.latimes.com/california/story/2026-12-30/l-a-s-film-permit-agency-comes-under-fire-as-location-shoots-decline",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens",
       "link": "https://www.latimes.com/california/story/2026-12-29/storm-slams-northern-part-of-state-as-socal-forecast-becomes-more-dire",
       "published": "Wed, 30 Dec 2026 07:07:51 GMT",
-      "sentiment": 0.16666666666666666
+      "sentiment": 0.092
     },
     {
       "title": "Man who allegedly beat WeHo tourist with metal pipe is at large; help sought in his capture",
@@ -79,6 +103,12 @@
       "sentiment": 0.10181818181818181
     },
     {
+      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
+      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03333333333333333
+    },
+    {
       "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
       "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
@@ -89,12 +119,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.275
-    },
-    {
-      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
-      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03333333333333333
     },
     {
       "title": "Photos: Preparations underway for the 2027 Rose Parade",
@@ -145,12 +169,6 @@
       "sentiment": 0.05833333333333334
     },
     {
-      "title": "How the world's longest-running AIDS study went from heartbreaking to hopeful",
-      "link": "https://www.latimes.com/science/story/2026-12-28/how-worlds-longest-running-aids-study-went-from-heartbreaking-to-hopeful",
-      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.45
-    },
-    {
       "title": "Nvidia chips are the new prize for cargo thieves in Southern California: 'It's an epidemic'",
       "link": "https://www.latimes.com/california/story/2026-12-28/nvidia-chips-are-new-prize-for-cargo-thieves-in-southern-california-its-epidemic",
       "published": "Mon, 28 Dec 2026 11:00:00 GMT",
@@ -161,6 +179,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it",
       "published": "Mon, 28 Dec 2026 11:00:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "How the world's longest-running AIDS study went from heartbreaking to hopeful",
+      "link": "https://www.latimes.com/science/story/2026-12-28/how-worlds-longest-running-aids-study-went-from-heartbreaking-to-hopeful",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.45
     },
     {
       "title": "One dead after shooting erupts during festival at California Sikh temple; 5 remain hospitalized",
@@ -367,10 +391,16 @@
       "sentiment": 0.11875
     },
     {
-      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
-      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.31666666666666665
+    },
+    {
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.14375
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -385,16 +415,10 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
+      "sentiment": 0.5
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -463,12 +487,6 @@
       "sentiment": 0.0
     },
     {
-      "title": "Newsom's school choice quandary: Take Trump's money or pass",
-      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
-      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
       "title": "Arellano: Proudly Catholic and LGBTQ+, she lights the path for others",
       "link": "https://www.latimes.com/california/story/2026-12-23/lgbtq-catholics-yunuen-trujillo",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
@@ -491,6 +509,12 @@
       "link": "https://www.latimes.com/politics/story/2026-12-23/fears-of-out-of-control-ai-mount-as-lawmakers-head-home-without-acting",
       "published": "Wed, 23 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16666666666666666
+    },
+    {
+      "title": "Newsom's school choice quandary: Take Trump's money or pass",
+      "link": "https://www.latimes.com/california/story/2026-12-23/newsom-school-choice-trump-tax-credit",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "'Like nothing we've seen before': Deep-sea robots collect shocking data on El Niño's potential climax",
@@ -551,24 +575,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-22/metro-bus-crashes-into-train-near-usc-campus-causing-minor-injuries",
       "published": "Tue, 22 Dec 2026 18:08:20 GMT",
       "sentiment": 0.025000000000000005
-    },
-    {
-      "title": "Trove of documents released decades after icon Ruben Salazar's slaying sparked outrage",
-      "link": "https://www.latimes.com/california/story/2026-12-22/trove-of-documents-released-60-years-after-ruben-salazar-killing",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.3333333333333333
-    },
-    {
-      "title": "Arellano: Cigars, bare-knuckle politics and Communion: Inside the dual life of Downey's political kingmaker",
-      "link": "https://www.latimes.com/california/story/2026-12-22/catholic-deacon-god-politics-mario-guerra",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.025
-    },
-    {
-      "title": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
-      "link": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
-      "published": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.08333333333333336
     }
   ]
 }
