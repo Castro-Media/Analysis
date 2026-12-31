@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+      "link": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews",
+      "published": "Thu, 31 Dec 2026 17:16:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "ICE on Patrol: The Deadly Consequences of Trump’s New Task Forces",
       "link": "https://www.wsj.com/us-news/law/ice-on-patrol-the-deadly-consequences-of-trumps-new-task-forces-9f8d5ae0?mod=rss_usnews",
       "published": "Tue, 29 Dec 2026 16:50:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b?mod=rss_usnews",
       "published": "Mon, 28 Dec 2026 02:00:00 GMT",
       "sentiment": 0.1
-    },
-    {
-      "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
-      "link": "https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f?mod=rss_usnews",
-      "published": "Mon, 28 Dec 2026 01:45:00 GMT",
-      "sentiment": -0.3
     },
     {
       "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
@@ -67,10 +67,22 @@
       "sentiment": -0.2
     },
     {
+      "title": "Meta, Google, TikTok Lose Bid to Block California’s Child Social-Media Law",
+      "link": "https://www.wsj.com/tech/meta-google-tiktok-lose-bid-to-block-californias-child-social-media-law-4b373edd?mod=rss_usnews",
+      "published": "Thu, 31 Dec 2026 17:37:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Moderna Wins Appeal in Arbutus, Genevant Patent Case",
       "link": "https://www.wsj.com/business/moderna-wins-appeal-in-arbutus-genevant-patent-case-19b25f0f?mod=rss_usnews",
       "published": "Tue, 29 Dec 2026 22:43:00 GMT",
       "sentiment": 0.0875
+    },
+    {
+      "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
+      "link": "https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f?mod=rss_usnews",
+      "published": "Mon, 28 Dec 2026 01:45:00 GMT",
+      "sentiment": -0.3
     },
     {
       "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
@@ -83,18 +95,6 @@
       "link": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb?mod=rss_usnews",
       "published": "Sat, 26 Dec 2026 11:00:00 GMT",
       "sentiment": -0.2034090909090909
-    },
-    {
-      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End.",
-      "link": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377?mod=rss_usnews",
-      "published": "Thu, 24 Dec 2026 16:05:00 GMT",
-      "sentiment": 0.25
-    },
-    {
-      "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
-      "link": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=rss_usnews",
-      "published": "Thu, 24 Dec 2026 14:52:00 GMT",
-      "sentiment": 0.4
     },
     {
       "title": "High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods",
@@ -187,10 +187,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
-      "link": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c?mod=rss_usnews",
-      "published": "Wed, 23 Dec 2026 20:12:00 GMT",
-      "sentiment": -0.20000000000000004
+      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End.",
+      "link": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377?mod=rss_usnews",
+      "published": "Thu, 24 Dec 2026 16:05:00 GMT",
+      "sentiment": 0.25
     },
     {
       "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
