@@ -1,16 +1,16 @@
 {
   "entries": [
     {
-      "title": "El Niño-fueled storm triggers evacuation orders in Southern California",
-      "link": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
-      "published": "Thu, 31 Dec 2026 16:40:00 GMT",
-      "sentiment": 0.075
+      "title": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
+      "link": "https://www.latimes.com/california/story/2026-12-31/tornadoes-flooding-mudslides-wind-forecasters-alarmed-by-la-storm",
+      "published": "Thu, 31 Dec 2026 20:38:51 GMT",
+      "sentiment": 0.10416666666666666
     },
     {
-      "title": "The most-read Los Angeles Times stories of 2026",
-      "link": "https://www.latimes.com/california/story/2026-12-31/most-read-stories-of-2026",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16458333333333336
+      "title": "Homes evacuated near SoCal burn scar amid dangerous rainstorm. 'We've been inundated here'",
+      "link": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
+      "published": "Thu, 31 Dec 2026 16:40:00 GMT",
+      "sentiment": -0.04
     },
     {
       "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
@@ -29,6 +29,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16
+    },
+    {
+      "title": "The most-read Los Angeles Times stories of 2026",
+      "link": "https://www.latimes.com/california/story/2026-12-31/most-read-stories-of-2026",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16458333333333336
     },
     {
       "title": "Why is See's Candies closing stores in its busiest season?",
@@ -94,7 +100,7 @@
       "title": "Heavy rain and wind batters Bay Area as flooding brings widespread disruption",
       "link": "https://www.latimes.com/science/story/2026-12-30/heavy-rain-wind-batters-bay-area-as-flooding-brings-widespread-disruption",
       "published": "Wed, 30 Dec 2026 22:56:37 GMT",
-      "sentiment": -0.2
+      "sentiment": 0.15
     },
     {
       "title": "Catastrophic rain feared with New Year's storm; Rose Parade is postponed",
@@ -223,16 +229,16 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
-      "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.06000000000000001
-    },
-    {
       "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
       "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.275
+    },
+    {
+      "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
+      "link": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.06000000000000001
     },
     {
       "title": "Photos: Preparations underway for the 2027 Rose Parade",
@@ -575,12 +581,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-23/los-angeles-police-commission-traffic-pretext-stops",
       "published": "Wed, 23 Dec 2026 22:50:01 GMT",
       "sentiment": -0.05
-    },
-    {
-      "title": "2 California nonprofits will benefit as Emirati investors exit Trump crypto venture",
-      "link": "https://www.latimes.com/politics/story/2026-12-23/2-california-nonprofits-will-benefit-as-emirati-investors-exit-trump-crypto-venture",
-      "published": "Wed, 23 Dec 2026 21:39:04 GMT",
-      "sentiment": 0.0
     }
   ]
 }
