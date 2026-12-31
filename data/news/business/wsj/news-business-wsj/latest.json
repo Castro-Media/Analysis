@@ -1,16 +1,22 @@
 {
   "entries": [
     {
-      "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
-      "link": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 16:19:00 GMT",
-      "sentiment": 0.0
+      "title": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
+      "link": "https://www.wsj.com/business/media/how-betting-apps-have-hooked-a-new-generation-of-teenage-gamblers-7578910d?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 18:36:00 GMT",
+      "sentiment": 0.06818181818181818
     },
     {
       "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
       "link": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 15:34:00 GMT",
+      "published": "Thu, 31 Dec 2026 18:06:00 GMT",
       "sentiment": 0.25
+    },
+    {
+      "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
+      "link": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 16:19:00 GMT",
+      "sentiment": 0.0
     },
     {
       "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 01:42:00 GMT",
       "sentiment": 0.125
-    },
-    {
-      "title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
-      "link": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
@@ -157,6 +157,12 @@
       "sentiment": -0.16
     },
     {
+      "title": "Opinion | What to Watch Out for in 2027",
+      "link": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 18:34:00 GMT",
+      "sentiment": -0.0625
+    },
+    {
       "title": "Opinion | Delaware May Give Companies Another Reason to Flee",
       "link": "https://www.wsj.com/opinion/delaware-may-give-companies-another-reason-to-flee-af76d189?mod=pls_whats_news_us_business_f",
       "published": "Wed, 30 Dec 2026 22:26:00 GMT",
@@ -187,22 +193,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "Opinion | How Founder CEOs Avoid Accountability",
-      "link": "https://www.wsj.com/opinion/how-founder-ceos-avoid-accountability-f875de54?mod=pls_whats_news_us_business_f",
-      "published": "Sun, 27 Dec 2026 21:38:00 GMT",
-      "sentiment": 0.0
+      "title": "Oil Prices Rebound As Trump Weighs Renewed Iran Strikes",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 18:52:00 GMT",
+      "sentiment": 0.04545454545454545
     },
     {
       "title": "Energy & Utilities Roundup: Market Talk",
       "link": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-bb4faaa9?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 17:32:00 GMT",
       "sentiment": 0.5
-    },
-    {
-      "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 11:34:00 GMT",
-      "sentiment": 0.3181818181818182
     },
     {
       "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
@@ -433,6 +433,12 @@
       "sentiment": -0.17500000000000002
     },
     {
+      "title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
+      "link": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 01:00:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
       "link": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558?mod=pls_whats_news_us_business_f",
       "published": "Wed, 30 Dec 2026 22:56:00 GMT",
@@ -457,12 +463,6 @@
       "sentiment": -0.2333333333333333
     },
     {
-      "title": "Cheap Swiss Watches Are Having a Moment. Don’t Bet It Will Last.",
-      "link": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 29 Dec 2026 16:50:00 GMT",
-      "sentiment": 0.06875
-    },
-    {
       "title": "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
       "link": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=pls_whats_news_us_business_f",
       "published": "Wed, 30 Dec 2026 10:30:00 GMT",
@@ -475,16 +475,16 @@
       "sentiment": 0.125
     },
     {
-      "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-      "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
-      "sentiment": -0.05833333333333333
-    },
-    {
       "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
       "link": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 02:00:00 GMT",
       "sentiment": 0.04999999999999999
+    },
+    {
+      "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
+      "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=pls_whats_news_us_business_f",
+      "published": "Wed, 30 Dec 2026 02:00:00 GMT",
+      "sentiment": -0.05833333333333333
     },
     {
       "title": "The Man Trying to Fix Gucci Says Its Biggest Customers Are ‘Crazy’",
