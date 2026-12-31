@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "Suspect in series of Westside metal pipe attacks arrested at local shelter, police say",
+      "link": "https://www.latimes.com/california/story/2026-12-31/westside-metal-pipe-attack-suspect-arrested-at-shelter-police-say",
+      "published": "Thu, 31 Dec 2026 21:15:47 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
       "link": "https://www.latimes.com/california/story/2026-12-31/tornadoes-flooding-mudslides-wind-forecasters-alarmed-by-la-storm",
       "published": "Thu, 31 Dec 2026 20:38:51 GMT",
@@ -11,12 +17,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
       "published": "Thu, 31 Dec 2026 16:40:00 GMT",
       "sentiment": -0.04
-    },
-    {
-      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
-      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.10000000000000002
     },
     {
       "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
@@ -31,16 +31,22 @@
       "sentiment": -0.16
     },
     {
-      "title": "The most-read Los Angeles Times stories of 2026",
-      "link": "https://www.latimes.com/california/story/2026-12-31/most-read-stories-of-2026",
+      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
+      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.16458333333333336
+      "sentiment": -0.10000000000000002
     },
     {
       "title": "Why is See's Candies closing stores in its busiest season?",
       "link": "https://www.latimes.com/business/story/2026-12-31/why-is-californias-chocolate-icon-sees-shuttering-shops",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
       "sentiment": -0.12777777777777777
+    },
+    {
+      "title": "The most-read Los Angeles Times stories of 2026",
+      "link": "https://www.latimes.com/california/story/2026-12-31/most-read-stories-of-2026",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.16458333333333336
     },
     {
       "title": "Magnitude 3.2 earthquake strikes in the ocean off El Segundo",
@@ -133,16 +139,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
-      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
-      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.020833333333333332
-    },
-    {
       "title": "L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show",
       "link": "https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents",
       "published": "Wed, 30 Dec 2026 11:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
+      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.020833333333333332
     },
     {
       "title": "Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens",
@@ -223,16 +229,16 @@
       "sentiment": 0.10181818181818181
     },
     {
-      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
-      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03333333333333333
-    },
-    {
       "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
       "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.275
+    },
+    {
+      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
+      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03333333333333333
     },
     {
       "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
@@ -511,16 +517,16 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
       "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
       "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -575,12 +581,6 @@
       "link": "https://www.latimes.com/environment/story/2026-12-23/trump-administration-funding-cut-los-angeles-river",
       "published": "Wed, 23 Dec 2026 23:15:18 GMT",
       "sentiment": -0.5
-    },
-    {
-      "title": "L.A. puts limits on police traffic 'pretext stops' blamed for racial discrimination",
-      "link": "https://www.latimes.com/california/story/2026-12-23/los-angeles-police-commission-traffic-pretext-stops",
-      "published": "Wed, 23 Dec 2026 22:50:01 GMT",
-      "sentiment": -0.05
     }
   ]
 }
