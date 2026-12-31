@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "Why restraining orders fail in L.A. County: Deputies are often unable to serve paperwork",
+      "link": "https://www.latimes.com/california/story/2026-12-31/la-county-sheriffs-department-restraining-order-data",
+      "published": "Thu, 31 Dec 2026 23:37:30 GMT",
+      "sentiment": -0.4166666666666667
+    },
+    {
+      "title": "Restraining orders and dog poop: How an ugly dispute between neighbors spiraled",
+      "link": "https://www.latimes.com/california/story/2026-12-31/melanie-doe-restraining-order-case",
+      "published": "Thu, 31 Dec 2026 23:35:24 GMT",
+      "sentiment": -0.028571428571428564
+    },
+    {
+      "title": "Part of Avila Pier collapses, popular Madonna Inn is flooded amid storm in Central California",
+      "link": "https://www.latimes.com/california/story/2026-12-31/avila-pier-damaged-madonna-inn-flooded-storm-central-california",
+      "published": "Thu, 31 Dec 2026 23:20:08 GMT",
+      "sentiment": 0.3
+    },
+    {
       "title": "Suspect in series of Westside metal pipe attacks arrested at local shelter, police say",
       "link": "https://www.latimes.com/california/story/2026-12-31/westside-metal-pipe-attack-suspect-arrested-at-shelter-police-say",
       "published": "Thu, 31 Dec 2026 21:15:47 GMT",
@@ -13,16 +31,16 @@
       "sentiment": 0.10416666666666666
     },
     {
-      "title": "Homes evacuated near SoCal burn scar amid dangerous rainstorm. 'We've been inundated here'",
+      "title": "El Niño-fueled superstorm tears up SoCal with mudslides, possible tornado",
       "link": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
       "published": "Thu, 31 Dec 2026 16:40:00 GMT",
-      "sentiment": -0.04
+      "sentiment": 0.075
     },
     {
-      "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
-      "link": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
+      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
+      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.19318181818181818
+      "sentiment": -0.10000000000000002
     },
     {
       "title": "How digging by a blogger triggered a criminal probe of Ventura County school officials",
@@ -31,10 +49,10 @@
       "sentiment": -0.16
     },
     {
-      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
-      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
+      "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
+      "link": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.10000000000000002
+      "sentiment": 0.19318181818181818
     },
     {
       "title": "Why is See's Candies closing stores in its busiest season?",
@@ -79,10 +97,10 @@
       "sentiment": 0.2
     },
     {
-      "title": "For first time ever, the Rose Parade has been postponed due to weather",
+      "title": "Rose Parade pushed to Saturday as weather forces first-ever postponement",
       "link": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
       "published": "Thu, 31 Dec 2026 00:11:53 GMT",
-      "sentiment": 0.12017045454545455
+      "sentiment": 0.1393939393939394
     },
     {
       "title": "L.A. now says Valley golf course isn't cougar habitat, could clear way for homes on site",
@@ -517,16 +535,10 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
+      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
+      "sentiment": 0.5
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
@@ -541,10 +553,16 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
-      "link": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
+      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.5
+      "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed",
@@ -557,30 +575,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-23/influencer-scientology-speed-running-hate-crime-charges",
       "published": "Thu, 24 Dec 2026 02:10:50 GMT",
       "sentiment": -0.27777777777777785
-    },
-    {
-      "title": "Becerra taps ex-LAUSD leader Karla Estrada as state's first education commissioner",
-      "link": "https://www.latimes.com/california/story/2026-12-23/becerra-ex-lausd-leader-karla-estrada-california-department-of-education",
-      "published": "Thu, 24 Dec 2026 01:37:59 GMT",
-      "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Former Oakland Mayor Sheng Thao convicted in federal corruption case",
-      "link": "https://www.latimes.com/california/story/2026-12-23/former-oakland-mayor-sheng-thao-convicted-federal-corruption",
-      "published": "Thu, 24 Dec 2026 00:33:04 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "El Niño keeps ushering in rare sea snakes. King tides may bring still more",
-      "link": "https://www.latimes.com/california/story/2026-12-23/el-nino-has-ushered-in-two-more-rare-sea-snakes-king-tides-may-bring-more",
-      "published": "Wed, 23 Dec 2026 23:22:27 GMT",
-      "sentiment": 0.43333333333333335
-    },
-    {
-      "title": "'It's outrageous': Trump administration takes away funding from L.A. River revitalization",
-      "link": "https://www.latimes.com/environment/story/2026-12-23/trump-administration-funding-cut-los-angeles-river",
-      "published": "Wed, 23 Dec 2026 23:15:18 GMT",
-      "sentiment": -0.5
     }
   ]
 }

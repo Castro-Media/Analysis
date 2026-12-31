@@ -9,7 +9,7 @@ folder: news-markets-wsj
 url: https://feeds.content.dowjones.io/public/rss/RSSMarketsMain
 api_key: null
 cadence: hourly
-last_fetched: 2026-12-31T21:55
+last_fetched: 2026-12-31T23:55
 description: US Market News from the Wall Street Journal
 link: https://www.wsj.com
 ---
