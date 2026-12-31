@@ -13,12 +13,6 @@
       "sentiment": 0.16458333333333336
     },
     {
-      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
-      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.10000000000000002
-    },
-    {
       "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
       "link": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
@@ -29,6 +23,12 @@
       "link": "https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16
+    },
+    {
+      "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump's student loan overhaul",
+      "link": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.10000000000000002
     },
     {
       "title": "Why is California's chocolate icon, See's Candies, shuttering shops?",
@@ -127,16 +127,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
-      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
-      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.020833333333333332
-    },
-    {
       "title": "L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show",
       "link": "https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents",
       "published": "Wed, 30 Dec 2026 11:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
+      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.020833333333333332
     },
     {
       "title": "Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens",
@@ -217,10 +217,10 @@
       "sentiment": 0.10181818181818181
     },
     {
-      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
-      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
+      "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
+      "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03333333333333333
+      "sentiment": 0.275
     },
     {
       "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
@@ -229,10 +229,10 @@
       "sentiment": 0.06000000000000001
     },
     {
-      "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
-      "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
+      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
+      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.275
+      "sentiment": -0.03333333333333333
     },
     {
       "title": "Photos: Preparations underway for the 2027 Rose Parade",
@@ -505,16 +505,16 @@
       "sentiment": 0.11875
     },
     {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
       "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
       "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
       "published": "Thu, 24 Dec 2026 11:00:00 GMT",
       "sentiment": 0.14375
+    },
+    {
+      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.31666666666666665
     },
     {
       "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
