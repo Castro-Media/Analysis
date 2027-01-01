@@ -7,10 +7,16 @@
       "sentiment": 0.3875
     },
     {
-      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-      "published": "Fri, 01 Jan 2027 10:08:46 +0000",
-      "sentiment": -0.1
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "published": "Fri, 01 Jan 2027 16:39:28 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "published": "Fri, 01 Jan 2027 16:06:53 +0000",
+      "sentiment": 0.08
     },
     {
       "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
@@ -19,9 +25,15 @@
       "sentiment": -0.05
     },
     {
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "published": "Fri, 01 Jan 2027 10:08:46 +0000",
+      "sentiment": -0.1
+    },
+    {
       "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
       "link": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-      "published": "Fri, 01 Jan 2027 12:17:10 +0000",
+      "published": "Fri, 01 Jan 2027 12:17:11 +0000",
       "sentiment": 0.1621212121212121
     },
     {
@@ -73,24 +85,6 @@
       "sentiment": -0.014285714285714287
     },
     {
-      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-      "published": "Thu, 31 Dec 2026 15:57:43 +0000",
-      "sentiment": 0.0909090909090909
-    },
-    {
-      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-      "published": "Thu, 31 Dec 2026 18:14:49 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "published": "Fri, 01 Jan 2027 15:54:24 +0000",
-      "sentiment": 0.08
-    },
-    {
       "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
       "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
       "published": "Thu, 31 Dec 2026 23:33:45 +0000",
@@ -101,6 +95,18 @@
       "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
       "published": "Thu, 31 Dec 2026 21:10:22 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "published": "Thu, 31 Dec 2026 18:14:49 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
+      "published": "Thu, 31 Dec 2026 15:57:43 +0000",
+      "sentiment": 0.0909090909090909
     },
     {
       "title": "New Year’s 2027: Celebrations Around the World",
@@ -317,12 +323,6 @@
       "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
       "published": "Tue, 29 Dec 2026 19:54:01 +0000",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-      "published": "Tue, 29 Dec 2026 19:39:46 +0000",
-      "sentiment": 0.3
     }
   ]
 }
