@@ -1,10 +1,40 @@
 {
   "entries": [
     {
-      "title": "Rose Parade Will Proceed Saturday, One Day Late",
+      "title": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
+      "link": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
+      "published": "Thu, 31 Dec 2026 23:38:00 +0000",
+      "sentiment": -0.2
+    },
+    {
+      "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+      "published": "Thu, 31 Dec 2026 23:09:09 +0000",
+      "sentiment": -0.0625
+    },
+    {
+      "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "published": "Thu, 31 Dec 2026 22:49:27 +0000",
+      "sentiment": 0.03125
+    },
+    {
+      "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+      "published": "Thu, 31 Dec 2026 23:03:12 +0000",
+      "sentiment": -0.06666666666666667
+    },
+    {
+      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "published": "Thu, 31 Dec 2026 22:59:52 +0000",
+      "sentiment": 0.05656565656565656
+    },
+    {
+      "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
       "link": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
       "published": "Thu, 31 Dec 2026 21:46:51 +0000",
-      "sentiment": 0.08333333333333331
+      "sentiment": 0.15999999999999998
     },
     {
       "title": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
@@ -15,7 +45,7 @@
     {
       "title": "California Fines State Farm $2.5 Million Over 2025 Wildfires",
       "link": "https://www.nytimes.com/2026/12/31/us/california-fires-insurance-settlement.html",
-      "published": "Thu, 31 Dec 2026 18:48:59 +0000",
+      "published": "Thu, 31 Dec 2026 22:54:09 +0000",
       "sentiment": 0.0
     },
     {
@@ -31,10 +61,10 @@
       "sentiment": 0.1
     },
     {
-      "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+      "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
       "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "published": "Thu, 31 Dec 2026 19:02:46 +0000",
-      "sentiment": 0.07878787878787878
+      "published": "Thu, 31 Dec 2026 23:45:29 +0000",
+      "sentiment": 0.21818181818181817
     },
     {
       "title": "California Apples Made Martinelli’s Fizz. Now the Market Has Gone Flat.",
@@ -89,36 +119,6 @@
       "link": "https://www.nytimes.com/2026/12/30/us/julie-barnyock-murder-arrest-pennsylvania-dna.html",
       "published": "Wed, 30 Dec 2026 23:01:08 +0000",
       "sentiment": 0.025
-    },
-    {
-      "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-      "published": "Wed, 30 Dec 2026 23:00:59 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-      "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
-      "published": "Thu, 31 Dec 2026 16:04:33 +0000",
-      "sentiment": -0.16666666666666666
-    },
-    {
-      "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
-      "published": "Wed, 30 Dec 2026 20:59:29 +0000",
-      "sentiment": -1.0
-    },
-    {
-      "title": "Judge Orders Release of Nurse Ann Lawani From ICE Detention",
-      "link": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html",
-      "published": "Wed, 30 Dec 2026 23:15:11 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "Lindsay Clancy Jury Will Not be Sequestered During Retrial, Judge Says",
-      "link": "https://www.nytimes.com/2026/12/30/us/lindsay-clancy-retrial-jury-sequester.html",
-      "published": "Wed, 30 Dec 2026 22:32:22 +0000",
-      "sentiment": 0.07500000000000001
     }
   ]
 }
