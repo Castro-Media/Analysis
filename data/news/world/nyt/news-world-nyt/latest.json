@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "published": "Fri, 01 Jan 2027 05:01:05 +0000",
+      "sentiment": 0.24318181818181817
+    },
+    {
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "published": "Fri, 01 Jan 2027 00:21:34 +0000",
+      "sentiment": -0.07575757575757576
+    },
+    {
       "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
       "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
       "published": "Thu, 31 Dec 2026 15:44:07 +0000",
@@ -67,34 +79,10 @@
       "sentiment": 0.0
     },
     {
-      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
-      "published": "Wed, 30 Dec 2026 22:31:23 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "published": "Wed, 30 Dec 2026 12:31:35 +0000",
-      "sentiment": 0.3840909090909091
-    },
-    {
-      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "published": "Fri, 01 Jan 2027 05:01:04 +0000",
-      "sentiment": 0.24318181818181817
-    },
-    {
       "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
       "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
       "published": "Thu, 31 Dec 2026 23:33:45 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "published": "Fri, 01 Jan 2027 00:21:33 +0000",
-      "sentiment": -0.07575757575757576
     },
     {
       "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
@@ -105,7 +93,7 @@
     {
       "title": "New Year’s 2027: Celebrations Around the World",
       "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "published": "Fri, 01 Jan 2027 05:22:07 +0000",
+      "published": "Fri, 01 Jan 2027 08:13:40 +0000",
       "sentiment": 0.13636363636363635
     },
     {
@@ -157,6 +145,12 @@
       "sentiment": 0.13636363636363635
     },
     {
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "published": "Wed, 30 Dec 2026 22:31:23 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
       "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
       "published": "Wed, 30 Dec 2026 19:59:42 +0000",
@@ -173,6 +167,12 @@
       "link": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
       "published": "Wed, 30 Dec 2026 17:00:40 +0000",
       "sentiment": 0.059999999999999984
+    },
+    {
+      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+      "published": "Wed, 30 Dec 2026 12:31:35 +0000",
+      "sentiment": 0.3840909090909091
     },
     {
       "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
@@ -323,12 +323,6 @@
       "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
       "published": "Tue, 29 Dec 2026 21:17:54 +0000",
       "sentiment": 0.05
-    },
-    {
-      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-      "published": "Tue, 29 Dec 2026 10:01:46 +0000",
-      "sentiment": -0.055555555555555546
     }
   ]
 }
