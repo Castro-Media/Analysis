@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "link": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "published": "Fri, 01 Jan 2027 10:00:38 +0000",
+      "sentiment": 0.3875
+    },
+    {
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "published": "Fri, 01 Jan 2027 10:08:46 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+      "published": "Fri, 01 Jan 2027 10:02:05 +0000",
+      "sentiment": 0.39999999999999997
+    },
+    {
+      "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+      "published": "Fri, 01 Jan 2027 09:59:03 +0000",
+      "sentiment": -0.06233766233766236
+    },
+    {
+      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+      "published": "Fri, 01 Jan 2027 10:41:08 +0000",
+      "sentiment": 0.05833333333333333
+    },
+    {
       "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
       "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
       "published": "Fri, 01 Jan 2027 05:01:05 +0000",
@@ -55,30 +85,6 @@
       "sentiment": 0.3
     },
     {
-      "title": "Tour Bus Crash in Turkey Kills at Least 23",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-      "published": "Thu, 31 Dec 2026 13:00:22 +0000",
-      "sentiment": -0.1047979797979798
-    },
-    {
-      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-      "published": "Wed, 30 Dec 2026 12:55:52 +0000",
-      "sentiment": 0.28409090909090906
-    },
-    {
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "published": "Wed, 30 Dec 2026 21:07:10 +0000",
-      "sentiment": -0.07916666666666666
-    },
-    {
-      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-      "published": "Wed, 30 Dec 2026 20:05:08 +0000",
-      "sentiment": 0.0
-    },
-    {
       "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
       "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
       "published": "Thu, 31 Dec 2026 23:33:45 +0000",
@@ -93,7 +99,7 @@
     {
       "title": "New Year’s 2027: Celebrations Around the World",
       "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "published": "Fri, 01 Jan 2027 08:13:40 +0000",
+      "published": "Fri, 01 Jan 2027 08:55:18 +0000",
       "sentiment": 0.13636363636363635
     },
     {
@@ -113,6 +119,12 @@
       "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
       "published": "Thu, 31 Dec 2026 10:01:04 +0000",
       "sentiment": 0.0
+    },
+    {
+      "title": "Tour Bus Crash in Turkey Kills at Least 23",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+      "published": "Thu, 31 Dec 2026 13:00:22 +0000",
+      "sentiment": -0.1047979797979798
     },
     {
       "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
@@ -151,6 +163,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+      "published": "Wed, 30 Dec 2026 20:05:08 +0000",
+      "sentiment": 0.0
+    },
+    {
       "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
       "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
       "published": "Wed, 30 Dec 2026 19:59:42 +0000",
@@ -169,10 +187,22 @@
       "sentiment": 0.059999999999999984
     },
     {
+      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+      "published": "Wed, 30 Dec 2026 12:55:52 +0000",
+      "sentiment": 0.28409090909090906
+    },
+    {
       "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
       "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
       "published": "Wed, 30 Dec 2026 12:31:35 +0000",
       "sentiment": 0.3840909090909091
+    },
+    {
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "published": "Wed, 30 Dec 2026 21:07:10 +0000",
+      "sentiment": -0.07916666666666666
     },
     {
       "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
@@ -293,36 +323,6 @@
       "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
       "published": "Tue, 29 Dec 2026 14:11:25 +0000",
       "sentiment": 0.3333333333333333
-    },
-    {
-      "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
-      "published": "Tue, 29 Dec 2026 12:44:40 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
-      "published": "Tue, 29 Dec 2026 17:57:47 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-      "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-      "published": "Tue, 29 Dec 2026 16:47:56 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Here’s the latest.",
-      "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-      "published": "Wed, 30 Dec 2026 01:58:29 +0000",
-      "sentiment": 0.5
-    },
-    {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-      "published": "Tue, 29 Dec 2026 21:17:54 +0000",
-      "sentiment": 0.05
     }
   ]
 }
