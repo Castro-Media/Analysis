@@ -25,6 +25,12 @@
       "sentiment": -0.05
     },
     {
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "published": "Fri, 01 Jan 2027 19:19:33 +0000",
+      "sentiment": 0.175
+    },
+    {
       "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
       "published": "Fri, 01 Jan 2027 10:08:46 +0000",
@@ -63,7 +69,7 @@
     {
       "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
       "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "published": "Fri, 01 Jan 2027 05:01:05 +0000",
+      "published": "Fri, 01 Jan 2027 19:13:58 +0000",
       "sentiment": 0.24318181818181817
     },
     {
@@ -77,12 +83,6 @@
       "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
       "published": "Thu, 31 Dec 2026 15:44:07 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "published": "Thu, 31 Dec 2026 20:51:03 +0000",
-      "sentiment": -0.014285714285714287
     },
     {
       "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
@@ -149,6 +149,12 @@
       "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
       "published": "Thu, 31 Dec 2026 12:00:50 +0000",
       "sentiment": 0.125
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "published": "Thu, 31 Dec 2026 20:51:03 +0000",
+      "sentiment": -0.014285714285714287
     },
     {
       "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
@@ -225,7 +231,7 @@
     {
       "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
       "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "published": "Wed, 30 Dec 2026 12:31:35 +0000",
+      "published": "Fri, 01 Jan 2027 18:56:39 +0000",
       "sentiment": 0.3840909090909091
     },
     {
@@ -311,18 +317,6 @@
       "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
       "published": "Tue, 29 Dec 2026 22:46:05 +0000",
       "sentiment": 0.0
-    },
-    {
-      "title": "Dirtier Air, Dirtier Water",
-      "link": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-      "published": "Tue, 29 Dec 2026 19:53:49 +0000",
-      "sentiment": 0.11363636363636363
-    },
-    {
-      "title": "Several Cuban Activists Arrested After U.S. Strike",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-      "published": "Tue, 29 Dec 2026 19:54:01 +0000",
-      "sentiment": 0.16666666666666666
     }
   ]
 }
