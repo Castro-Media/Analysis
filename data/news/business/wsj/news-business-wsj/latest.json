@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
+      "link": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 01 Jan 2027 02:00:00 GMT",
+      "sentiment": 0.25
+    },
+    {
+      "title": "How the Global Economy Powered Right Through a Historic Oil Shock",
+      "link": "https://www.wsj.com/business/energy-oil/how-the-global-economy-powered-right-through-a-historic-oil-shock-3108f10b?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 01 Jan 2027 02:00:00 GMT",
+      "sentiment": 0.09523809523809523
+    },
+    {
+      "title": "The Biggest U.S. Public Companies Have Become Job Destroyers",
+      "link": "https://www.wsj.com/economy/jobs/the-biggest-u-s-public-companies-have-become-job-destroyers-cca673e6?mod=pls_whats_news_us_business_f",
+      "published": "Fri, 01 Jan 2027 02:00:00 GMT",
+      "sentiment": 0.020833333333333332
+    },
+    {
       "title": "How Warren Buffett Learned to Face Death in His Final Years",
       "link": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d?mod=pls_whats_news_us_business_f",
       "published": "Fri, 01 Jan 2027 01:00:00 GMT",
@@ -17,24 +35,6 @@
       "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 22:28:00 GMT",
       "sentiment": 0.325
-    },
-    {
-      "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
-      "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 21:09:00 GMT",
-      "sentiment": 0.06818181818181818
-    },
-    {
-      "title": "When It Comes to the Economy, 2026 Wasn’t as Bad as You Think",
-      "link": "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 20:55:00 GMT",
-      "sentiment": -0.22121212121212117
-    },
-    {
-      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
-      "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
-      "published": "Thu, 31 Dec 2026 19:00:00 GMT",
-      "sentiment": 0.6
     },
     {
       "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
@@ -223,6 +223,12 @@
       "sentiment": -0.19795918367346937
     },
     {
+      "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+      "link": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 19:00:00 GMT",
+      "sentiment": 0.6
+    },
+    {
       "title": "Airlines Cancel, Reroute Flights Following Strike on Cuba",
       "link": "https://www.wsj.com/business/airlines/airlines-cancel-reroute-flights-following-strike-on-cuba-667afdfb?mod=pls_whats_news_us_business_f",
       "published": "Mon, 28 Dec 2026 21:50:00 GMT",
@@ -245,12 +251,6 @@
       "link": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711?mod=pls_whats_news_us_business_f",
       "published": "Thu, 24 Dec 2026 02:00:00 GMT",
       "sentiment": 0.16666666666666666
-    },
-    {
-      "title": "How JetBlue’s $3.8 Billion Bet on Spirit Airlines Backfired",
-      "link": "https://www.wsj.com/business/airlines/how-jetblues-3-8-billion-bet-on-spirit-airlines-backfired-43730a39?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 17:24:00 GMT",
-      "sentiment": 0.0
     },
     {
       "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
@@ -343,6 +343,12 @@
       "sentiment": 0.2
     },
     {
+      "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+      "link": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 21:09:00 GMT",
+      "sentiment": 0.06818181818181818
+    },
+    {
       "title": "U.S., China Extend Trade Truce to July",
       "link": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=pls_whats_news_us_business_f",
       "published": "Thu, 24 Dec 2026 11:56:00 GMT",
@@ -365,12 +371,6 @@
       "link": "https://www.wsj.com/logistics-report/p-g-links-retailers-closer-to-factories-to-keep-shelves-stocked-cut-costs-821e1c11?mod=pls_whats_news_us_business_f",
       "published": "Tue, 22 Dec 2026 12:14:00 GMT",
       "sentiment": -0.6
-    },
-    {
-      "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
-      "link": "https://www.wsj.com/logistics-report/p-g-is-watching-store-shelves-to-keep-products-in-stock-68c0a28b?mod=pls_whats_news_us_business_f",
-      "published": "Tue, 22 Dec 2026 10:30:00 GMT",
-      "sentiment": 0.3
     },
     {
       "title": "The Cheap Smartphone Is Dead",
@@ -433,6 +433,12 @@
       "sentiment": -0.17500000000000002
     },
     {
+      "title": "When It Comes to the Economy, 2026 Wasn’t as Bad as You Think",
+      "link": "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=pls_whats_news_us_business_f",
+      "published": "Thu, 31 Dec 2026 20:55:00 GMT",
+      "sentiment": -0.22121212121212117
+    },
+    {
       "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
       "link": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 16:19:00 GMT",
@@ -454,12 +460,6 @@
       "title": "America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
       "link": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b?mod=pls_whats_news_us_business_f",
       "published": "Thu, 31 Dec 2026 01:00:00 GMT",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Bitcoin Is Almost 18. It’s Having a Midlife Crisis.",
-      "link": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558?mod=pls_whats_news_us_business_f",
-      "published": "Wed, 30 Dec 2026 22:56:00 GMT",
       "sentiment": 0.0
     },
     {
