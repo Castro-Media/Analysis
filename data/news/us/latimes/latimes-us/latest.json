@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "title": "Arellano: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+      "link": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus",
+      "published": "Fri, 1 Jan 2027 11:00:00 GMT",
+      "sentiment": 0.14166666666666666
+    },
+    {
+      "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+      "link": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+      "published": "Fri, 1 Jan 2027 11:00:00 GMT",
+      "sentiment": 0.29000000000000004
+    },
+    {
+      "title": "AI crackdowns and controversial car seat restrictions: Here are California's new laws",
+      "link": "https://www.latimes.com/california/story/2027-01-01/ai-crackdowns-car-seat-restrictions-new-california-laws-to-know",
+      "published": "Fri, 1 Jan 2027 11:00:00 GMT",
+      "sentiment": 0.3204545454545455
+    },
+    {
+      "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+      "link": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
+      "published": "Fri, 1 Jan 2027 11:00:00 GMT",
+      "sentiment": -0.0625
+    },
+    {
+      "title": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+      "link": "https://www.latimes.com/california/story/2027-01-01/altadena-resident-who-survived-eaton-fire-is-swept-up-by-tornado",
+      "published": "Fri, 1 Jan 2027 11:00:00 GMT",
+      "sentiment": 0.1
+    },
+    {
       "title": "Kiefer Sutherland charged with criminal threats, assault and battery over clash with Uber driver",
       "link": "https://www.latimes.com/entertainment-arts/story/2026-12-31/kiefer-sutherland-charged-with-3-misdemeanors-uber-driver-says-its-not-enough",
       "published": "Fri, 1 Jan 2027 03:20:10 GMT",
@@ -79,16 +109,16 @@
       "sentiment": -0.10000000000000002
     },
     {
-      "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
-      "link": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
-      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.19318181818181818
-    },
-    {
       "title": "How digging by a blogger triggered a criminal probe of Ventura County school officials",
       "link": "https://www.latimes.com/california/story/2026-12-31/how-blogger-triggered-criminal-probe-of-socal-school-officials",
       "published": "Thu, 31 Dec 2026 11:00:00 GMT",
       "sentiment": -0.16
+    },
+    {
+      "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
+      "link": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
+      "published": "Thu, 31 Dec 2026 11:00:00 GMT",
+      "sentiment": 0.19318181818181818
     },
     {
       "title": "Why is See's Candies closing stores in its busiest season?",
@@ -193,16 +223,16 @@
       "sentiment": 0.0
     },
     {
-      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
-      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
-      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.020833333333333332
-    },
-    {
       "title": "L.A. firefighter said he was 'blacked out' during attempted sexual assault of homeless woman, court files show",
       "link": "https://www.latimes.com/california/story/2026-12-30/los-angeles-firefighter-attempted-rape-charges-court-documents",
       "published": "Wed, 30 Dec 2026 11:00:00 GMT",
       "sentiment": 0.5
+    },
+    {
+      "title": "'Relentless' El Niño storms saturating hillsides, creating a recipe for disaster",
+      "link": "https://www.latimes.com/california/story/2026-12-30/storms-will-further-saturate-socal-hillsides-boosting-landslide-risk",
+      "published": "Wed, 30 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.020833333333333332
     },
     {
       "title": "Rare 'high risk' warning issued for L.A. area Friday as massive storm forecast worsens",
@@ -283,16 +313,16 @@
       "sentiment": 0.10181818181818181
     },
     {
-      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
-      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "sentiment": -0.03333333333333333
-    },
-    {
       "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
       "link": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
       "published": "Tue, 29 Dec 2026 11:00:00 GMT",
       "sentiment": 0.275
+    },
+    {
+      "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
+      "link": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
+      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
+      "sentiment": -0.03333333333333333
     },
     {
       "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
@@ -557,36 +587,6 @@
       "link": "https://www.latimes.com/california/story/2026-12-24/la-me-lax-construction",
       "published": "Thu, 24 Dec 2026 23:15:29 GMT",
       "sentiment": 0.07916666666666666
-    },
-    {
-      "title": "Southern California coast spared worst of king tide fears",
-      "link": "https://www.latimes.com/california/story/2026-12-24/southern-california-coast-spared-worst-of-king-tide-fears",
-      "published": "Thu, 24 Dec 2026 22:45:05 GMT",
-      "sentiment": -0.19642857142857142
-    },
-    {
-      "title": "Inflation hits the humble Christmas tamale. But lines remain long despite higher prices",
-      "link": "https://www.latimes.com/california/story/2026-12-24/inflation-hits-humble-christmas-tamale-but-lines-remain-long-despite-higher-prices",
-      "published": "Thu, 24 Dec 2026 22:28:03 GMT",
-      "sentiment": 0.11875
-    },
-    {
-      "title": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-      "link": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.31666666666666665
-    },
-    {
-      "title": "Federal officials still haven't OKd tax waivers for L.A. Summer Olympics athletes",
-      "link": "https://www.latimes.com/california/story/2026-12-24/la-olympic-organizers-tax-waiver",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.14375
-    },
-    {
-      "title": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
-      "link": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
-      "published": "Thu, 24 Dec 2026 11:00:00 GMT",
-      "sentiment": 0.18333333333333335
     }
   ]
 }
