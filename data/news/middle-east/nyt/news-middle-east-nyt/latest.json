@@ -1,6 +1,90 @@
 {
   "entries": [
     {
+      "title": "Video shows the aftermath of blasts in Mashhad.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+      "published": "Fri, 01 Jan 2027 23:52:30 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Two top Senate Democrats say they were briefed by the Trump administration.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+      "published": "Fri, 01 Jan 2027 23:50:44 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
+      "published": "Fri, 01 Jan 2027 23:53:25 +0000",
+      "sentiment": 0.13636363636363635
+    },
+    {
+      "title": "Iran closes airspace after attacks.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
+      "published": "Fri, 01 Jan 2027 23:41:44 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+      "published": "Fri, 01 Jan 2027 23:43:18 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+      "published": "Fri, 01 Jan 2027 23:53:55 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Explosions heard in Tehran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+      "published": "Fri, 01 Jan 2027 23:30:11 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
+      "published": "Fri, 01 Jan 2027 23:37:27 +0000",
+      "sentiment": 0.4
+    },
+    {
+      "title": "The Israeli military announced a joint U.S. operation against Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+      "published": "Fri, 01 Jan 2027 23:32:23 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Israel closes its airspace to civilian flights.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+      "published": "Fri, 01 Jan 2027 23:37:23 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Trump officials wrote to Iran in December seeking direct talks.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+      "published": "Fri, 01 Jan 2027 23:50:27 +0000",
+      "sentiment": 0.1
+    },
+    {
+      "title": "Blasts were heard in cities around Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+      "published": "Fri, 01 Jan 2027 23:18:46 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Top Trump officials have been divided over resuming strikes.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
+      "published": "Fri, 01 Jan 2027 23:06:16 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Here’s the latest.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+      "published": "Fri, 01 Jan 2027 23:36:06 +0000",
+      "sentiment": 0.5
+    },
+    {
       "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
       "published": "Fri, 01 Jan 2027 18:40:55 +0000",
@@ -9,7 +93,7 @@
     {
       "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "published": "Fri, 01 Jan 2027 20:00:17 +0000",
+      "published": "Fri, 01 Jan 2027 23:38:05 +0000",
       "sentiment": -0.10000000000000002
     },
     {
