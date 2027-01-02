@@ -9,7 +9,7 @@ folder: news-africa-nyt
 url: https://rss.nytimes.com/services/xml/rss/nyt/Africa.xml
 api_key: null
 cadence: hourly
-last_fetched: 2027-01-02T12:54
+last_fetched: 2027-01-02T13:54
 description: Africa News from the New York Times
 link: https://www.nytimes.com
 ---

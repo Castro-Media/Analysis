@@ -1,6 +1,18 @@
 {
   "entries": [
     {
+      "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Strikes",
+      "link": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "published": "Sat, 02 Jan 2027 13:33:31 +0000",
+      "sentiment": 0.13333333333333333
+    },
+    {
+      "title": "Attacked Again, Iran Is Likely to Escalate, Not Back Down, Experts Say",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+      "published": "Sat, 02 Jan 2027 13:18:48 +0000",
+      "sentiment": -0.21388888888888888
+    },
+    {
       "title": "What to know about some of Iran’s nuclear sites.",
       "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
       "published": "Sat, 02 Jan 2027 12:15:47 +0000",
@@ -9,13 +21,13 @@
     {
       "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
       "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
-      "published": "Sat, 02 Jan 2027 11:39:05 +0000",
-      "sentiment": 0.375
+      "published": "Sat, 02 Jan 2027 13:20:23 +0000",
+      "sentiment": 0.2375
     },
     {
       "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
       "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
-      "published": "Sat, 02 Jan 2027 11:09:06 +0000",
+      "published": "Sat, 02 Jan 2027 13:28:38 +0000",
       "sentiment": -0.03333333333333333
     },
     {
@@ -27,13 +39,13 @@
     {
       "title": "What sites have been targeted by the U.S., Israel and Iran?",
       "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-      "published": "Sat, 02 Jan 2027 12:38:57 +0000",
-      "sentiment": -0.15000000000000002
+      "published": "Sat, 02 Jan 2027 13:01:24 +0000",
+      "sentiment": -0.18000000000000002
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-      "published": "Sat, 02 Jan 2027 12:28:51 +0000",
+      "published": "Sat, 02 Jan 2027 13:14:18 +0000",
       "sentiment": 0.5
     },
     {
@@ -275,18 +287,6 @@
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
       "published": "Fri, 01 Jan 2027 23:59:17 +0000",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Iran has closed its airspace.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-      "published": "Sat, 02 Jan 2027 00:40:59 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
-      "published": "Fri, 01 Jan 2027 23:55:57 +0000",
-      "sentiment": 0.0
     }
   ]
 }
