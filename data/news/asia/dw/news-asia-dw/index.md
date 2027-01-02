@@ -9,7 +9,7 @@ folder: news-asia-dw
 url: https://rss.dw.com/rdf/rss-en-asia
 api_key: null
 cadence: hourly
-last_fetched: 2027-01-02T00:55
+last_fetched: 2027-01-02T02:54
 description: Asia News from Deutsche Welle
 link: https://www.dw.com
 ---

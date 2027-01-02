@@ -9,7 +9,7 @@
     {
       "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-      "published": "Fri, 01 Jan 2027 18:40:55 +0000",
+      "published": "Fri, 01 Jan 2027 18:40:56 +0000",
       "sentiment": 0.0
     },
     {
@@ -27,7 +27,7 @@
     {
       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
       "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-      "published": "Fri, 01 Jan 2027 21:28:26 +0000",
+      "published": "Fri, 01 Jan 2027 21:28:27 +0000",
       "sentiment": 0.175
     },
     {
@@ -81,19 +81,127 @@
     {
       "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
       "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-      "published": "Thu, 31 Dec 2026 15:44:07 +0000",
+      "published": "Sat, 02 Jan 2027 01:53:31 +0000",
       "sentiment": 0.0
     },
     {
-      "title": "Flights are suspended at Tehran’s main international airport.",
+      "title": "Kuwait says it is intercepting missile attacks from Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+      "published": "Sat, 02 Jan 2027 01:52:20 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+      "published": "Sat, 02 Jan 2027 01:47:32 +0000",
+      "sentiment": 0.5
+    },
+    {
+      "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+      "published": "Sat, 02 Jan 2027 02:08:44 +0000",
+      "sentiment": 0.3371212121212121
+    },
+    {
+      "title": "Trump says he will hold a news conference Saturday morning.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+      "published": "Sat, 02 Jan 2027 01:48:37 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+      "published": "Sat, 02 Jan 2027 01:48:57 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Democrats threaten to withhold funding over war.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+      "published": "Sat, 02 Jan 2027 01:49:13 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+      "published": "Sat, 02 Jan 2027 01:25:57 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Jordan says it is facing a missile attack.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+      "published": "Sat, 02 Jan 2027 01:49:29 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+      "published": "Sat, 02 Jan 2027 02:01:44 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+      "published": "Sat, 02 Jan 2027 01:20:19 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Renewed strikes follow a rushed entry into war.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+      "published": "Sat, 02 Jan 2027 01:50:07 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Saudi Arabia urges de-escalation.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+      "published": "Sat, 02 Jan 2027 01:50:24 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Iran’s security council tries to reassure its citizens.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+      "published": "Sat, 02 Jan 2027 01:12:38 +0000",
+      "sentiment": -0.1
+    },
+    {
+      "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+      "published": "Sat, 02 Jan 2027 01:53:08 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+      "published": "Sat, 02 Jan 2027 01:50:43 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+      "published": "Sat, 02 Jan 2027 01:51:09 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Coons calls the Iran strikes a ‘reckless escalation.’",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+      "published": "Sat, 02 Jan 2027 01:35:29 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Police and bomb disposal teams scour sites in Israel.",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+      "published": "Sat, 02 Jan 2027 01:53:42 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Iran has closed its airspace.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
-      "published": "Sat, 02 Jan 2027 00:42:20 +0000",
-      "sentiment": 0.08333333333333333
+      "published": "Sat, 02 Jan 2027 01:01:31 +0000",
+      "sentiment": -0.1
     },
     {
       "title": "Hours ago, the de facto Saudi leader tried to stop Trump from resuming major strikes.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
-      "published": "Sat, 02 Jan 2027 00:47:21 +0000",
+      "published": "Sat, 02 Jan 2027 01:54:07 +0000",
       "sentiment": 0.0625
     },
     {
@@ -105,7 +213,7 @@
     {
       "title": "Khanna calls for impeachment articles against Trump.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
-      "published": "Sat, 02 Jan 2027 00:33:24 +0000",
+      "published": "Sat, 02 Jan 2027 01:54:29 +0000",
       "sentiment": 0.0
     },
     {
@@ -115,15 +223,15 @@
       "sentiment": 0.0
     },
     {
-      "title": "Airstrikes on Tehran Target Iran’s Senior Leadership",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
-      "published": "Sat, 02 Jan 2027 00:48:22 +0000",
-      "sentiment": -0.125
+      "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+      "published": "Sat, 02 Jan 2027 01:10:45 +0000",
+      "sentiment": -0.0625
     },
     {
       "title": "Iran is under a nearly total internet blackout.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
-      "published": "Sat, 02 Jan 2027 00:20:02 +0000",
+      "published": "Sat, 02 Jan 2027 01:40:31 +0000",
       "sentiment": 0.0
     },
     {
@@ -135,13 +243,13 @@
     {
       "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
-      "published": "Sat, 02 Jan 2027 00:16:33 +0000",
+      "published": "Sat, 02 Jan 2027 01:55:04 +0000",
       "sentiment": 0.0
     },
     {
-      "title": "Blasts reported across Iran, according to state media.",
+      "title": "Blasts are reported across Iran, according to state media.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
-      "published": "Sat, 02 Jan 2027 00:01:58 +0000",
+      "published": "Sat, 02 Jan 2027 01:40:19 +0000",
       "sentiment": 0.0
     },
     {
@@ -165,7 +273,7 @@
     {
       "title": "Congressional leaders were briefed before the attacks.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
-      "published": "Sat, 02 Jan 2027 00:11:57 +0000",
+      "published": "Sat, 02 Jan 2027 02:49:40 +0000",
       "sentiment": 0.0
     },
     {
@@ -201,7 +309,7 @@
     {
       "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
-      "published": "Fri, 01 Jan 2027 23:37:27 +0000",
+      "published": "Sat, 02 Jan 2027 01:42:06 +0000",
       "sentiment": 0.4
     },
     {
@@ -237,7 +345,7 @@
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
-      "published": "Sat, 02 Jan 2027 00:41:00 +0000",
+      "published": "Sat, 02 Jan 2027 02:47:17 +0000",
       "sentiment": 0.5
     },
     {
@@ -245,90 +353,6 @@
       "link": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
       "published": "Fri, 01 Jan 2027 23:17:52 +0000",
       "sentiment": -0.2106060606060606
-    },
-    {
-      "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
-      "link": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
-      "published": "Thu, 31 Dec 2026 23:33:45 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
-      "link": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-      "published": "Thu, 31 Dec 2026 21:10:22 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-      "published": "Thu, 31 Dec 2026 18:14:49 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Chancellor Friedrich Merz of Germany Delivers New Year’s Speech",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/merz-germany-new-year-speech.html",
-      "published": "Thu, 31 Dec 2026 15:57:43 +0000",
-      "sentiment": 0.0909090909090909
-    },
-    {
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "published": "Fri, 01 Jan 2027 08:55:18 +0000",
-      "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-      "published": "Thu, 31 Dec 2026 19:18:08 +0000",
-      "sentiment": -0.2
-    },
-    {
-      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-      "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-      "published": "Thu, 31 Dec 2026 20:02:29 +0000",
-      "sentiment": -0.09999999999999998
-    },
-    {
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-      "published": "Thu, 31 Dec 2026 15:08:32 +0000",
-      "sentiment": 0.042272727272727274
-    },
-    {
-      "title": "Street Names and Numbers Are Coming to Rural Canadian Communities",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/rural-canada-street-names-numbers.html",
-      "published": "Thu, 31 Dec 2026 10:01:04 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Tour Bus Crash in Turkey Kills at Least 23",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
-      "published": "Thu, 31 Dec 2026 13:00:22 +0000",
-      "sentiment": -0.1047979797979798
-    },
-    {
-      "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-      "link": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-      "published": "Thu, 31 Dec 2026 12:00:50 +0000",
-      "sentiment": 0.125
-    },
-    {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "published": "Thu, 31 Dec 2026 20:51:03 +0000",
-      "sentiment": -0.014285714285714287
-    },
-    {
-      "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-      "published": "Thu, 31 Dec 2026 05:01:20 +0000",
-      "sentiment": 0.06666666666666667
-    },
-    {
-      "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-      "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-      "published": "Thu, 31 Dec 2026 20:22:43 +0000",
-      "sentiment": 0.15281385281385282
     }
   ]
 }

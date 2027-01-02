@@ -1,6 +1,12 @@
 {
   "entries": [
     {
+      "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+      "link": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6?mod=rss_usnews",
+      "published": "Sat, 02 Jan 2027 01:19:00 GMT",
+      "sentiment": 0.0
+    },
+    {
       "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California",
       "link": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91?mod=rss_usnews",
       "published": "Fri, 01 Jan 2027 22:13:00 GMT",
@@ -29,12 +35,6 @@
       "link": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_usnews",
       "published": "Thu, 31 Dec 2026 22:28:00 GMT",
       "sentiment": 0.325
-    },
-    {
-      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
-      "link": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews",
-      "published": "Thu, 31 Dec 2026 17:16:00 GMT",
-      "sentiment": 0.5
     },
     {
       "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
@@ -163,6 +163,12 @@
       "sentiment": 0.0
     },
     {
+      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+      "link": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8?mod=rss_usnews",
+      "published": "Thu, 31 Dec 2026 17:16:00 GMT",
+      "sentiment": 0.5
+    },
+    {
       "title": "Americans Are Commuting Longer for Far-Flung Houses They Can Afford",
       "link": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8?mod=rss_usnews",
       "published": "Mon, 28 Dec 2026 10:30:00 GMT",
@@ -187,28 +193,22 @@
       "sentiment": -0.03333333333333333
     },
     {
-      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
-      "link": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0?mod=rss_usnews",
-      "published": "Sat, 26 Dec 2026 15:00:00 GMT",
-      "sentiment": 0.21388888888888888
-    },
-    {
       "title": "Inside the ‘Geriatric Summit,’ One Family’s Solution to End-of-Life Planning",
       "link": "https://www.wsj.com/personal-finance/inside-the-geriatric-summit-one-familys-solution-to-end-of-life-planning-86819c61?mod=rss_usnews",
       "published": "Sun, 13 Dec 2026 00:00:00 GMT",
       "sentiment": 0.05
     },
     {
-      "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
-      "link": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1?mod=rss_usnews",
-      "published": "Sun, 27 Dec 2026 16:13:00 GMT",
-      "sentiment": 0.06666666666666668
-    },
-    {
       "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
       "link": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?mod=rss_usnews",
       "published": "Tue, 29 Dec 2026 02:00:00 GMT",
       "sentiment": 0.4
+    },
+    {
+      "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
+      "link": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1?mod=rss_usnews",
+      "published": "Sun, 27 Dec 2026 16:13:00 GMT",
+      "sentiment": 0.06666666666666668
     },
     {
       "title": "A University Cut Ties With Greek Life. The Frats Went Rogue.",

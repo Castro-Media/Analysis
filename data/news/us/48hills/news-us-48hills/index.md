@@ -9,7 +9,7 @@ folder: news-us-48hills
 url: https://48hills.org/feed/
 api_key: null
 cadence: hourly
-last_fetched: 2027-01-02T00:55
+last_fetched: 2027-01-02T02:54
 description: News from 48 Hills
 link: https://48hills.org
 ---
