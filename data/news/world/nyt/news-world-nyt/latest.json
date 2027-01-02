@@ -1,9 +1,27 @@
 {
   "entries": [
     {
-      "title": "Iran Retaliates After Widespread U.S.-Israeli Strikes",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
-      "published": "Sat, 02 Jan 2027 09:45:26 +0000",
+      "title": "Live Updates: Iran Fires Missiles Across Middle East in Retaliation for U.S.-Israeli Strikes",
+      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes",
+      "published": "Sat, 02 Jan 2027 11:52:54 +0000",
+      "sentiment": -0.005808080808080818
+    },
+    {
+      "title": "Canada Pushes a Pacific Oil Pipeline. Coastal Communities Push Back.",
+      "link": "https://www.nytimes.com/2027/01/02/world/canada/carney-oil-pipeline-indigenous-opposition.html",
+      "published": "Sat, 02 Jan 2027 10:00:18 +0000",
+      "sentiment": 0.25
+    },
+    {
+      "title": "India’s Darjeeling Tea Faces an Uncertain Future",
+      "link": "https://www.nytimes.com/2027/01/02/world/asia/india-darjeeling-tea-climate.html",
+      "published": "Sat, 02 Jan 2027 10:00:39 +0000",
+      "sentiment": 0.0
+    },
+    {
+      "title": "Turkish Investment Funds Collapse Creates a Headache for Erdogan",
+      "link": "https://www.nytimes.com/2027/01/02/world/europe/16int-turkey-invest-tera-erdogan.html",
+      "published": "Sat, 02 Jan 2027 10:00:50 +0000",
       "sentiment": 0.0
     },
     {
@@ -67,33 +85,63 @@
       "sentiment": -0.125
     },
     {
-      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
-      "link": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-      "published": "Fri, 01 Jan 2027 10:41:08 +0000",
-      "sentiment": 0.05833333333333333
+      "title": "Return to War",
+      "link": "https://www.nytimes.com/2027/01/02/briefing/renewed-strikes-on-iran.html",
+      "published": "Sat, 02 Jan 2027 11:38:20 +0000",
+      "sentiment": -0.03181818181818183
     },
     {
-      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-      "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-      "published": "Fri, 01 Jan 2027 19:13:58 +0000",
-      "sentiment": 0.24318181818181817
+      "title": "In Iran, Airstrikes Bring a Familiar Sense of Fear and Dread",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
+      "published": "Sat, 02 Jan 2027 11:39:05 +0000",
+      "sentiment": 0.375
     },
     {
-      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "published": "Fri, 01 Jan 2027 00:21:34 +0000",
-      "sentiment": -0.07575757575757576
+      "title": "A Comeback for Cash as A.I.-Assisted Hacking Attacks Multiply",
+      "link": "https://www.nytimes.com/2027/01/02/world/canada/cash-ai-hacks.html",
+      "published": "Sat, 02 Jan 2027 11:00:10 +0000",
+      "sentiment": 0.0
     },
     {
-      "title": "What We Know About the U.S.-Israeli Strikes, and Iran’s Retaliation",
-      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
-      "published": "Sat, 02 Jan 2027 09:45:02 +0000",
+      "title": "Gulf States Are Under Fire Again, Despite Efforts to Hold Trump Back",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
+      "published": "Sat, 02 Jan 2027 11:09:06 +0000",
+      "sentiment": -0.03333333333333333
+    },
+    {
+      "title": "For Eisenkot, a War He Didn’t Want Has Political Advantages",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+      "published": "Sat, 02 Jan 2027 10:18:34 +0000",
+      "sentiment": 0.15833333333333333
+    },
+    {
+      "title": "Canada’s New Oil Pipeline Worries Indigenous Groups",
+      "link": "https://www.nytimes.com/video/world/canada/100000011275779/canadas-new-oil-pipeline-worries-indigenous-groups.html",
+      "published": "Sat, 02 Jan 2027 10:00:25 +0000",
+      "sentiment": 0.15454545454545454
+    },
+    {
+      "title": "Why Some Seoul Nightclubs Won’t Let You in if You’re Over 29",
+      "link": "https://www.nytimes.com/2027/01/02/world/asia/seoul-korea-hongdae-nightclubs-age-limit.html",
+      "published": "Sat, 02 Jan 2027 11:15:15 +0000",
+      "sentiment": 0.03333333333333333
+    },
+    {
+      "title": "Why Canada Wants a New Oil Pipeline",
+      "link": "https://www.nytimes.com/video/world/canada/100000010947031/why-canada-wants-a-new-oil-pipeline.html",
+      "published": "Sat, 02 Jan 2027 10:00:03 +0000",
+      "sentiment": 0.20704545454545453
+    },
+    {
+      "title": "What sites have been targeted by the U.S., Israel and Iran?",
+      "link": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+      "published": "Sat, 02 Jan 2027 11:16:41 +0000",
       "sentiment": -0.15000000000000002
     },
     {
       "title": "Here’s the latest.",
       "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-      "published": "Sat, 02 Jan 2027 09:46:12 +0000",
+      "published": "Sat, 02 Jan 2027 11:35:51 +0000",
       "sentiment": 0.5
     },
     {
@@ -128,7 +176,7 @@
     },
     {
       "title": "Kuwait says it is intercepting missile attacks from Iran.",
-      "link": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
       "published": "Sat, 02 Jan 2027 01:52:21 +0000",
       "sentiment": 0.0
     },
@@ -323,48 +371,6 @@
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
       "published": "Fri, 01 Jan 2027 23:59:17 +0000",
       "sentiment": 0.13636363636363635
-    },
-    {
-      "title": "Iran has closed its airspace.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-      "published": "Sat, 02 Jan 2027 00:40:59 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
-      "published": "Fri, 01 Jan 2027 23:55:57 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "Early strikes appear to have targeted Iran’s supreme leader.",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
-      "published": "Sat, 02 Jan 2027 00:04:17 +0000",
-      "sentiment": 0.1
-    },
-    {
-      "title": "Explosions are heard in Tehran.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
-      "published": "Sat, 02 Jan 2027 00:41:56 +0000",
-      "sentiment": 0.0
-    },
-    {
-      "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
-      "published": "Sat, 02 Jan 2027 01:42:06 +0000",
-      "sentiment": 0.4
-    },
-    {
-      "title": "The Israeli military announce a joint U.S. operation against Iran.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
-      "published": "Sat, 02 Jan 2027 00:41:15 +0000",
-      "sentiment": -0.1
-    },
-    {
-      "title": "Israel closes its airspace to civilian flights.",
-      "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
-      "published": "Fri, 01 Jan 2027 23:37:23 +0000",
-      "sentiment": 0.0
     }
   ]
 }
